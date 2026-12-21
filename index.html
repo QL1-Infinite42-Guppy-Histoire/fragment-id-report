@@ -23,6 +23,7 @@ a{color:#8ab4ff}strong{color:#ffd97a}
 <li>回文も意味のある単語でなければ安い。7文字回文の辞書語でも56〜141 TON（当時$127〜$199）。pppoppp・ttuuuttは売却記録なし。</li>
 <li>4文字だけは別格で、準ゾロ目・回文でも約5,050 TON（当時約$6,464〜$22,428）が下限水準。理由は「4文字はFragmentコレクティブルでしか存在しない」構造。</li>
 <li>辞書単語の高額成立は、短さと商業的需要が決める。news 994,000 TON（当時約$1,769,000）、casino 400,000 TON（約$624,000）の一方、商業性の弱い7〜8文字辞書語は350〜3,253 TON（当時$260〜$5,300）まで落ちる。</li>
+<li>利幅（Fragment最新売却ドル÷CAWnameミントコスト）で見ると、空き名前の1位はdanbao（6文字、Fragment約$225万、コスト2,000万CAW）。ただし中国語圏需要の突出事例。ユーザー保有ではcheckout・hacker・payment・casinoなどが上位。詳細は「4. 利幅ランキング」。</li>
 </ul>
 </div>
 
@@ -709,7 +710,149 @@ a{color:#8ab4ff}strong{color:#ffd97a}
 </table></div>
 <p class="small">生データ：<a href="notable-words.csv">notable-words.csv</a>／<a href="notable-words.json">notable-words.json</a>。売却記録なしのワードは、未出品・予約・場外取引の可能性を含み、価値がないという意味ではない。</p>
 
-<h2>4. 背景と限界</h2>
+<h2>4. 利幅ランキング（Fragment実績 × CAWnameミントコスト）</h2>
+<p>Fragmentで売却実績のある英字完全ゾロ目と注目ワード全233名前について、CAWnameで同じ名前をミントするコストと突き合わせた。CAWname側の空き状況はQL1実RPCで全名前を列挙して照合した（ブロック14,018,572、総発行5,236件）。空き131名前、ユーザー保有74名前、他人保有28名前。</p>
+<div class="card warn"><p><strong>利幅指標の定義と限界。</strong>主指標は「Fragment最新売却価格（成立当時ドル）÷ CAWnameミントコスト」で、CAW 100万枚あたり何ドルかを示す。これは<strong>CAWname市場がFragment並みに成立した場合の理論値</strong>であり、現在の売却保証ではない。Fragment価格はTelegramの巨大なユーザー基盤が前提で、CAWnameで同じ価格が付く保証はない。ミントコストは4文字60億／5文字2億／6文字2,000万／7文字1,000万／8文字以上100万CAW。8文字以上はコストが一律100万CAWのため、比率上位は長めの名前が占めやすい。比率だけでなく絶対額も併記したので、「安いから比率だけ高いが絶対額は小さい」ものと区別して読むこと。準ゾロ目・回文はFragment実績が弱い（5文字準ゾロ目中央値$411、7文字は成立事例確認できず）ため、このランキングの対象外。qCAWの取得コストは経路と流動性で大きく変わるため、ドル倍率は断定しない。</p></div>
+<h3>空き名前 利幅ランキング上位30（ゾロ目＋注目ワード統合）</h3>
+<p class="small">今からミントできる名前。1位danbaoは中国語圏需要による突出した単一事例で、再現性は別途割り引いて読むこと。</p>
+<div class="tablewrap"><table class="data"><tr><th>順位</th><th>名前</th><th>種別</th><th>文字数</th><th>Fragment最新売却（当時$）</th><th>成立日</th><th>ミントコスト</th><th>利幅指標（$/100万CAW）</th><th>売却確認率／回数</th></tr>
+<tr><td>1</td><td><strong>danbao</strong></td><td>注目ワード</td><td>6文字</td><td>$2,254,121</td><td>2026-02-07</td><td>20M CAW</td><td><strong>$112,706</strong></td><td>2回</td></tr>
+<tr><td>2</td><td><strong>advertising</strong></td><td>注目ワード</td><td>11文字</td><td>$11,009</td><td>2022-11-14</td><td>1M CAW</td><td><strong>$11,009</strong></td><td>1回</td></tr>
+<tr><td>3</td><td><strong>ssssssss</strong></td><td>ゾロ目</td><td>8文字</td><td>$7,356</td><td>2025-03-26</td><td>1M CAW</td><td><strong>$7,356</strong></td><td>92%（同文字数ゾロ目）</td></tr>
+<tr><td>4</td><td><strong>wonderful</strong></td><td>注目ワード</td><td>9文字</td><td>$6,016</td><td>2026-02-12</td><td>1M CAW</td><td><strong>$6,016</strong></td><td>2回</td></tr>
+<tr><td>5</td><td><strong>adventure</strong></td><td>注目ワード</td><td>9文字</td><td>$5,472</td><td>2022-11-22</td><td>1M CAW</td><td><strong>$5,472</strong></td><td>1回</td></tr>
+<tr><td>6</td><td><strong>bbbbbbbb</strong></td><td>ゾロ目</td><td>8文字</td><td>$4,058</td><td>2026-09-14</td><td>1M CAW</td><td><strong>$4,058</strong></td><td>92%（同文字数ゾロ目）</td></tr>
+<tr><td>7</td><td><strong>nnnnnnnn</strong></td><td>ゾロ目</td><td>8文字</td><td>$3,553</td><td>2025-04-06</td><td>1M CAW</td><td><strong>$3,553</strong></td><td>92%（同文字数ゾロ目）</td></tr>
+<tr><td>8</td><td><strong>aaaaaaaaa</strong></td><td>ゾロ目</td><td>9文字</td><td>$3,067</td><td>2026-03-03</td><td>1M CAW</td><td><strong>$3,067</strong></td><td>81%（同文字数ゾロ目）</td></tr>
+<tr><td>9</td><td><strong>iiiiiiiii</strong></td><td>ゾロ目</td><td>9文字</td><td>$2,300</td><td>2024-12-02</td><td>1M CAW</td><td><strong>$2,300</strong></td><td>81%（同文字数ゾロ目）</td></tr>
+<tr><td>10</td><td><strong>happiness</strong></td><td>注目ワード</td><td>9文字</td><td>$2,080</td><td>2025-02-05</td><td>1M CAW</td><td><strong>$2,080</strong></td><td>5回</td></tr>
+<tr><td>11</td><td><strong>vvvvvvvvv</strong></td><td>ゾロ目</td><td>9文字</td><td>$1,943</td><td>2025-12-08</td><td>1M CAW</td><td><strong>$1,943</strong></td><td>81%（同文字数ゾロ目）</td></tr>
+<tr><td>12</td><td><strong>llllllll</strong></td><td>ゾロ目</td><td>8文字</td><td>$1,935</td><td>2023-10-03</td><td>1M CAW</td><td><strong>$1,935</strong></td><td>92%（同文字数ゾロ目）</td></tr>
+<tr><td>13</td><td><strong>vvvvvvvv</strong></td><td>ゾロ目</td><td>8文字</td><td>$1,910</td><td>2023-10-16</td><td>1M CAW</td><td><strong>$1,910</strong></td><td>92%（同文字数ゾロ目）</td></tr>
+<tr><td>14</td><td><strong>eeeeeeee</strong></td><td>ゾロ目</td><td>8文字</td><td>$1,748</td><td>2023-10-07</td><td>1M CAW</td><td><strong>$1,748</strong></td><td>92%（同文字数ゾロ目）</td></tr>
+<tr><td>15</td><td><strong>fffffffff</strong></td><td>ゾロ目</td><td>9文字</td><td>$1,531</td><td>2025-12-14</td><td>1M CAW</td><td><strong>$1,531</strong></td><td>81%（同文字数ゾロ目）</td></tr>
+<tr><td>16</td><td><strong>iiiiiiii</strong></td><td>ゾロ目</td><td>8文字</td><td>$1,355</td><td>2026-09-06</td><td>1M CAW</td><td><strong>$1,355</strong></td><td>92%（同文字数ゾロ目）</td></tr>
+<tr><td>17</td><td><strong>nnnnnnnnn</strong></td><td>ゾロ目</td><td>9文字</td><td>$1,335</td><td>2024-04-22</td><td>1M CAW</td><td><strong>$1,335</strong></td><td>81%（同文字数ゾロ目）</td></tr>
+<tr><td>18</td><td><strong>wwwwwwww</strong></td><td>ゾロ目</td><td>8文字</td><td>$1,309</td><td>2024-11-14</td><td>1M CAW</td><td><strong>$1,309</strong></td><td>92%（同文字数ゾロ目）</td></tr>
+<tr><td>19</td><td><strong>zzzzzzzz</strong></td><td>ゾロ目</td><td>8文字</td><td>$1,258</td><td>2024-11-29</td><td>1M CAW</td><td><strong>$1,258</strong></td><td>92%（同文字数ゾロ目）</td></tr>
+<tr><td>20</td><td><strong>jjjjjjjjjj</strong></td><td>ゾロ目</td><td>10文字</td><td>$1,188</td><td>2025-05-26</td><td>1M CAW</td><td><strong>$1,188</strong></td><td>65%（同文字数ゾロ目）</td></tr>
+<tr><td>21</td><td><strong>rrrrrrrr</strong></td><td>ゾロ目</td><td>8文字</td><td>$1,169</td><td>2023-10-24</td><td>1M CAW</td><td><strong>$1,169</strong></td><td>92%（同文字数ゾロ目）</td></tr>
+<tr><td>22</td><td><strong>aaaaaaaa</strong></td><td>ゾロ目</td><td>8文字</td><td>$1,151</td><td>2023-03-10</td><td>1M CAW</td><td><strong>$1,151</strong></td><td>92%（同文字数ゾロ目）</td></tr>
+<tr><td>23</td><td><strong>iiiiiiiiii</strong></td><td>ゾロ目</td><td>10文字</td><td>$925</td><td>2025-03-29</td><td>1M CAW</td><td><strong>$925</strong></td><td>65%（同文字数ゾロ目）</td></tr>
+<tr><td>24</td><td><strong>uuuuuuuu</strong></td><td>ゾロ目</td><td>8文字</td><td>$915</td><td>2023-06-04</td><td>1M CAW</td><td><strong>$915</strong></td><td>92%（同文字数ゾロ目）</td></tr>
+<tr><td>25</td><td><strong>jjjjjjjj</strong></td><td>ゾロ目</td><td>8文字</td><td>$893</td><td>2023-04-26</td><td>1M CAW</td><td><strong>$893</strong></td><td>92%（同文字数ゾロ目）</td></tr>
+<tr><td>26</td><td><strong>vvvvvvvvvv</strong></td><td>ゾロ目</td><td>10文字</td><td>$751</td><td>2023-09-25</td><td>1M CAW</td><td><strong>$751</strong></td><td>65%（同文字数ゾロ目）</td></tr>
+<tr><td>27</td><td><strong>important</strong></td><td>注目ワード</td><td>9文字</td><td>$687</td><td>2023-08-01</td><td>1M CAW</td><td><strong>$687</strong></td><td>1回</td></tr>
+<tr><td>28</td><td><strong>qqqqqqqqqq</strong></td><td>ゾロ目</td><td>10文字</td><td>$683</td><td>2025-05-30</td><td>1M CAW</td><td><strong>$683</strong></td><td>65%（同文字数ゾロ目）</td></tr>
+<tr><td>29</td><td><strong>hhhhhhhh</strong></td><td>ゾロ目</td><td>8文字</td><td>$677</td><td>2023-06-11</td><td>1M CAW</td><td><strong>$677</strong></td><td>92%（同文字数ゾロ目）</td></tr>
+<tr><td>30</td><td><strong>wwwwwwwww</strong></td><td>ゾロ目</td><td>9文字</td><td>$674</td><td>2024-09-24</td><td>1M CAW</td><td><strong>$674</strong></td><td>81%（同文字数ゾロ目）</td></tr>
+</table></div>
+<h3>空きゾロ目 利幅上位20</h3>
+<div class="tablewrap"><table class="data"><tr><th>順位</th><th>名前</th><th>種別</th><th>文字数</th><th>Fragment最新売却（当時$）</th><th>成立日</th><th>ミントコスト</th><th>利幅指標（$/100万CAW）</th><th>売却確認率／回数</th></tr>
+<tr><td>1</td><td><strong>ssssssss</strong></td><td>ゾロ目</td><td>8文字</td><td>$7,356</td><td>2025-03-26</td><td>1M CAW</td><td><strong>$7,356</strong></td><td>92%（同文字数ゾロ目）</td></tr>
+<tr><td>2</td><td><strong>bbbbbbbb</strong></td><td>ゾロ目</td><td>8文字</td><td>$4,058</td><td>2026-09-14</td><td>1M CAW</td><td><strong>$4,058</strong></td><td>92%（同文字数ゾロ目）</td></tr>
+<tr><td>3</td><td><strong>nnnnnnnn</strong></td><td>ゾロ目</td><td>8文字</td><td>$3,553</td><td>2025-04-06</td><td>1M CAW</td><td><strong>$3,553</strong></td><td>92%（同文字数ゾロ目）</td></tr>
+<tr><td>4</td><td><strong>aaaaaaaaa</strong></td><td>ゾロ目</td><td>9文字</td><td>$3,067</td><td>2026-03-03</td><td>1M CAW</td><td><strong>$3,067</strong></td><td>81%（同文字数ゾロ目）</td></tr>
+<tr><td>5</td><td><strong>iiiiiiiii</strong></td><td>ゾロ目</td><td>9文字</td><td>$2,300</td><td>2024-12-02</td><td>1M CAW</td><td><strong>$2,300</strong></td><td>81%（同文字数ゾロ目）</td></tr>
+<tr><td>6</td><td><strong>vvvvvvvvv</strong></td><td>ゾロ目</td><td>9文字</td><td>$1,943</td><td>2025-12-08</td><td>1M CAW</td><td><strong>$1,943</strong></td><td>81%（同文字数ゾロ目）</td></tr>
+<tr><td>7</td><td><strong>llllllll</strong></td><td>ゾロ目</td><td>8文字</td><td>$1,935</td><td>2023-10-03</td><td>1M CAW</td><td><strong>$1,935</strong></td><td>92%（同文字数ゾロ目）</td></tr>
+<tr><td>8</td><td><strong>vvvvvvvv</strong></td><td>ゾロ目</td><td>8文字</td><td>$1,910</td><td>2023-10-16</td><td>1M CAW</td><td><strong>$1,910</strong></td><td>92%（同文字数ゾロ目）</td></tr>
+<tr><td>9</td><td><strong>eeeeeeee</strong></td><td>ゾロ目</td><td>8文字</td><td>$1,748</td><td>2023-10-07</td><td>1M CAW</td><td><strong>$1,748</strong></td><td>92%（同文字数ゾロ目）</td></tr>
+<tr><td>10</td><td><strong>fffffffff</strong></td><td>ゾロ目</td><td>9文字</td><td>$1,531</td><td>2025-12-14</td><td>1M CAW</td><td><strong>$1,531</strong></td><td>81%（同文字数ゾロ目）</td></tr>
+<tr><td>11</td><td><strong>iiiiiiii</strong></td><td>ゾロ目</td><td>8文字</td><td>$1,355</td><td>2026-09-06</td><td>1M CAW</td><td><strong>$1,355</strong></td><td>92%（同文字数ゾロ目）</td></tr>
+<tr><td>12</td><td><strong>nnnnnnnnn</strong></td><td>ゾロ目</td><td>9文字</td><td>$1,335</td><td>2024-04-22</td><td>1M CAW</td><td><strong>$1,335</strong></td><td>81%（同文字数ゾロ目）</td></tr>
+<tr><td>13</td><td><strong>wwwwwwww</strong></td><td>ゾロ目</td><td>8文字</td><td>$1,309</td><td>2024-11-14</td><td>1M CAW</td><td><strong>$1,309</strong></td><td>92%（同文字数ゾロ目）</td></tr>
+<tr><td>14</td><td><strong>zzzzzzzz</strong></td><td>ゾロ目</td><td>8文字</td><td>$1,258</td><td>2024-11-29</td><td>1M CAW</td><td><strong>$1,258</strong></td><td>92%（同文字数ゾロ目）</td></tr>
+<tr><td>15</td><td><strong>jjjjjjjjjj</strong></td><td>ゾロ目</td><td>10文字</td><td>$1,188</td><td>2025-05-26</td><td>1M CAW</td><td><strong>$1,188</strong></td><td>65%（同文字数ゾロ目）</td></tr>
+<tr><td>16</td><td><strong>rrrrrrrr</strong></td><td>ゾロ目</td><td>8文字</td><td>$1,169</td><td>2023-10-24</td><td>1M CAW</td><td><strong>$1,169</strong></td><td>92%（同文字数ゾロ目）</td></tr>
+<tr><td>17</td><td><strong>aaaaaaaa</strong></td><td>ゾロ目</td><td>8文字</td><td>$1,151</td><td>2023-03-10</td><td>1M CAW</td><td><strong>$1,151</strong></td><td>92%（同文字数ゾロ目）</td></tr>
+<tr><td>18</td><td><strong>iiiiiiiiii</strong></td><td>ゾロ目</td><td>10文字</td><td>$925</td><td>2025-03-29</td><td>1M CAW</td><td><strong>$925</strong></td><td>65%（同文字数ゾロ目）</td></tr>
+<tr><td>19</td><td><strong>uuuuuuuu</strong></td><td>ゾロ目</td><td>8文字</td><td>$915</td><td>2023-06-04</td><td>1M CAW</td><td><strong>$915</strong></td><td>92%（同文字数ゾロ目）</td></tr>
+<tr><td>20</td><td><strong>jjjjjjjj</strong></td><td>ゾロ目</td><td>8文字</td><td>$893</td><td>2023-04-26</td><td>1M CAW</td><td><strong>$893</strong></td><td>92%（同文字数ゾロ目）</td></tr>
+</table></div>
+<h3>空き注目ワード 利幅上位20</h3>
+<div class="tablewrap"><table class="data"><tr><th>順位</th><th>名前</th><th>種別</th><th>文字数</th><th>Fragment最新売却（当時$）</th><th>成立日</th><th>ミントコスト</th><th>利幅指標（$/100万CAW）</th><th>売却確認率／回数</th></tr>
+<tr><td>1</td><td><strong>danbao</strong></td><td>注目ワード</td><td>6文字</td><td>$2,254,121</td><td>2026-02-07</td><td>20M CAW</td><td><strong>$112,706</strong></td><td>2回</td></tr>
+<tr><td>2</td><td><strong>advertising</strong></td><td>注目ワード</td><td>11文字</td><td>$11,009</td><td>2022-11-14</td><td>1M CAW</td><td><strong>$11,009</strong></td><td>1回</td></tr>
+<tr><td>3</td><td><strong>wonderful</strong></td><td>注目ワード</td><td>9文字</td><td>$6,016</td><td>2026-02-12</td><td>1M CAW</td><td><strong>$6,016</strong></td><td>2回</td></tr>
+<tr><td>4</td><td><strong>adventure</strong></td><td>注目ワード</td><td>9文字</td><td>$5,472</td><td>2022-11-22</td><td>1M CAW</td><td><strong>$5,472</strong></td><td>1回</td></tr>
+<tr><td>5</td><td><strong>happiness</strong></td><td>注目ワード</td><td>9文字</td><td>$2,080</td><td>2025-02-05</td><td>1M CAW</td><td><strong>$2,080</strong></td><td>5回</td></tr>
+<tr><td>6</td><td><strong>important</strong></td><td>注目ワード</td><td>9文字</td><td>$687</td><td>2023-08-01</td><td>1M CAW</td><td><strong>$687</strong></td><td>1回</td></tr>
+<tr><td>7</td><td><strong>justice</strong></td><td>注目ワード</td><td>7文字</td><td>$5,922</td><td>2024-07-07</td><td>10M CAW</td><td><strong>$592</strong></td><td>1回</td></tr>
+<tr><td>8</td><td><strong>refrains</strong></td><td>注目ワード</td><td>8文字</td><td>$260</td><td>2026-12-10</td><td>1M CAW</td><td><strong>$260</strong></td><td>1回</td></tr>
+<tr><td>9</td><td><strong>auto</strong></td><td>注目ワード</td><td>4文字</td><td>$1,402,819</td><td>2022-11-02</td><td>6B CAW</td><td><strong>$234</strong></td><td>1回</td></tr>
+<tr><td>10</td><td><strong>liar</strong></td><td>注目ワード</td><td>4文字</td><td>$988,980</td><td>2026-11-24</td><td>6B CAW</td><td><strong>$165</strong></td><td>3回</td></tr>
+<tr><td>11</td><td><strong>appease</strong></td><td>注目ワード</td><td>7文字</td><td>$1,323</td><td>2026-11-27</td><td>10M CAW</td><td><strong>$132</strong></td><td>1回</td></tr>
+<tr><td>12</td><td><strong>movie</strong></td><td>注目ワード</td><td>5文字</td><td>$21,634</td><td>2022-12-06</td><td>200M CAW</td><td><strong>$108</strong></td><td>1回</td></tr>
+<tr><td>13</td><td><strong>play</strong></td><td>注目ワード</td><td>4文字</td><td>$524,828</td><td>2022-11-24</td><td>6B CAW</td><td><strong>$87</strong></td><td>1回</td></tr>
+<tr><td>14</td><td><strong>rich</strong></td><td>注目ワード</td><td>4文字</td><td>$479,554</td><td>2022-12-06</td><td>6B CAW</td><td><strong>$80</strong></td><td>1回</td></tr>
+<tr><td>15</td><td><strong>river</strong></td><td>注目ワード</td><td>5文字</td><td>$10,034</td><td>2026-01-16</td><td>200M CAW</td><td><strong>$50</strong></td><td>1回</td></tr>
+<tr><td>16</td><td><strong>data</strong></td><td>注目ワード</td><td>4文字</td><td>$212,305</td><td>2022-11-15</td><td>6B CAW</td><td><strong>$35</strong></td><td>1回</td></tr>
+<tr><td>17</td><td><strong>club</strong></td><td>注目ワード</td><td>4文字</td><td>$178,345</td><td>2022-11-17</td><td>6B CAW</td><td><strong>$30</strong></td><td>1回</td></tr>
+<tr><td>18</td><td><strong>tech</strong></td><td>注目ワード</td><td>4文字</td><td>$132,542</td><td>2024-02-12</td><td>6B CAW</td><td><strong>$22</strong></td><td>2回</td></tr>
+<tr><td>19</td><td><strong>moon</strong></td><td>注目ワード</td><td>4文字</td><td>$111,904</td><td>2022-11-16</td><td>6B CAW</td><td><strong>$19</strong></td><td>1回</td></tr>
+<tr><td>20</td><td><strong>fire</strong></td><td>注目ワード</td><td>4文字</td><td>$84,358</td><td>2022-11-16</td><td>6B CAW</td><td><strong>$14</strong></td><td>1回</td></tr>
+</table></div>
+<h3>ユーザー保有 利幅上位30（既に持っている分の含み利幅）</h3>
+<p class="small">ミント済みのため追加コストなし。Fragment並みの市場が成立した場合の理論値。</p>
+<div class="tablewrap"><table class="data"><tr><th>順位</th><th>名前</th><th>種別</th><th>文字数</th><th>Fragment最新売却（当時$）</th><th>成立日</th><th>ミントコスト</th><th>利幅指標（$/100万CAW）</th><th>売却確認率／回数</th></tr>
+<tr><td>1</td><td><strong>checkout</strong></td><td>注目ワード</td><td>8文字</td><td>$453,288</td><td>2022-11-25</td><td>1M CAW</td><td><strong>$453,288</strong></td><td>1回</td></tr>
+<tr><td>2</td><td><strong>exchange</strong></td><td>注目ワード</td><td>8文字</td><td>$73,772</td><td>2022-12-15</td><td>1M CAW</td><td><strong>$73,772</strong></td><td>1回</td></tr>
+<tr><td>3</td><td><strong>hacker</strong></td><td>注目ワード</td><td>6文字</td><td>$1,038,075</td><td>2026-12-01</td><td>20M CAW</td><td><strong>$51,904</strong></td><td>1回</td></tr>
+<tr><td>4</td><td><strong>delivery</strong></td><td>注目ワード</td><td>8文字</td><td>$40,916</td><td>2022-11-02</td><td>1M CAW</td><td><strong>$40,916</strong></td><td>1回</td></tr>
+<tr><td>5</td><td><strong>payment</strong></td><td>注目ワード</td><td>7文字</td><td>$379,465</td><td>2022-12-05</td><td>10M CAW</td><td><strong>$37,947</strong></td><td>1回</td></tr>
+<tr><td>6</td><td><strong>connect</strong></td><td>注目ワード</td><td>7文字</td><td>$345,831</td><td>2022-11-24</td><td>10M CAW</td><td><strong>$34,583</strong></td><td>1回</td></tr>
+<tr><td>7</td><td><strong>casino</strong></td><td>注目ワード</td><td>6文字</td><td>$623,475</td><td>2022-11-02</td><td>20M CAW</td><td><strong>$31,174</strong></td><td>1回</td></tr>
+<tr><td>8</td><td><strong>secret</strong></td><td>注目ワード</td><td>6文字</td><td>$360,567</td><td>2022-12-06</td><td>20M CAW</td><td><strong>$18,028</strong></td><td>1回</td></tr>
+<tr><td>9</td><td><strong>mystery</strong></td><td>注目ワード</td><td>7文字</td><td>$140,536</td><td>2026-11-01</td><td>10M CAW</td><td><strong>$14,054</strong></td><td>1回</td></tr>
+<tr><td>10</td><td><strong>openai</strong></td><td>注目ワード</td><td>6文字</td><td>$201,484</td><td>2024-02-27</td><td>20M CAW</td><td><strong>$10,074</strong></td><td>1回</td></tr>
+<tr><td>11</td><td><strong>devil</strong></td><td>注目ワード</td><td>5文字</td><td>$1,242,098</td><td>2025-10-27</td><td>200M CAW</td><td><strong>$6,210</strong></td><td>1回</td></tr>
+<tr><td>12</td><td><strong>pizza</strong></td><td>注目ワード</td><td>5文字</td><td>$617,073</td><td>2022-11-17</td><td>200M CAW</td><td><strong>$3,085</strong></td><td>1回</td></tr>
+<tr><td>13</td><td><strong>aaaaaaa</strong></td><td>ゾロ目</td><td>7文字</td><td>$27,186</td><td>2026-10-12</td><td>10M CAW</td><td><strong>$2,719</strong></td><td>73%（同文字数ゾロ目）</td></tr>
+<tr><td>14</td><td><strong>legend</strong></td><td>注目ワード</td><td>6文字</td><td>$46,276</td><td>2024-08-04</td><td>20M CAW</td><td><strong>$2,314</strong></td><td>2回</td></tr>
+<tr><td>15</td><td><strong>ssssss</strong></td><td>ゾロ目</td><td>6文字</td><td>$44,775</td><td>2026-12-11</td><td>20M CAW</td><td><strong>$2,239</strong></td><td>81%（同文字数ゾロ目）</td></tr>
+<tr><td>16</td><td><strong>tiger</strong></td><td>注目ワード</td><td>5文字</td><td>$432,693</td><td>2022-12-13</td><td>200M CAW</td><td><strong>$2,163</strong></td><td>1回</td></tr>
+<tr><td>17</td><td><strong>anime</strong></td><td>注目ワード</td><td>5文字</td><td>$431,716</td><td>2024-03-13</td><td>200M CAW</td><td><strong>$2,159</strong></td><td>3回</td></tr>
+<tr><td>18</td><td><strong>aaaaaa</strong></td><td>ゾロ目</td><td>6文字</td><td>$24,458</td><td>2022-12-24</td><td>20M CAW</td><td><strong>$1,223</strong></td><td>81%（同文字数ゾロ目）</td></tr>
+<tr><td>19</td><td><strong>token</strong></td><td>注目ワード</td><td>5文字</td><td>$221,550</td><td>2024-02-24</td><td>200M CAW</td><td><strong>$1,108</strong></td><td>1回</td></tr>
+<tr><td>20</td><td><strong>zzzzz</strong></td><td>ゾロ目</td><td>5文字</td><td>$213,365</td><td>2026-05-06</td><td>200M CAW</td><td><strong>$1,067</strong></td><td>81%（同文字数ゾロ目）</td></tr>
+<tr><td>21</td><td><strong>ffffff</strong></td><td>ゾロ目</td><td>6文字</td><td>$19,069</td><td>2025-09-21</td><td>20M CAW</td><td><strong>$953</strong></td><td>81%（同文字数ゾロ目）</td></tr>
+<tr><td>22</td><td><strong>pppppp</strong></td><td>ゾロ目</td><td>6文字</td><td>$17,294</td><td>2025-09-21</td><td>20M CAW</td><td><strong>$865</strong></td><td>81%（同文字数ゾロ目）</td></tr>
+<tr><td>23</td><td><strong>hhhhhhh</strong></td><td>ゾロ目</td><td>7文字</td><td>$8,092</td><td>2025-03-26</td><td>10M CAW</td><td><strong>$809</strong></td><td>73%（同文字数ゾロ目）</td></tr>
+<tr><td>24</td><td><strong>mmmmmmm</strong></td><td>ゾロ目</td><td>7文字</td><td>$8,003</td><td>2025-08-10</td><td>10M CAW</td><td><strong>$800</strong></td><td>73%（同文字数ゾロ目）</td></tr>
+<tr><td>25</td><td><strong>eeeeeee</strong></td><td>ゾロ目</td><td>7文字</td><td>$7,435</td><td>2025-08-23</td><td>10M CAW</td><td><strong>$744</strong></td><td>73%（同文字数ゾロ目）</td></tr>
+<tr><td>26</td><td><strong>ccccc</strong></td><td>ゾロ目</td><td>5文字</td><td>$135,847</td><td>2026-05-29</td><td>200M CAW</td><td><strong>$679</strong></td><td>81%（同文字数ゾロ目）</td></tr>
+<tr><td>27</td><td><strong>iiiiii</strong></td><td>ゾロ目</td><td>6文字</td><td>$13,099</td><td>2026-04-09</td><td>20M CAW</td><td><strong>$655</strong></td><td>81%（同文字数ゾロ目）</td></tr>
+<tr><td>28</td><td><strong>kkkkkk</strong></td><td>ゾロ目</td><td>6文字</td><td>$12,155</td><td>2024-11-07</td><td>20M CAW</td><td><strong>$608</strong></td><td>81%（同文字数ゾロ目）</td></tr>
+<tr><td>29</td><td><strong>nnnnnn</strong></td><td>ゾロ目</td><td>6文字</td><td>$10,686</td><td>2024-12-29</td><td>20M CAW</td><td><strong>$534</strong></td><td>81%（同文字数ゾロ目）</td></tr>
+<tr><td>30</td><td><strong>iiiiiii</strong></td><td>ゾロ目</td><td>7文字</td><td>$5,328</td><td>2025-06-17</td><td>10M CAW</td><td><strong>$533</strong></td><td>73%（同文字数ゾロ目）</td></tr>
+</table></div>
+<h3>他人保有 利幅上位20（参考・取得不可）</h3>
+<div class="tablewrap"><table class="data"><tr><th>順位</th><th>名前</th><th>種別</th><th>文字数</th><th>Fragment最新売却（当時$）</th><th>成立日</th><th>ミントコスト</th><th>利幅指標（$/100万CAW）</th><th>売却確認率／回数</th></tr>
+<tr><td>1</td><td><strong>insurance</strong></td><td>注目ワード</td><td>9文字</td><td>$272,013</td><td>2022-11-16</td><td>1M CAW</td><td><strong>$272,013</strong></td><td>1回</td></tr>
+<tr><td>2</td><td><strong>football</strong></td><td>注目ワード</td><td>8文字</td><td>$209,842</td><td>2022-11-11</td><td>1M CAW</td><td><strong>$209,842</strong></td><td>1回</td></tr>
+<tr><td>3</td><td><strong>realestate</strong></td><td>注目ワード</td><td>10文字</td><td>$153,986</td><td>2022-12-05</td><td>1M CAW</td><td><strong>$153,986</strong></td><td>1回</td></tr>
+<tr><td>4</td><td><strong>internet</strong></td><td>注目ワード</td><td>8文字</td><td>$51,989</td><td>2024-02-10</td><td>1M CAW</td><td><strong>$51,989</strong></td><td>2回</td></tr>
+<tr><td>5</td><td><strong>amazon</strong></td><td>注目ワード</td><td>6文字</td><td>$409,156</td><td>2022-11-02</td><td>20M CAW</td><td><strong>$20,458</strong></td><td>1回</td></tr>
+<tr><td>6</td><td><strong>trading</strong></td><td>注目ワード</td><td>7文字</td><td>$108,111</td><td>2026-06-01</td><td>10M CAW</td><td><strong>$10,811</strong></td><td>2回</td></tr>
+<tr><td>7</td><td><strong>business</strong></td><td>注目ワード</td><td>8文字</td><td>$5,403</td><td>2022-11-22</td><td>1M CAW</td><td><strong>$5,403</strong></td><td>1回</td></tr>
+<tr><td>8</td><td><strong>satan</strong></td><td>注目ワード</td><td>5文字</td><td>$797,817</td><td>2026-11-10</td><td>200M CAW</td><td><strong>$3,989</strong></td><td>1回</td></tr>
+<tr><td>9</td><td><strong>fashion</strong></td><td>注目ワード</td><td>7文字</td><td>$29,907</td><td>2022-12-07</td><td>10M CAW</td><td><strong>$2,991</strong></td><td>1回</td></tr>
+<tr><td>10</td><td><strong>freedom</strong></td><td>注目ワード</td><td>7文字</td><td>$23,661</td><td>2023-09-10</td><td>10M CAW</td><td><strong>$2,366</strong></td><td>1回</td></tr>
+<tr><td>11</td><td><strong>shopping</strong></td><td>注目ワード</td><td>8文字</td><td>$1,616</td><td>2023-01-03</td><td>1M CAW</td><td><strong>$1,616</strong></td><td>1回</td></tr>
+<tr><td>12</td><td><strong>travel</strong></td><td>注目ワード</td><td>6文字</td><td>$31,008</td><td>2024-11-12</td><td>20M CAW</td><td><strong>$1,550</strong></td><td>1回</td></tr>
+<tr><td>13</td><td><strong>queen</strong></td><td>注目ワード</td><td>5文字</td><td>$218,229</td><td>2022-11-28</td><td>200M CAW</td><td><strong>$1,091</strong></td><td>1回</td></tr>
+<tr><td>14</td><td><strong>money</strong></td><td>注目ワード</td><td>5文字</td><td>$212,275</td><td>2023-09-23</td><td>200M CAW</td><td><strong>$1,061</strong></td><td>1回</td></tr>
+<tr><td>15</td><td><strong>dream</strong></td><td>注目ワード</td><td>5文字</td><td>$148,366</td><td>2024-04-23</td><td>200M CAW</td><td><strong>$742</strong></td><td>1回</td></tr>
+<tr><td>16</td><td><strong>google</strong></td><td>注目ワード</td><td>6文字</td><td>$13,963</td><td>2022-11-18</td><td>20M CAW</td><td><strong>$698</strong></td><td>1回</td></tr>
+<tr><td>17</td><td><strong>ghost</strong></td><td>注目ワード</td><td>5文字</td><td>$134,145</td><td>2024-06-16</td><td>200M CAW</td><td><strong>$671</strong></td><td>1回</td></tr>
+<tr><td>18</td><td><strong>silver</strong></td><td>注目ワード</td><td>6文字</td><td>$8,098</td><td>2026-10-31</td><td>20M CAW</td><td><strong>$405</strong></td><td>1回</td></tr>
+<tr><td>19</td><td><strong>galaxy</strong></td><td>注目ワード</td><td>6文字</td><td>$5,860</td><td>2022-11-25</td><td>20M CAW</td><td><strong>$293</strong></td><td>1回</td></tr>
+<tr><td>20</td><td><strong>apple</strong></td><td>注目ワード</td><td>5文字</td><td>$56,813</td><td>2022-11-16</td><td>200M CAW</td><td><strong>$284</strong></td><td>1回</td></tr>
+</table></div>
+<p class="small">生データ：<a href="margin-ranking.csv">margin-ranking.csv</a>（全233名前、空き／ユーザー保有／他人保有と所有者アドレス入り）。</p>
+
+<h2>5. 背景と限界</h2>
 <ul>
 <li>Fragment開始は2022年10月27日。開始約1か月で$50M超の売却。高額上位の多くは2022年11月の第一波に集中。</li>
 <li>年別（NameSniper集計の二次分析）：2022年は2か月強で約4,779万TON、2023年約1,237万TON、2024年約1,007万TON、2025年約2,193万TON、2026年（〜9/22）約3,090万TON。件数は増えたが1件あたりは大幅低下。</li>
