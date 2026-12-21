@@ -9,6 +9,7 @@ th,td{border:1px solid #2a3050;padding:7px 9px;text-align:left;white-space:nowra
 .card{background:#141936;border:1px solid #2a3050;border-radius:12px;padding:16px;margin:16px 0}
 .warn{background:#2a1a1a;border-color:#5a3030}.key{font-size:17px}.small{color:#9aa3c0;font-size:13px}
 a{color:#8ab4ff}strong{color:#ffd97a}
+.tablewrap{overflow-x:auto;-webkit-overflow-scrolling:touch;margin:12px 0}table.data{display:table;width:100%;margin:0}table.data td,table.data th{white-space:nowrap}.matrix td{text-align:right;font-size:12px;line-height:1.45}.sticky{position:sticky;left:0;background:#1a1f38;z-index:1}.none{color:#7d86a8}details{margin:10px 0}summary{cursor:pointer;padding:8px 4px;color:#b9a8ff;font-weight:600}
 </style></head><body><main>
 <h1>Fragment ID取引成立履歴レポート<br>ゾロ目・準ゾロ目・回文・レアワードの相場</h1>
 <p class="small">調査時点：2026-12-21 ／ 情報源：Fragment公式売却リスト、Sales Tracker、NameSniper（オンチェーン記録）／ ドル換算は成立日当日のTON終値（現在価格では換算していない）</p>
@@ -17,7 +18,7 @@ a{color:#8ab4ff}strong{color:#ffd97a}
 <p><strong>結論を先に。</strong></p>
 <ul>
 <li>純粋な数字ゾロ目（88888、666666等）は、Telegramユーザー名が英字始まり必須のため<strong>Fragmentでは成立せず、売却事例なし</strong>。数字系の高額取引は+888匿名番号という別カテゴリ。</li>
-<li>英字ゾロ目は強い。5文字は確認できた最新売却で12,000〜87,000 TON（当時約$27,720〜$136,112）、6文字は1,103〜57,300 TON。</li>
+<li>英字完全ゾロ目は4〜10文字×a〜zの全182名前を照合し、149名前（82%）でFragment売却を確認した。最新売却の中央値は4文字9,409 TON、5文字5,900 TON、6文字1,900 TON、7文字1,038 TON、8文字384 TON、9文字150 TON、10文字185 TON。5文字の最高はzzzzz 87,000 TON、ccccc 77,778 TON、yyyyy 50,000 TON。</li>
 <li>準ゾロ目は一気に安い。5文字中央値154 TON（当時$411）、6文字中央値112 TON（当時$245）、7文字は<strong>成立事例を確認できず</strong>、8文字は18 TON（$25）が1件のみ。</li>
 <li>回文も意味のある単語でなければ安い。7文字回文の辞書語でも56〜141 TON（当時$127〜$199）。pppoppp・ttuuuttは売却記録なし。</li>
 <li>4文字だけは別格で、準ゾロ目・回文でも約5,050 TON（当時約$6,464〜$22,428）が下限水準。理由は「4文字はFragmentコレクティブルでしか存在しない」構造。</li>
@@ -25,33 +26,509 @@ a{color:#8ab4ff}strong{color:#ffd97a}
 </ul>
 </div>
 
-<h2>1. ゾロ目（英字／数字）</h2>
-<p>各名前の最新売却価格を1サンプルとして集計。サンプルは公開検索で確認できた事例に限られ、全取引の網羅ではない。</p>
-<table><tr><th>文字数</th><th>種別</th><th>サンプル（名前数／売却件数）</th><th>中央値（最新売却）</th><th>範囲</th><th>代表事例</th></tr>
-<tr><td>3</td><td>英字</td><td>0／0</td><td>データなし</td><td>データなし</td><td>コレクティブルは4文字から</td></tr>
-<tr><td>3〜8</td><td>数字</td><td>0／0</td><td>データなし</td><td>データなし</td><td>数字始まりは規則上成立しない</td></tr>
-<tr><td>4</td><td>英字</td><td>4／4</td><td>10,512.5 TON（約$18,588）</td><td>8,950〜105,000 TON</td><td>@xxxx 105,000 TON（約$192,150）</td></tr>
-<tr><td>5</td><td>英字</td><td>4／5</td><td>47,276.5 TON（約$80,234）</td><td>12,000〜87,000 TON</td><td>@ccccc 77,778 TON（約$136,112）、@zzzzz 87,000 TON</td></tr>
-<tr><td>6</td><td>英字</td><td>4／7</td><td>6,400 TON（約$14,154）</td><td>1,103〜57,300 TON</td><td>@ssssss 57,300 TON（約$44,774）、@aaaaaa 10,000 TON</td></tr>
-<tr><td>7</td><td>英字</td><td>1／3</td><td>20,000 TON（約$27,200）※n=1</td><td>20,000 TONのみ</td><td>@aaaaaaa 20,000 TON</td></tr>
-<tr><td>8</td><td>英字</td><td>0／0</td><td>データなし</td><td>データなし</td><td>売却事例を確認できず（未売却の証明ではない）</td></tr></table>
-
-<h3>確認できた英字ゾロ目売却（全件）</h3>
-<table><tr><th>名前</th><th>成立日</th><th>価格</th><th>当時ドル</th><th>出典</th></tr>
-<tr><td>@oooo</td><td>2022-11-17※</td><td>8,950 TON</td><td>約$15,931</td><td><a href="https://namesniper.pro/telegram/usernames/oooo">NameSniper</a></td></tr>
-<tr><td>@zzzz</td><td>2022-11-28※</td><td>10,000 TON</td><td>約$17,000</td><td><a href="https://namesniper.pro/telegram/usernames/zzzz">NameSniper</a></td></tr>
-<tr><td>@xxxx</td><td>2022-12-05</td><td>105,000 TON</td><td>約$192,150</td><td><a href="https://salestracker.tg/usernames/xxxx">Sales Tracker</a></td></tr>
-<tr><td>@ssss</td><td>2022-12-05</td><td>11,025 TON</td><td>約$20,176</td><td><a href="https://salestracker.tg/usernames/ssss">Sales Tracker</a></td></tr>
-<tr><td>@bbbbb</td><td>2023-02-17</td><td>12,000 TON</td><td>約$27,720</td><td><a href="https://salestracker.tg/usernames/bbbbb">Sales Tracker</a></td></tr>
-<tr><td>@fffff</td><td>2025-09-28</td><td>16,775 TON</td><td>約$45,628</td><td><a href="https://namesniper.pro/telegram/usernames/fffff">NameSniper</a></td></tr>
-<tr><td>@zzzzz</td><td>2026-04-29※</td><td>87,000 TON</td><td>約$114,840</td><td><a href="https://namesniper.pro/telegram/usernames/zzzzz">NameSniper</a></td></tr>
-<tr><td>@ccccc</td><td>2026-05-29</td><td>77,778 TON</td><td>約$136,112</td><td><a href="https://namesniper.pro/telegram/usernames/ccccc">NameSniper</a></td></tr>
-<tr><td>@aaaaaa</td><td>2022-12-24</td><td>10,000 TON</td><td>約$24,500</td><td><a href="https://salestracker.tg/usernames/aaaaaa">Sales Tracker</a></td></tr>
-<tr><td>@zzzzzz</td><td>2023-03-29</td><td>1,103 TON</td><td>約$2,338</td><td><a href="https://namesniper.pro/telegram/usernames/zzzzzz">NameSniper</a></td></tr>
-<tr><td>@oooooo</td><td>2023-07-26</td><td>2,800 TON</td><td>約$3,808</td><td><a href="https://namesniper.pro/telegram/usernames/oooooo">NameSniper</a></td></tr>
-<tr><td>@ssssss</td><td>2026-12-11</td><td>57,300 TON</td><td>約$44,774</td><td><a href="https://salestracker.tg/usernames/ssssss">Sales Tracker</a></td></tr>
-<tr><td>@aaaaaaa</td><td>2026-10-12</td><td>20,000 TON</td><td>約$27,200</td><td><a href="https://salestracker.tg/usernames/aaaaaaa">Sales Tracker</a></td></tr></table>
-<p class="small">※落札入札日基準（実際の成立が約7日後の可能性）。参考：英字＋数字ゾロ目 @i88888 は104 TON、@xx88888 は186 TONと、純ゾロ目とは桁が違う。</p>
+<h2>1. 英字完全ゾロ目 全件リスト（4〜10文字 × a〜z ＝ 182名前）</h2>
+<p>NameSniperのオンチェーン記録（全182名前をAPIで取得）を主データとし、Sales Trackerで照合できた分は成立日・会場を補正した。ドル換算は成立日当日のTON終値（cryptopapi.dev、UTC日次終値）。現在の出品価格・入札額は含めていない。「確認できず」は両情報源で売却記録が見つからなかったという意味で、未売却の証明ではない。</p>
+<div class="tablewrap"><table class="data"><tr><th>文字数</th><th>売却確認</th><th>売却件数</th><th>最新売却 中央値</th><th>最新売却 範囲（TON）</th><th>最新売却 中央値（当時$）</th><th>最新売却 範囲（当時$）</th></tr>
+<tr><td>4文字</td><td>26／26（100%）</td><td>26件</td><td>9,408.98 TON</td><td>6,699.96〜105,000</td><td>$16,505</td><td>$11,643〜$192,482</td></tr>
+<tr><td>5文字</td><td>21／26（81%）</td><td>26件</td><td>5,900 TON</td><td>1,737〜86,999.99</td><td>$16,436</td><td>$2,984〜$213,365</td></tr>
+<tr><td>6文字</td><td>21／26（81%）</td><td>35件</td><td>1,900 TON</td><td>580〜57,300</td><td>$4,053</td><td>$996〜$44,775</td></tr>
+<tr><td>7文字</td><td>19／26（73%）</td><td>33件</td><td>1,038 TON</td><td>366〜20,000</td><td>$2,456</td><td>$730〜$27,186</td></tr>
+<tr><td>8文字</td><td>24／26（92%）</td><td>45件</td><td>384 TON</td><td>104〜3,000</td><td>$904</td><td>$223〜$7,356</td></tr>
+<tr><td>9文字</td><td>21／26（81%）</td><td>48件</td><td>150 TON</td><td>70〜2,450</td><td>$424</td><td>$189〜$3,067</td></tr>
+<tr><td>10文字</td><td>17／26（65%）</td><td>37件</td><td>185 TON</td><td>62〜400</td><td>$384</td><td>$218〜$1,188</td></tr>
+</table></div>
+<p class="small">中央値・範囲は「各名前の最新売却価格」を1名前1サンプルとして集計（複数回売却の名前による偏りを避けるため）。売却確認率は26文字中、売却記録が確認できた名前の割合。</p>
+<h3>文字数 × 文字マトリクス（最新売却：TON／当時$／成立日）</h3>
+<div class="tablewrap"><table class="data matrix"><tr><th class="sticky">文字数＼文字</th><th>a</th><th>b</th><th>c</th><th>d</th><th>e</th><th>f</th><th>g</th><th>h</th><th>i</th><th>j</th><th>k</th><th>l</th><th>m</th><th>n</th><th>o</th><th>p</th><th>q</th><th>r</th><th>s</th><th>t</th><th>u</th><th>v</th><th>w</th><th>x</th><th>y</th><th>z</th></tr>
+<tr><th class="sticky">4文字</th><td><strong>7,193</strong><br>$12,595<br><span class='small'>2022-11-23</span></td><td><strong>6,699.96</strong><br>$11,643<br><span class='small'>2022-11-24</span></td><td><strong>6,699.96</strong><br>$11,643<br><span class='small'>2022-11-24</span></td><td><strong>6,699.96</strong><br>$11,643<br><span class='small'>2022-11-24</span></td><td><strong>6,699.96</strong><br>$11,643<br><span class='small'>2022-11-24</span></td><td><strong>26,742</strong><br>$46,473<br><span class='small'>2022-11-24</span></td><td><strong>12,000</strong><br>$20,854<br><span class='small'>2022-11-24</span></td><td><strong>6,699.96</strong><br>$11,643<br><span class='small'>2022-11-24</span></td><td><strong>9,868</strong><br>$17,149<br><span class='small'>2022-11-24</span></td><td><strong>8,949.96</strong><br>$15,962<br><span class='small'>2022-11-17</span></td><td><strong>8,949.96</strong><br>$15,962<br><span class='small'>2022-11-17</span></td><td><strong>7,899.96</strong><br>$13,729<br><span class='small'>2022-11-24</span></td><td><strong>8,949.96</strong><br>$15,962<br><span class='small'>2022-11-17</span></td><td><strong>8,949.96</strong><br>$15,962<br><span class='small'>2022-11-17</span></td><td><strong>8,949.96</strong><br>$15,962<br><span class='small'>2022-11-17</span></td><td><strong>11,676</strong><br>$21,011<br><span class='small'>2022-12-01</span></td><td><strong>8,949.96</strong><br>$15,962<br><span class='small'>2022-11-17</span></td><td><strong>9,999.96</strong><br>$17,049<br><span class='small'>2022-11-28</span></td><td><strong>11,025</strong><br>$20,211<br><span class='small'>2022-12-05</span></td><td><strong>19,845</strong><br>$36,379<br><span class='small'>2022-12-05</span></td><td><strong>9,999.96</strong><br>$17,049<br><span class='small'>2022-11-28</span></td><td><strong>9,999.96</strong><br>$17,049<br><span class='small'>2022-11-28</span></td><td><strong>9,999.96</strong><br>$17,049<br><span class='small'>2022-11-28</span></td><td><strong>105,000</strong><br>$192,482<br><span class='small'>2022-12-05</span></td><td><strong>9,999.96</strong><br>$17,049<br><span class='small'>2022-11-28</span></td><td><strong>9,999.96</strong><br>$17,049<br><span class='small'>2022-11-28</span></td></tr>
+<tr><th class="sticky">5文字</th><td><strong>15,999.96</strong><br>$37,760<br><span class='small'>2022-12-16</span></td><td><strong>12,000</strong><br>$27,713<br><span class='small'>2023-02-17</span></td><td><strong>77,777.77</strong><br>$135,847<br><span class='small'>2026-05-29</span></td><td><strong>5,900</strong><br>$10,496<br><span class='small'>2022-11-07</span></td><td><strong>5,040</strong><br>$11,165<br><span class='small'>2023-01-13</span></td><td><strong>16,775</strong><br>$45,705<br><span class='small'>2025-09-28</span></td><td class="none">確認できず</td><td><strong>5,000</strong><br>$11,889<br><span class='small'>2023-03-12</span></td><td class="none">確認できず</td><td><strong>1,737</strong><br>$2,984<br><span class='small'>2022-11-21</span></td><td><strong>5,481</strong><br>$25,768<br><span class='small'>2024-11-04</span></td><td class="none">確認できず</td><td><strong>7,277</strong><br>$10,173<br><span class='small'>2023-07-20</span></td><td><strong>4,999.99</strong><br>$27,521<br><span class='small'>2024-11-11</span></td><td><strong>5,449.96</strong><br>$11,382<br><span class='small'>2023-03-30</span></td><td><strong>4,199.99</strong><br>$29,892<br><span class='small'>2024-06-18</span></td><td><strong>7,703</strong><br>$17,710<br><span class='small'>2023-02-16</span></td><td><strong>6,720</strong><br>$16,436<br><span class='small'>2022-12-24</span></td><td><strong>3,500</strong><br>$10,987<br><span class='small'>2025-05-18</span></td><td class="none">確認できず</td><td><strong>4,299.96</strong><br>$9,389<br><span class='small'>2023-12-16</span></td><td class="none">確認できず</td><td><strong>2,083</strong><br>$4,892<br><span class='small'>2024-01-01</span></td><td><strong>7,974</strong><br>$14,618<br><span class='small'>2022-12-05</span></td><td><strong>49,999.99</strong><br>$86,007<br><span class='small'>2026-01-16</span></td><td><strong>86,999.99</strong><br>$213,365<br><span class='small'>2026-05-06</span></td></tr>
+<tr><th class="sticky">6文字</th><td><strong>10,000</strong><br>$24,458<br><span class='small'>2022-12-24</span></td><td><strong>2,000</strong><br>$4,053<br><span class='small'>2023-05-23</span></td><td class="none">確認できず</td><td><strong>772</strong><br>$1,285<br><span class='small'>2022-11-14</span></td><td><strong>1,500</strong><br>$8,368<br><span class='small'>2024-11-18</span></td><td><strong>6,218</strong><br>$19,069<br><span class='small'>2025-09-21</span></td><td><strong>1,103</strong><br>$2,380<br><span class='small'>2022-12-27</span></td><td><strong>900</strong><br>$2,825<br><span class='small'>2025-05-18</span></td><td><strong>10,500</strong><br>$13,099<br><span class='small'>2026-04-09</span></td><td><strong>580</strong><br>$996<br><span class='small'>2022-11-21</span></td><td><strong>2,475</strong><br>$12,155<br><span class='small'>2024-11-07</span></td><td class="none">確認できず</td><td class="none">確認できず</td><td><strong>1,900</strong><br>$10,686<br><span class='small'>2024-12-29</span></td><td><strong>2,800</strong><br>$3,800<br><span class='small'>2023-07-26</span></td><td><strong>5,639</strong><br>$17,294<br><span class='small'>2025-09-21</span></td><td class="none">確認できず</td><td><strong>1,600</strong><br>$7,987<br><span class='small'>2024-10-30</span></td><td><strong>57,300</strong><br>$44,775<br><span class='small'>2026-12-11</span></td><td><strong>1,342</strong><br>$3,167<br><span class='small'>2022-12-16</span></td><td><strong>2,588</strong><br>$3,908<br><span class='small'>2023-06-13</span></td><td><strong>2,000</strong><br>$9,984<br><span class='small'>2024-10-30</span></td><td><strong>1,200</strong><br>$2,630<br><span class='small'>2023-04-12</span></td><td class="none">確認できず</td><td><strong>1,111</strong><br>$2,423<br><span class='small'>2022-12-31</span></td><td><strong>1,103</strong><br>$2,343<br><span class='small'>2023-03-29</span></td></tr>
+<tr><th class="sticky">7文字</th><td><strong>20,000</strong><br>$27,186<br><span class='small'>2026-10-12</span></td><td class="none">確認できず</td><td><strong>900</strong><br>$2,077<br><span class='small'>2023-01-20</span></td><td><strong>1,688</strong><br>$4,256<br><span class='small'>2022-12-17</span></td><td><strong>2,200</strong><br>$7,435<br><span class='small'>2025-08-23</span></td><td><strong>399</strong><br>$730<br><span class='small'>2022-12-10</span></td><td><strong>500</strong><br>$1,263<br><span class='small'>2023-03-01</span></td><td><strong>2,200</strong><br>$8,092<br><span class='small'>2025-03-26</span></td><td><strong>1,800</strong><br>$5,328<br><span class='small'>2025-06-17</span></td><td class="none">確認できず</td><td><strong>1,038</strong><br>$2,456<br><span class='small'>2023-11-25</span></td><td class="none">確認できず</td><td><strong>2,390</strong><br>$8,003<br><span class='small'>2025-08-10</span></td><td><strong>1,333</strong><br>$3,900<br><span class='small'>2025-03-14</span></td><td><strong>1,000</strong><br>$4,927<br><span class='small'>2024-11-08</span></td><td><strong>366</strong><br>$877<br><span class='small'>2022-12-20</span></td><td><strong>1,100</strong><br>$2,320<br><span class='small'>2022-12-29</span></td><td><strong>508</strong><br>$1,108<br><span class='small'>2023-01-05</span></td><td class="none">確認できず</td><td><strong>800</strong><br>$1,771<br><span class='small'>2023-01-03</span></td><td><strong>650</strong><br>$1,603<br><span class='small'>2023-03-17</span></td><td class="none">確認できず</td><td><strong>1,500</strong><br>$4,463<br><span class='small'>2025-06-15</span></td><td class="none">確認できず</td><td class="none">確認できず</td><td><strong>800</strong><br>$1,557<br><span class='small'>2023-05-11</span></td></tr>
+<tr><th class="sticky">8文字</th><td><strong>515</strong><br>$1,151<br><span class='small'>2023-03-10</span></td><td><strong>3,000</strong><br>$4,058<br><span class='small'>2026-09-14</span></td><td><strong>245</strong><br>$442<br><span class='small'>2022-12-04</span></td><td><strong>110</strong><br>$223<br><span class='small'>2022-12-11</span></td><td><strong>850</strong><br>$1,748<br><span class='small'>2023-10-07</span></td><td><strong>110</strong><br>$223<br><span class='small'>2022-12-11</span></td><td><strong>298</strong><br>$553<br><span class='small'>2022-12-09</span></td><td><strong>450</strong><br>$677<br><span class='small'>2023-06-11</span></td><td><strong>945</strong><br>$1,355<br><span class='small'>2026-09-06</span></td><td><strong>400</strong><br>$893<br><span class='small'>2023-04-26</span></td><td><strong>195</strong><br>$480<br><span class='small'>2022-12-14</span></td><td><strong>950</strong><br>$1,935<br><span class='small'>2023-10-03</span></td><td class="none">確認できず</td><td><strong>1,218</strong><br>$3,553<br><span class='small'>2025-04-06</span></td><td><strong>368</strong><br>$627<br><span class='small'>2022-11-28</span></td><td><strong>110</strong><br>$277<br><span class='small'>2022-12-17</span></td><td><strong>200</strong><br>$454<br><span class='small'>2023-01-21</span></td><td><strong>550</strong><br>$1,169<br><span class='small'>2023-10-24</span></td><td><strong>2,000</strong><br>$7,356<br><span class='small'>2025-03-26</span></td><td><strong>104</strong><br>$226<br><span class='small'>2023-02-10</span></td><td><strong>522</strong><br>$915<br><span class='small'>2023-06-04</span></td><td><strong>975</strong><br>$1,910<br><span class='small'>2023-10-16</span></td><td><strong>250</strong><br>$1,309<br><span class='small'>2024-11-14</span></td><td class="none">確認できず</td><td><strong>110</strong><br>$270<br><span class='small'>2023-02-27</span></td><td><strong>195</strong><br>$1,258<br><span class='small'>2024-11-29</span></td></tr>
+<tr><th class="sticky">9文字</th><td><strong>2,450</strong><br>$3,067<br><span class='small'>2026-03-03</span></td><td><strong>104</strong><br>$218<br><span class='small'>2022-12-30</span></td><td class="none">確認できず</td><td><strong>104</strong><br>$249<br><span class='small'>2022-12-20</span></td><td><strong>104</strong><br>$211<br><span class='small'>2022-12-11</span></td><td><strong>990</strong><br>$1,531<br><span class='small'>2025-12-14</span></td><td><strong>116</strong><br>$215<br><span class='small'>2022-12-09</span></td><td><strong>70</strong><br>$556<br><span class='small'>2024-06-16</span></td><td><strong>350</strong><br>$2,300<br><span class='small'>2024-12-02</span></td><td class="none">確認できず</td><td><strong>71</strong><br>$273<br><span class='small'>2025-02-14</span></td><td><strong>224</strong><br>$410<br><span class='small'>2022-12-10</span></td><td><strong>150</strong><br>$565<br><span class='small'>2025-02-23</span></td><td><strong>225</strong><br>$1,335<br><span class='small'>2024-04-22</span></td><td class="none">確認できず</td><td><strong>75</strong><br>$189<br><span class='small'>2022-12-17</span></td><td class="none">確認できず</td><td><strong>104</strong><br>$227<br><span class='small'>2023-03-23</span></td><td><strong>235</strong><br>$493<br><span class='small'>2022-12-30</span></td><td><strong>150</strong><br>$314<br><span class='small'>2023-03-24</span></td><td><strong>104</strong><br>$255<br><span class='small'>2023-02-27</span></td><td><strong>1,200</strong><br>$1,943<br><span class='small'>2025-12-08</span></td><td><strong>120</strong><br>$674<br><span class='small'>2024-09-24</span></td><td class="none">確認できず</td><td><strong>212</strong><br>$445<br><span class='small'>2022-12-30</span></td><td><strong>180</strong><br>$424<br><span class='small'>2023-09-21</span></td></tr>
+<tr><th class="sticky">10文字</th><td><strong>325</strong><br>$558<br><span class='small'>2023-09-10</span></td><td><strong>104</strong><br>$218<br><span class='small'>2023-03-24</span></td><td><strong>104</strong><br>$255<br><span class='small'>2023-02-27</span></td><td class="none">確認できず</td><td class="none">確認できず</td><td><strong>94</strong><br>$591<br><span class='small'>2024-06-01</span></td><td class="none">確認できず</td><td><strong>116</strong><br>$238<br><span class='small'>2023-05-08</span></td><td><strong>250</strong><br>$925<br><span class='small'>2025-03-29</span></td><td><strong>400</strong><br>$1,188<br><span class='small'>2025-05-26</span></td><td class="none">確認できず</td><td class="none">確認できず</td><td><strong>150</strong><br>$322<br><span class='small'>2023-09-25</span></td><td class="none">確認できず</td><td class="none">確認できず</td><td><strong>220</strong><br>$384<br><span class='small'>2023-08-31</span></td><td><strong>221</strong><br>$683<br><span class='small'>2025-05-30</span></td><td><strong>200</strong><br>$428<br><span class='small'>2023-10-25</span></td><td class="none">確認できず</td><td><strong>104</strong><br>$218<br><span class='small'>2023-03-24</span></td><td><strong>185</strong><br>$373<br><span class='small'>2023-10-02</span></td><td><strong>350</strong><br>$751<br><span class='small'>2023-09-25</span></td><td><strong>62</strong><br>$330<br><span class='small'>2024-10-14</span></td><td class="none">確認できず</td><td><strong>116</strong><br>$242<br><span class='small'>2023-03-27</span></td><td><strong>210</strong><br>$495<br><span class='small'>2023-09-21</span></td></tr>
+</table></div>
+<h3>各ゾロ目の最新売却リスト（全182名前）</h3>
+<details open><summary>4文字（売却確認 26／26、中央値 9,408.98 TON）</summary>
+<div class="tablewrap"><table class="data"><tr><th>名前</th><th>最新売却 TON</th><th>当時$</th><th>成立日</th><th>売却回数</th><th>出典</th></tr>
+<tr><td>@aaaa</td><td>7,193</td><td>$12,595</td><td>2022-11-23</td><td>1</td><td><a href="https://namesniper.pro/telegram/usernames/aaaa">NameSniper</a>／<a href="https://salestracker.tg/usernames/aaaa">Sales Tracker</a></td></tr>
+<tr><td>@bbbb</td><td>6,699.96</td><td>$11,643</td><td>2022-11-24</td><td>1</td><td><a href="https://namesniper.pro/telegram/usernames/bbbb">NameSniper</a>／<a href="https://salestracker.tg/usernames/bbbb">Sales Tracker</a></td></tr>
+<tr><td>@cccc</td><td>6,699.96</td><td>$11,643</td><td>2022-11-24</td><td>1</td><td><a href="https://namesniper.pro/telegram/usernames/cccc">NameSniper</a>／<a href="https://salestracker.tg/usernames/cccc">Sales Tracker</a></td></tr>
+<tr><td>@dddd</td><td>6,699.96</td><td>$11,643</td><td>2022-11-24</td><td>1</td><td><a href="https://namesniper.pro/telegram/usernames/dddd">NameSniper</a>／<a href="https://salestracker.tg/usernames/dddd">Sales Tracker</a></td></tr>
+<tr><td>@eeee</td><td>6,699.96</td><td>$11,643</td><td>2022-11-24</td><td>1</td><td><a href="https://namesniper.pro/telegram/usernames/eeee">NameSniper</a>／<a href="https://salestracker.tg/usernames/eeee">Sales Tracker</a></td></tr>
+<tr><td>@ffff</td><td>26,742</td><td>$46,473</td><td>2022-11-24</td><td>1</td><td><a href="https://namesniper.pro/telegram/usernames/ffff">NameSniper</a>／<a href="https://salestracker.tg/usernames/ffff">Sales Tracker</a></td></tr>
+<tr><td>@gggg</td><td>12,000</td><td>$20,854</td><td>2022-11-24</td><td>1</td><td><a href="https://namesniper.pro/telegram/usernames/gggg">NameSniper</a>／<a href="https://salestracker.tg/usernames/gggg">Sales Tracker</a></td></tr>
+<tr><td>@hhhh</td><td>6,699.96</td><td>$11,643</td><td>2022-11-24</td><td>1</td><td><a href="https://namesniper.pro/telegram/usernames/hhhh">NameSniper</a>／<a href="https://salestracker.tg/usernames/hhhh">Sales Tracker</a></td></tr>
+<tr><td>@iiii</td><td>9,868</td><td>$17,149</td><td>2022-11-24</td><td>1</td><td><a href="https://namesniper.pro/telegram/usernames/iiii">NameSniper</a>／<a href="https://salestracker.tg/usernames/iiii">Sales Tracker</a></td></tr>
+<tr><td>@jjjj</td><td>8,949.96</td><td>$15,962</td><td>2022-11-17</td><td>1</td><td><a href="https://namesniper.pro/telegram/usernames/jjjj">NameSniper</a></td></tr>
+<tr><td>@kkkk</td><td>8,949.96</td><td>$15,962</td><td>2022-11-17</td><td>1</td><td><a href="https://namesniper.pro/telegram/usernames/kkkk">NameSniper</a></td></tr>
+<tr><td>@llll</td><td>7,899.96</td><td>$13,729</td><td>2022-11-24</td><td>1</td><td><a href="https://namesniper.pro/telegram/usernames/llll">NameSniper</a></td></tr>
+<tr><td>@mmmm</td><td>8,949.96</td><td>$15,962</td><td>2022-11-17</td><td>1</td><td><a href="https://namesniper.pro/telegram/usernames/mmmm">NameSniper</a></td></tr>
+<tr><td>@nnnn</td><td>8,949.96</td><td>$15,962</td><td>2022-11-17</td><td>1</td><td><a href="https://namesniper.pro/telegram/usernames/nnnn">NameSniper</a></td></tr>
+<tr><td>@oooo</td><td>8,949.96</td><td>$15,962</td><td>2022-11-17</td><td>1</td><td><a href="https://namesniper.pro/telegram/usernames/oooo">NameSniper</a></td></tr>
+<tr><td>@pppp</td><td>11,676</td><td>$21,011</td><td>2022-12-01</td><td>1</td><td><a href="https://namesniper.pro/telegram/usernames/pppp">NameSniper</a></td></tr>
+<tr><td>@qqqq</td><td>8,949.96</td><td>$15,962</td><td>2022-11-17</td><td>1</td><td><a href="https://namesniper.pro/telegram/usernames/qqqq">NameSniper</a></td></tr>
+<tr><td>@rrrr</td><td>9,999.96</td><td>$17,049</td><td>2022-11-28</td><td>1</td><td><a href="https://namesniper.pro/telegram/usernames/rrrr">NameSniper</a></td></tr>
+<tr><td>@ssss</td><td>11,025</td><td>$20,211</td><td>2022-12-05</td><td>1</td><td><a href="https://namesniper.pro/telegram/usernames/ssss">NameSniper</a></td></tr>
+<tr><td>@tttt</td><td>19,845</td><td>$36,379</td><td>2022-12-05</td><td>1</td><td><a href="https://namesniper.pro/telegram/usernames/tttt">NameSniper</a></td></tr>
+<tr><td>@uuuu</td><td>9,999.96</td><td>$17,049</td><td>2022-11-28</td><td>1</td><td><a href="https://namesniper.pro/telegram/usernames/uuuu">NameSniper</a></td></tr>
+<tr><td>@vvvv</td><td>9,999.96</td><td>$17,049</td><td>2022-11-28</td><td>1</td><td><a href="https://namesniper.pro/telegram/usernames/vvvv">NameSniper</a></td></tr>
+<tr><td>@wwww</td><td>9,999.96</td><td>$17,049</td><td>2022-11-28</td><td>1</td><td><a href="https://namesniper.pro/telegram/usernames/wwww">NameSniper</a></td></tr>
+<tr><td>@xxxx</td><td>105,000</td><td>$192,482</td><td>2022-12-05</td><td>1</td><td><a href="https://namesniper.pro/telegram/usernames/xxxx">NameSniper</a></td></tr>
+<tr><td>@yyyy</td><td>9,999.96</td><td>$17,049</td><td>2022-11-28</td><td>1</td><td><a href="https://namesniper.pro/telegram/usernames/yyyy">NameSniper</a></td></tr>
+<tr><td>@zzzz</td><td>9,999.96</td><td>$17,049</td><td>2022-11-28</td><td>1</td><td><a href="https://namesniper.pro/telegram/usernames/zzzz">NameSniper</a></td></tr>
+</table></div></details>
+<details open><summary>5文字（売却確認 21／26、中央値 5,900 TON）</summary>
+<div class="tablewrap"><table class="data"><tr><th>名前</th><th>最新売却 TON</th><th>当時$</th><th>成立日</th><th>売却回数</th><th>出典</th></tr>
+<tr><td>@aaaaa</td><td>15,999.96</td><td>$37,760</td><td>2022-12-16</td><td>1</td><td><a href="https://namesniper.pro/telegram/usernames/aaaaa">NameSniper</a>／<a href="https://salestracker.tg/usernames/aaaaa">Sales Tracker</a></td></tr>
+<tr><td>@bbbbb</td><td>12,000</td><td>$27,713</td><td>2023-02-17</td><td>1</td><td><a href="https://namesniper.pro/telegram/usernames/bbbbb">NameSniper</a></td></tr>
+<tr><td>@ccccc</td><td>77,777.77</td><td>$135,847</td><td>2026-05-29</td><td>1</td><td><a href="https://namesniper.pro/telegram/usernames/ccccc">NameSniper</a></td></tr>
+<tr><td>@ddddd</td><td>5,900</td><td>$10,496</td><td>2022-11-07</td><td>1</td><td><a href="https://namesniper.pro/telegram/usernames/ddddd">NameSniper</a></td></tr>
+<tr><td>@eeeee</td><td>5,040</td><td>$11,165</td><td>2023-01-13</td><td>1</td><td><a href="https://namesniper.pro/telegram/usernames/eeeee">NameSniper</a></td></tr>
+<tr><td>@fffff</td><td>16,775</td><td>$45,705</td><td>2025-09-28</td><td>1</td><td><a href="https://namesniper.pro/telegram/usernames/fffff">NameSniper</a></td></tr>
+<tr><td>@ggggg</td><td colspan="4" class="none">売却記録を確認できず</td><td><a href="https://namesniper.pro/telegram/usernames/ggggg">NameSniper</a></td></tr>
+<tr><td>@hhhhh</td><td>5,000</td><td>$11,889</td><td>2023-03-12</td><td>2</td><td><a href="https://namesniper.pro/telegram/usernames/hhhhh">NameSniper</a>／<a href="https://salestracker.tg/usernames/hhhhh">Sales Tracker</a></td></tr>
+<tr><td>@iiiii</td><td colspan="4" class="none">売却記録を確認できず</td><td><a href="https://namesniper.pro/telegram/usernames/iiiii">NameSniper</a></td></tr>
+<tr><td>@jjjjj</td><td>1,737</td><td>$2,984</td><td>2022-11-21</td><td>1</td><td><a href="https://namesniper.pro/telegram/usernames/jjjjj">NameSniper</a>／<a href="https://salestracker.tg/usernames/jjjjj">Sales Tracker</a></td></tr>
+<tr><td>@kkkkk</td><td>5,481</td><td>$25,768</td><td>2024-11-04</td><td>3</td><td><a href="https://namesniper.pro/telegram/usernames/kkkkk">NameSniper</a>／<a href="https://salestracker.tg/usernames/kkkkk">Sales Tracker</a></td></tr>
+<tr><td>@lllll</td><td colspan="4" class="none">売却記録を確認できず</td><td><a href="https://namesniper.pro/telegram/usernames/lllll">NameSniper</a></td></tr>
+<tr><td>@mmmmm</td><td>7,277</td><td>$10,173</td><td>2023-07-20</td><td>1</td><td><a href="https://namesniper.pro/telegram/usernames/mmmmm">NameSniper</a>／<a href="https://salestracker.tg/usernames/mmmmm">Sales Tracker</a></td></tr>
+<tr><td>@nnnnn</td><td>4,999.99</td><td>$27,521</td><td>2024-11-11</td><td>1</td><td><a href="https://namesniper.pro/telegram/usernames/nnnnn">NameSniper</a>／<a href="https://salestracker.tg/usernames/nnnnn">Sales Tracker</a></td></tr>
+<tr><td>@ooooo</td><td>5,449.96</td><td>$11,382</td><td>2023-03-30</td><td>1</td><td><a href="https://namesniper.pro/telegram/usernames/ooooo">NameSniper</a>／<a href="https://salestracker.tg/usernames/ooooo">Sales Tracker</a></td></tr>
+<tr><td>@ppppp</td><td>4,199.99</td><td>$29,892</td><td>2024-06-18</td><td>1</td><td><a href="https://namesniper.pro/telegram/usernames/ppppp">NameSniper</a>／<a href="https://salestracker.tg/usernames/ppppp">Sales Tracker</a></td></tr>
+<tr><td>@qqqqq</td><td>7,703</td><td>$17,710</td><td>2023-02-16</td><td>1</td><td><a href="https://namesniper.pro/telegram/usernames/qqqqq">NameSniper</a>／<a href="https://salestracker.tg/usernames/qqqqq">Sales Tracker</a></td></tr>
+<tr><td>@rrrrr</td><td>6,720</td><td>$16,436</td><td>2022-12-24</td><td>1</td><td><a href="https://namesniper.pro/telegram/usernames/rrrrr">NameSniper</a>／<a href="https://salestracker.tg/usernames/rrrrr">Sales Tracker</a></td></tr>
+<tr><td>@sssss</td><td>3,500</td><td>$10,987</td><td>2025-05-18</td><td>2</td><td><a href="https://salestracker.tg/usernames/sssss">Sales Tracker</a></td></tr>
+<tr><td>@ttttt</td><td colspan="4" class="none">売却記録を確認できず</td><td><a href="https://namesniper.pro/telegram/usernames/ttttt">NameSniper</a></td></tr>
+<tr><td>@uuuuu</td><td>4,299.96</td><td>$9,389</td><td>2023-12-16</td><td>1</td><td><a href="https://namesniper.pro/telegram/usernames/uuuuu">NameSniper</a>／<a href="https://salestracker.tg/usernames/uuuuu">Sales Tracker</a></td></tr>
+<tr><td>@vvvvv</td><td colspan="4" class="none">売却記録を確認できず</td><td><a href="https://namesniper.pro/telegram/usernames/vvvvv">NameSniper</a></td></tr>
+<tr><td>@wwwww</td><td>2,083</td><td>$4,892</td><td>2024-01-01</td><td>2</td><td><a href="https://namesniper.pro/telegram/usernames/wwwww">NameSniper</a>／<a href="https://salestracker.tg/usernames/wwwww">Sales Tracker</a></td></tr>
+<tr><td>@xxxxx</td><td>7,974</td><td>$14,618</td><td>2022-12-05</td><td>1</td><td><a href="https://namesniper.pro/telegram/usernames/xxxxx">NameSniper</a>／<a href="https://salestracker.tg/usernames/xxxxx">Sales Tracker</a></td></tr>
+<tr><td>@yyyyy</td><td>49,999.99</td><td>$86,007</td><td>2026-01-16</td><td>1</td><td><a href="https://namesniper.pro/telegram/usernames/yyyyy">NameSniper</a>／<a href="https://salestracker.tg/usernames/yyyyy">Sales Tracker</a></td></tr>
+<tr><td>@zzzzz</td><td>86,999.99</td><td>$213,365</td><td>2026-05-06</td><td>1</td><td><a href="https://namesniper.pro/telegram/usernames/zzzzz">NameSniper</a>／<a href="https://salestracker.tg/usernames/zzzzz">Sales Tracker</a></td></tr>
+</table></div></details>
+<details open><summary>6文字（売却確認 21／26、中央値 1,900 TON）</summary>
+<div class="tablewrap"><table class="data"><tr><th>名前</th><th>最新売却 TON</th><th>当時$</th><th>成立日</th><th>売却回数</th><th>出典</th></tr>
+<tr><td>@aaaaaa</td><td>10,000</td><td>$24,458</td><td>2022-12-24</td><td>1</td><td><a href="https://salestracker.tg/usernames/aaaaaa">Sales Tracker</a></td></tr>
+<tr><td>@bbbbbb</td><td>2,000</td><td>$4,053</td><td>2023-05-23</td><td>1</td><td><a href="https://salestracker.tg/usernames/bbbbbb">Sales Tracker</a></td></tr>
+<tr><td>@cccccc</td><td colspan="4" class="none">売却記録を確認できず</td><td><a href="https://namesniper.pro/telegram/usernames/cccccc">NameSniper</a></td></tr>
+<tr><td>@dddddd</td><td>772</td><td>$1,285</td><td>2022-11-14</td><td>1</td><td><a href="https://namesniper.pro/telegram/usernames/dddddd">NameSniper</a>／<a href="https://salestracker.tg/usernames/dddddd">Sales Tracker</a></td></tr>
+<tr><td>@eeeeee</td><td>1,500</td><td>$8,368</td><td>2024-11-18</td><td>2</td><td><a href="https://namesniper.pro/telegram/usernames/eeeeee">NameSniper</a>／<a href="https://salestracker.tg/usernames/eeeeee">Sales Tracker</a></td></tr>
+<tr><td>@ffffff</td><td>6,218</td><td>$19,069</td><td>2025-09-21</td><td>1</td><td><a href="https://namesniper.pro/telegram/usernames/ffffff">NameSniper</a>／<a href="https://salestracker.tg/usernames/ffffff">Sales Tracker</a></td></tr>
+<tr><td>@gggggg</td><td>1,103</td><td>$2,380</td><td>2022-12-27</td><td>1</td><td><a href="https://namesniper.pro/telegram/usernames/gggggg">NameSniper</a>／<a href="https://salestracker.tg/usernames/gggggg">Sales Tracker</a></td></tr>
+<tr><td>@hhhhhh</td><td>900</td><td>$2,825</td><td>2025-05-18</td><td>4</td><td><a href="https://salestracker.tg/usernames/hhhhhh">Sales Tracker</a></td></tr>
+<tr><td>@iiiiii</td><td>10,500</td><td>$13,099</td><td>2026-04-09</td><td>6</td><td><a href="https://namesniper.pro/telegram/usernames/iiiiii">NameSniper</a>／<a href="https://salestracker.tg/usernames/iiiiii">Sales Tracker</a></td></tr>
+<tr><td>@jjjjjj</td><td>580</td><td>$996</td><td>2022-11-21</td><td>1</td><td><a href="https://namesniper.pro/telegram/usernames/jjjjjj">NameSniper</a></td></tr>
+<tr><td>@kkkkkk</td><td>2,475</td><td>$12,155</td><td>2024-11-07</td><td>1</td><td><a href="https://namesniper.pro/telegram/usernames/kkkkkk">NameSniper</a></td></tr>
+<tr><td>@llllll</td><td colspan="4" class="none">売却記録を確認できず</td><td><a href="https://namesniper.pro/telegram/usernames/llllll">NameSniper</a></td></tr>
+<tr><td>@mmmmmm</td><td colspan="4" class="none">売却記録を確認できず</td><td><a href="https://namesniper.pro/telegram/usernames/mmmmmm">NameSniper</a></td></tr>
+<tr><td>@nnnnnn</td><td>1,900</td><td>$10,686</td><td>2024-12-29</td><td>2</td><td><a href="https://namesniper.pro/telegram/usernames/nnnnnn">NameSniper</a></td></tr>
+<tr><td>@oooooo</td><td>2,800</td><td>$3,800</td><td>2023-07-26</td><td>1</td><td><a href="https://namesniper.pro/telegram/usernames/oooooo">NameSniper</a></td></tr>
+<tr><td>@pppppp</td><td>5,639</td><td>$17,294</td><td>2025-09-21</td><td>1</td><td><a href="https://namesniper.pro/telegram/usernames/pppppp">NameSniper</a></td></tr>
+<tr><td>@qqqqqq</td><td colspan="4" class="none">売却記録を確認できず</td><td><a href="https://namesniper.pro/telegram/usernames/qqqqqq">NameSniper</a></td></tr>
+<tr><td>@rrrrrr</td><td>1,600</td><td>$7,987</td><td>2024-10-30</td><td>1</td><td><a href="https://namesniper.pro/telegram/usernames/rrrrrr">NameSniper</a></td></tr>
+<tr><td>@ssssss</td><td>57,300</td><td>$44,775</td><td>2026-12-11</td><td>3</td><td><a href="https://namesniper.pro/telegram/usernames/ssssss">NameSniper</a></td></tr>
+<tr><td>@tttttt</td><td>1,342</td><td>$3,167</td><td>2022-12-16</td><td>1</td><td><a href="https://namesniper.pro/telegram/usernames/tttttt">NameSniper</a></td></tr>
+<tr><td>@uuuuuu</td><td>2,588</td><td>$3,908</td><td>2023-06-13</td><td>2</td><td><a href="https://namesniper.pro/telegram/usernames/uuuuuu">NameSniper</a></td></tr>
+<tr><td>@vvvvvv</td><td>2,000</td><td>$9,984</td><td>2024-10-30</td><td>2</td><td><a href="https://namesniper.pro/telegram/usernames/vvvvvv">NameSniper</a></td></tr>
+<tr><td>@wwwwww</td><td>1,200</td><td>$2,630</td><td>2023-04-12</td><td>1</td><td><a href="https://namesniper.pro/telegram/usernames/wwwwww">NameSniper</a></td></tr>
+<tr><td>@xxxxxx</td><td colspan="4" class="none">売却記録を確認できず</td><td><a href="https://namesniper.pro/telegram/usernames/xxxxxx">NameSniper</a></td></tr>
+<tr><td>@yyyyyy</td><td>1,111</td><td>$2,423</td><td>2022-12-31</td><td>1</td><td><a href="https://namesniper.pro/telegram/usernames/yyyyyy">NameSniper</a></td></tr>
+<tr><td>@zzzzzz</td><td>1,103</td><td>$2,343</td><td>2023-03-29</td><td>1</td><td><a href="https://namesniper.pro/telegram/usernames/zzzzzz">NameSniper</a></td></tr>
+</table></div></details>
+<details><summary>7文字（売却確認 19／26、中央値 1,038 TON）</summary>
+<div class="tablewrap"><table class="data"><tr><th>名前</th><th>最新売却 TON</th><th>当時$</th><th>成立日</th><th>売却回数</th><th>出典</th></tr>
+<tr><td>@aaaaaaa</td><td>20,000</td><td>$27,186</td><td>2026-10-12</td><td>3</td><td><a href="https://namesniper.pro/telegram/usernames/aaaaaaa">NameSniper</a>／<a href="https://salestracker.tg/usernames/aaaaaaa">Sales Tracker</a></td></tr>
+<tr><td>@bbbbbbb</td><td colspan="4" class="none">売却記録を確認できず</td><td><a href="https://namesniper.pro/telegram/usernames/bbbbbbb">NameSniper</a></td></tr>
+<tr><td>@ccccccc</td><td>900</td><td>$2,077</td><td>2023-01-20</td><td>1</td><td><a href="https://salestracker.tg/usernames/ccccccc">Sales Tracker</a></td></tr>
+<tr><td>@ddddddd</td><td>1,688</td><td>$4,256</td><td>2022-12-17</td><td>2</td><td><a href="https://namesniper.pro/telegram/usernames/ddddddd">NameSniper</a>／<a href="https://salestracker.tg/usernames/ddddddd">Sales Tracker</a></td></tr>
+<tr><td>@eeeeeee</td><td>2,200</td><td>$7,435</td><td>2025-08-23</td><td>2</td><td><a href="https://namesniper.pro/telegram/usernames/eeeeeee">NameSniper</a>／<a href="https://salestracker.tg/usernames/eeeeeee">Sales Tracker</a></td></tr>
+<tr><td>@fffffff</td><td>399</td><td>$730</td><td>2022-12-10</td><td>1</td><td><a href="https://namesniper.pro/telegram/usernames/fffffff">NameSniper</a>／<a href="https://salestracker.tg/usernames/fffffff">Sales Tracker</a></td></tr>
+<tr><td>@ggggggg</td><td>500</td><td>$1,263</td><td>2023-03-01</td><td>1</td><td><a href="https://namesniper.pro/telegram/usernames/ggggggg">NameSniper</a></td></tr>
+<tr><td>@hhhhhhh</td><td>2,200</td><td>$8,092</td><td>2025-03-26</td><td>3</td><td><a href="https://namesniper.pro/telegram/usernames/hhhhhhh">NameSniper</a></td></tr>
+<tr><td>@iiiiiii</td><td>1,800</td><td>$5,328</td><td>2025-06-17</td><td>2</td><td><a href="https://namesniper.pro/telegram/usernames/iiiiiii">NameSniper</a>／<a href="https://salestracker.tg/usernames/iiiiiii">Sales Tracker</a></td></tr>
+<tr><td>@jjjjjjj</td><td colspan="4" class="none">売却記録を確認できず</td><td><a href="https://namesniper.pro/telegram/usernames/jjjjjjj">NameSniper</a></td></tr>
+<tr><td>@kkkkkkk</td><td>1,038</td><td>$2,456</td><td>2023-11-25</td><td>2</td><td><a href="https://namesniper.pro/telegram/usernames/kkkkkkk">NameSniper</a>／<a href="https://salestracker.tg/usernames/kkkkkkkk">Sales Tracker</a></td></tr>
+<tr><td>@lllllll</td><td colspan="4" class="none">売却記録を確認できず</td><td><a href="https://namesniper.pro/telegram/usernames/lllllll">NameSniper</a></td></tr>
+<tr><td>@mmmmmmm</td><td>2,390</td><td>$8,003</td><td>2025-08-10</td><td>2</td><td><a href="https://namesniper.pro/telegram/usernames/mmmmmmm">NameSniper</a>／<a href="https://salestracker.tg/usernames/mmmmmmm">Sales Tracker</a></td></tr>
+<tr><td>@nnnnnnn</td><td>1,333</td><td>$3,900</td><td>2025-03-14</td><td>2</td><td><a href="https://namesniper.pro/telegram/usernames/nnnnnnn">NameSniper</a>／<a href="https://salestracker.tg/usernames/nnnnnnn">Sales Tracker</a></td></tr>
+<tr><td>@ooooooo</td><td>1,000</td><td>$4,927</td><td>2024-11-08</td><td>2</td><td><a href="https://namesniper.pro/telegram/usernames/ooooooo">NameSniper</a>／<a href="https://salestracker.tg/usernames/ooooooo">Sales Tracker</a></td></tr>
+<tr><td>@ppppppp</td><td>366</td><td>$877</td><td>2022-12-20</td><td>1</td><td><a href="https://namesniper.pro/telegram/usernames/ppppppp">NameSniper</a>／<a href="https://salestracker.tg/usernames/ppppppp">Sales Tracker</a></td></tr>
+<tr><td>@qqqqqqq</td><td>1,100</td><td>$2,320</td><td>2022-12-29</td><td>1</td><td><a href="https://namesniper.pro/telegram/usernames/qqqqqqq">NameSniper</a>／<a href="https://salestracker.tg/usernames/qqqqqqq">Sales Tracker</a></td></tr>
+<tr><td>@rrrrrrr</td><td>508</td><td>$1,108</td><td>2023-01-05</td><td>1</td><td><a href="https://namesniper.pro/telegram/usernames/rrrrrrr">NameSniper</a>／<a href="https://salestracker.tg/usernames/rrrrrrr">Sales Tracker</a></td></tr>
+<tr><td>@sssssss</td><td colspan="4" class="none">売却記録を確認できず</td><td><a href="https://namesniper.pro/telegram/usernames/sssssss">NameSniper</a></td></tr>
+<tr><td>@ttttttt</td><td>800</td><td>$1,771</td><td>2023-01-03</td><td>1</td><td><a href="https://namesniper.pro/telegram/usernames/ttttttt">NameSniper</a>／<a href="https://salestracker.tg/usernames/ttttttt">Sales Tracker</a></td></tr>
+<tr><td>@uuuuuuu</td><td>650</td><td>$1,603</td><td>2023-03-17</td><td>2</td><td><a href="https://namesniper.pro/telegram/usernames/uuuuuuu">NameSniper</a>／<a href="https://salestracker.tg/usernames/uuuuuuu">Sales Tracker</a></td></tr>
+<tr><td>@vvvvvvv</td><td colspan="4" class="none">売却記録を確認できず</td><td><a href="https://namesniper.pro/telegram/usernames/vvvvvvv">NameSniper</a></td></tr>
+<tr><td>@wwwwwww</td><td>1,500</td><td>$4,463</td><td>2025-06-15</td><td>3</td><td><a href="https://namesniper.pro/telegram/usernames/wwwwwww">NameSniper</a>／<a href="https://salestracker.tg/usernames/wwwwwww">Sales Tracker</a></td></tr>
+<tr><td>@xxxxxxx</td><td colspan="4" class="none">売却記録を確認できず</td><td><a href="https://namesniper.pro/telegram/usernames/xxxxxxx">NameSniper</a></td></tr>
+<tr><td>@yyyyyyy</td><td colspan="4" class="none">売却記録を確認できず</td><td><a href="https://namesniper.pro/telegram/usernames/yyyyyyy">NameSniper</a></td></tr>
+<tr><td>@zzzzzzz</td><td>800</td><td>$1,557</td><td>2023-05-11</td><td>1</td><td><a href="https://salestracker.tg/usernames/zzzzzzz">Sales Tracker</a></td></tr>
+</table></div></details>
+<details><summary>8文字（売却確認 24／26、中央値 384 TON）</summary>
+<div class="tablewrap"><table class="data"><tr><th>名前</th><th>最新売却 TON</th><th>当時$</th><th>成立日</th><th>売却回数</th><th>出典</th></tr>
+<tr><td>@aaaaaaaa</td><td>515</td><td>$1,151</td><td>2023-03-10</td><td>1</td><td><a href="https://salestracker.tg/usernames/aaaaaaaa">Sales Tracker</a></td></tr>
+<tr><td>@bbbbbbbb</td><td>3,000</td><td>$4,058</td><td>2026-09-14</td><td>4</td><td><a href="https://namesniper.pro/telegram/usernames/bbbbbbbb">NameSniper</a>／<a href="https://salestracker.tg/usernames/bbbbbbbb">Sales Tracker</a></td></tr>
+<tr><td>@cccccccc</td><td>245</td><td>$442</td><td>2022-12-04</td><td>1</td><td><a href="https://namesniper.pro/telegram/usernames/cccccccc">NameSniper</a>／<a href="https://salestracker.tg/usernames/cccccccc">Sales Tracker</a></td></tr>
+<tr><td>@dddddddd</td><td>110</td><td>$223</td><td>2022-12-11</td><td>1</td><td><a href="https://namesniper.pro/telegram/usernames/dddddddd">NameSniper</a>／<a href="https://salestracker.tg/usernames/dddddddd">Sales Tracker</a></td></tr>
+<tr><td>@eeeeeeee</td><td>850</td><td>$1,748</td><td>2023-10-07</td><td>3</td><td><a href="https://namesniper.pro/telegram/usernames/eeeeeeee">NameSniper</a>／<a href="https://salestracker.tg/usernames/eeeeeeee">Sales Tracker</a></td></tr>
+<tr><td>@ffffffff</td><td>110</td><td>$223</td><td>2022-12-11</td><td>1</td><td><a href="https://namesniper.pro/telegram/usernames/ffffffff">NameSniper</a>／<a href="https://salestracker.tg/usernames/ffffffff">Sales Tracker</a></td></tr>
+<tr><td>@gggggggg</td><td>298</td><td>$553</td><td>2022-12-09</td><td>1</td><td><a href="https://namesniper.pro/telegram/usernames/gggggggg">NameSniper</a>／<a href="https://salestracker.tg/usernames/gggggggg">Sales Tracker</a></td></tr>
+<tr><td>@hhhhhhhh</td><td>450</td><td>$677</td><td>2023-06-11</td><td>2</td><td><a href="https://namesniper.pro/telegram/usernames/hhhhhhhh">NameSniper</a>／<a href="https://salestracker.tg/usernames/hhhhhhhh">Sales Tracker</a></td></tr>
+<tr><td>@iiiiiiii</td><td>945</td><td>$1,355</td><td>2026-09-06</td><td>3</td><td><a href="https://namesniper.pro/telegram/usernames/iiiiiiii">NameSniper</a>／<a href="https://salestracker.tg/usernames/iiiiiiii">Sales Tracker</a></td></tr>
+<tr><td>@jjjjjjjj</td><td>400</td><td>$893</td><td>2023-04-26</td><td>2</td><td><a href="https://namesniper.pro/telegram/usernames/jjjjjjjj">NameSniper</a></td></tr>
+<tr><td>@kkkkkkkk</td><td>195</td><td>$480</td><td>2022-12-14</td><td>1</td><td><a href="https://namesniper.pro/telegram/usernames/kkkkkkkk">NameSniper</a></td></tr>
+<tr><td>@llllllll</td><td>950</td><td>$1,935</td><td>2023-10-03</td><td>1</td><td><a href="https://namesniper.pro/telegram/usernames/llllllll">NameSniper</a></td></tr>
+<tr><td>@mmmmmmmm</td><td colspan="4" class="none">売却記録を確認できず</td><td><a href="https://namesniper.pro/telegram/usernames/mmmmmmmm">NameSniper</a></td></tr>
+<tr><td>@nnnnnnnn</td><td>1,218</td><td>$3,553</td><td>2025-04-06</td><td>2</td><td><a href="https://namesniper.pro/telegram/usernames/nnnnnnnn">NameSniper</a>／<a href="https://salestracker.tg/usernames/nnnnnnnn">Sales Tracker</a></td></tr>
+<tr><td>@oooooooo</td><td>368</td><td>$627</td><td>2022-11-28</td><td>1</td><td><a href="https://fragment.com/username/oooooooo">Fragment</a></td></tr>
+<tr><td>@pppppppp</td><td>110</td><td>$277</td><td>2022-12-17</td><td>1</td><td><a href="https://namesniper.pro/telegram/usernames/pppppppp">NameSniper</a></td></tr>
+<tr><td>@qqqqqqqq</td><td>200</td><td>$454</td><td>2023-01-21</td><td>2</td><td><a href="https://namesniper.pro/telegram/usernames/qqqqqqqq">NameSniper</a></td></tr>
+<tr><td>@rrrrrrrr</td><td>550</td><td>$1,169</td><td>2023-10-24</td><td>1</td><td><a href="https://namesniper.pro/telegram/usernames/rrrrrrrr">NameSniper</a></td></tr>
+<tr><td>@ssssssss</td><td>2,000</td><td>$7,356</td><td>2025-03-26</td><td>3</td><td><a href="https://namesniper.pro/telegram/usernames/ssssssss">NameSniper</a></td></tr>
+<tr><td>@tttttttt</td><td>104</td><td>$226</td><td>2023-02-10</td><td>1</td><td><a href="https://salestracker.tg/usernames/tttttttt">Sales Tracker</a>／<a href="https://fragment.com/username/tttttttt">Fragment</a></td></tr>
+<tr><td>@uuuuuuuu</td><td>522</td><td>$915</td><td>2023-06-04</td><td>2</td><td><a href="https://namesniper.pro/telegram/usernames/uuuuuuuu">NameSniper</a>／<a href="https://salestracker.tg/usernames/uuuuuuuu">Sales Tracker</a></td></tr>
+<tr><td>@vvvvvvvv</td><td>975</td><td>$1,910</td><td>2023-10-16</td><td>2</td><td><a href="https://namesniper.pro/telegram/usernames/vvvvvvvv">NameSniper</a>／<a href="https://salestracker.tg/usernames/vvvvvvvv">Sales Tracker</a></td></tr>
+<tr><td>@wwwwwwww</td><td>250</td><td>$1,309</td><td>2024-11-14</td><td>4</td><td><a href="https://namesniper.pro/telegram/usernames/wwwwwwww">NameSniper</a>／<a href="https://salestracker.tg/usernames/wwwwwwww">Sales Tracker</a></td></tr>
+<tr><td>@xxxxxxxx</td><td colspan="4" class="none">売却記録を確認できず</td><td><a href="https://namesniper.pro/telegram/usernames/xxxxxxxx">NameSniper</a></td></tr>
+<tr><td>@yyyyyyyy</td><td>110</td><td>$270</td><td>2023-02-27</td><td>2</td><td><a href="https://namesniper.pro/telegram/usernames/yyyyyyyy">NameSniper</a>／<a href="https://salestracker.tg/usernames/yyyyyyyy">Sales Tracker</a></td></tr>
+<tr><td>@zzzzzzzz</td><td>195</td><td>$1,258</td><td>2024-11-29</td><td>3</td><td><a href="https://namesniper.pro/telegram/usernames/zzzzzzzz">NameSniper</a>／<a href="https://salestracker.tg/usernames/zzzzzzzz">Sales Tracker</a></td></tr>
+</table></div></details>
+<details><summary>9文字（売却確認 21／26、中央値 150 TON）</summary>
+<div class="tablewrap"><table class="data"><tr><th>名前</th><th>最新売却 TON</th><th>当時$</th><th>成立日</th><th>売却回数</th><th>出典</th></tr>
+<tr><td>@aaaaaaaaa</td><td>2,450</td><td>$3,067</td><td>2026-03-03</td><td>7</td><td><a href="https://namesniper.pro/telegram/usernames/aaaaaaaaa">NameSniper</a>／<a href="https://salestracker.tg/usernames/aaaaaaaaa">Sales Tracker</a></td></tr>
+<tr><td>@bbbbbbbbb</td><td>104</td><td>$218</td><td>2022-12-30</td><td>1</td><td><a href="https://salestracker.tg/usernames/bbbbbbbbb">Sales Tracker</a></td></tr>
+<tr><td>@ccccccccc</td><td colspan="4" class="none">売却記録を確認できず</td><td><a href="https://namesniper.pro/telegram/usernames/ccccccccc">NameSniper</a></td></tr>
+<tr><td>@ddddddddd</td><td>104</td><td>$249</td><td>2022-12-20</td><td>1</td><td><a href="https://salestracker.tg/usernames/ddddddddd">Sales Tracker</a></td></tr>
+<tr><td>@eeeeeeeee</td><td>104</td><td>$211</td><td>2022-12-11</td><td>1</td><td><a href="https://salestracker.tg/usernames/eeeeeeeee">Sales Tracker</a></td></tr>
+<tr><td>@fffffffff</td><td>990</td><td>$1,531</td><td>2025-12-14</td><td>4</td><td><a href="https://namesniper.pro/telegram/usernames/fffffffff">NameSniper</a>／<a href="https://salestracker.tg/usernames/fffffffff">Sales Tracker</a></td></tr>
+<tr><td>@ggggggggg</td><td>116</td><td>$215</td><td>2022-12-09</td><td>1</td><td><a href="https://namesniper.pro/telegram/usernames/ggggggggg">NameSniper</a>／<a href="https://salestracker.tg/usernames/ggggggggg">Sales Tracker</a></td></tr>
+<tr><td>@hhhhhhhhh</td><td>70</td><td>$556</td><td>2024-06-16</td><td>1</td><td><a href="https://namesniper.pro/telegram/usernames/hhhhhhhhh">NameSniper</a>／<a href="https://salestracker.tg/usernames/hhhhhhhhh">Sales Tracker</a></td></tr>
+<tr><td>@iiiiiiiii</td><td>350</td><td>$2,300</td><td>2024-12-02</td><td>3</td><td><a href="https://namesniper.pro/telegram/usernames/iiiiiiiii">NameSniper</a>／<a href="https://salestracker.tg/usernames/iiiiiiiii">Sales Tracker</a></td></tr>
+<tr><td>@jjjjjjjjj</td><td colspan="4" class="none">売却記録を確認できず</td><td><a href="https://namesniper.pro/telegram/usernames/jjjjjjjjj">NameSniper</a></td></tr>
+<tr><td>@kkkkkkkkk</td><td>71</td><td>$273</td><td>2025-02-14</td><td>4</td><td><a href="https://namesniper.pro/telegram/usernames/kkkkkkkkk">NameSniper</a>／<a href="https://salestracker.tg/usernames/kkkkkkkkk">Sales Tracker</a></td></tr>
+<tr><td>@lllllllll</td><td>224</td><td>$410</td><td>2022-12-10</td><td>1</td><td><a href="https://salestracker.tg/usernames/lllllllll">Sales Tracker</a></td></tr>
+<tr><td>@mmmmmmmmm</td><td>150</td><td>$565</td><td>2025-02-23</td><td>5</td><td><a href="https://namesniper.pro/telegram/usernames/mmmmmmmmm">NameSniper</a>／<a href="https://salestracker.tg/usernames/mmmmmmmmm">Sales Tracker</a></td></tr>
+<tr><td>@nnnnnnnnn</td><td>225</td><td>$1,335</td><td>2024-04-22</td><td>3</td><td><a href="https://namesniper.pro/telegram/usernames/nnnnnnnnn">NameSniper</a>／<a href="https://salestracker.tg/usernames/nnnnnnnnn">Sales Tracker</a></td></tr>
+<tr><td>@ooooooooo</td><td colspan="4" class="none">売却記録を確認できず</td><td><a href="https://namesniper.pro/telegram/usernames/ooooooooo">NameSniper</a></td></tr>
+<tr><td>@ppppppppp</td><td>75</td><td>$189</td><td>2022-12-17</td><td>2</td><td><a href="https://namesniper.pro/telegram/usernames/ppppppppp">NameSniper</a></td></tr>
+<tr><td>@qqqqqqqqq</td><td colspan="4" class="none">売却記録を確認できず</td><td><a href="https://namesniper.pro/telegram/usernames/qqqqqqqqq">NameSniper</a></td></tr>
+<tr><td>@rrrrrrrrr</td><td>104</td><td>$227</td><td>2023-03-23</td><td>1</td><td><a href="https://fragment.com/username/rrrrrrrrr">Fragment</a></td></tr>
+<tr><td>@sssssssss</td><td>235</td><td>$493</td><td>2022-12-30</td><td>1</td><td><a href="https://namesniper.pro/telegram/usernames/sssssssss">NameSniper</a></td></tr>
+<tr><td>@ttttttttt</td><td>150</td><td>$314</td><td>2023-03-24</td><td>1</td><td><a href="https://namesniper.pro/telegram/usernames/ttttttttt">NameSniper</a></td></tr>
+<tr><td>@uuuuuuuuu</td><td>104</td><td>$255</td><td>2023-02-27</td><td>1</td><td><a href="https://fragment.com/username/uuuuuuuuu">Fragment</a></td></tr>
+<tr><td>@vvvvvvvvv</td><td>1,200</td><td>$1,943</td><td>2025-12-08</td><td>4</td><td><a href="https://namesniper.pro/telegram/usernames/vvvvvvvvv">NameSniper</a></td></tr>
+<tr><td>@wwwwwwwww</td><td>120</td><td>$674</td><td>2024-09-24</td><td>2</td><td><a href="https://namesniper.pro/telegram/usernames/wwwwwwwww">NameSniper</a></td></tr>
+<tr><td>@xxxxxxxxx</td><td colspan="4" class="none">売却記録を確認できず</td><td><a href="https://namesniper.pro/telegram/usernames/xxxxxxxxx">NameSniper</a></td></tr>
+<tr><td>@yyyyyyyyy</td><td>212</td><td>$445</td><td>2022-12-30</td><td>1</td><td><a href="https://fragment.com/username/yyyyyyyyy">Fragment</a></td></tr>
+<tr><td>@zzzzzzzzz</td><td>180</td><td>$424</td><td>2023-09-21</td><td>3</td><td><a href="https://namesniper.pro/telegram/usernames/zzzzzzzzz">NameSniper</a></td></tr>
+</table></div></details>
+<details><summary>10文字（売却確認 17／26、中央値 185 TON）</summary>
+<div class="tablewrap"><table class="data"><tr><th>名前</th><th>最新売却 TON</th><th>当時$</th><th>成立日</th><th>売却回数</th><th>出典</th></tr>
+<tr><td>@aaaaaaaaaa</td><td>325</td><td>$558</td><td>2023-09-10</td><td>3</td><td><a href="https://namesniper.pro/telegram/usernames/aaaaaaaaaa">NameSniper</a>／<a href="https://salestracker.tg/usernames/aaaaaaaaaa">Sales Tracker</a></td></tr>
+<tr><td>@bbbbbbbbbb</td><td>104</td><td>$218</td><td>2023-03-24</td><td>1</td><td><a href="https://fragment.com/username/bbbbbbbbbb">Fragment</a></td></tr>
+<tr><td>@cccccccccc</td><td>104</td><td>$255</td><td>2023-02-27</td><td>1</td><td><a href="https://salestracker.tg/usernames/cccccccccc">Sales Tracker</a>／<a href="https://fragment.com/username/cccccccccc">Fragment</a></td></tr>
+<tr><td>@dddddddddd</td><td colspan="4" class="none">売却記録を確認できず</td><td><a href="https://namesniper.pro/telegram/usernames/dddddddddd">NameSniper</a></td></tr>
+<tr><td>@eeeeeeeeee</td><td colspan="4" class="none">売却記録を確認できず</td><td><a href="https://namesniper.pro/telegram/usernames/eeeeeeeeee">NameSniper</a></td></tr>
+<tr><td>@ffffffffff</td><td>94</td><td>$591</td><td>2024-06-01</td><td>1</td><td><a href="https://namesniper.pro/telegram/usernames/ffffffffff">NameSniper</a></td></tr>
+<tr><td>@gggggggggg</td><td colspan="4" class="none">売却記録を確認できず</td><td><a href="https://namesniper.pro/telegram/usernames/gggggggggg">NameSniper</a></td></tr>
+<tr><td>@hhhhhhhhhh</td><td>116</td><td>$238</td><td>2023-05-08</td><td>1</td><td><a href="https://namesniper.pro/telegram/usernames/hhhhhhhhhh">NameSniper</a>／<a href="https://salestracker.tg/usernames/hhhhhhhhhh">Sales Tracker</a></td></tr>
+<tr><td>@iiiiiiiiii</td><td>250</td><td>$925</td><td>2025-03-29</td><td>5</td><td><a href="https://namesniper.pro/telegram/usernames/iiiiiiiiii">NameSniper</a></td></tr>
+<tr><td>@jjjjjjjjjj</td><td>400</td><td>$1,188</td><td>2025-05-26</td><td>4</td><td><a href="https://namesniper.pro/telegram/usernames/jjjjjjjjjj">NameSniper</a>／<a href="https://salestracker.tg/usernames/jjjjjjjjjj">Sales Tracker</a></td></tr>
+<tr><td>@kkkkkkkkkk</td><td colspan="4" class="none">売却記録を確認できず</td><td><a href="https://namesniper.pro/telegram/usernames/kkkkkkkkkk">NameSniper</a></td></tr>
+<tr><td>@llllllllll</td><td colspan="4" class="none">売却記録を確認できず</td><td><a href="https://namesniper.pro/telegram/usernames/llllllllll">NameSniper</a></td></tr>
+<tr><td>@mmmmmmmmmm</td><td>150</td><td>$322</td><td>2023-09-25</td><td>3</td><td><a href="https://namesniper.pro/telegram/usernames/mmmmmmmmmm">NameSniper</a>／<a href="https://salestracker.tg/usernames/mmmmmmmmmm">Sales Tracker</a></td></tr>
+<tr><td>@nnnnnnnnnn</td><td colspan="4" class="none">売却記録を確認できず</td><td><a href="https://namesniper.pro/telegram/usernames/nnnnnnnnnn">NameSniper</a></td></tr>
+<tr><td>@oooooooooo</td><td colspan="4" class="none">売却記録を確認できず</td><td><a href="https://namesniper.pro/telegram/usernames/oooooooooo">NameSniper</a></td></tr>
+<tr><td>@pppppppppp</td><td>220</td><td>$384</td><td>2023-08-31</td><td>3</td><td><a href="https://namesniper.pro/telegram/usernames/pppppppppp">NameSniper</a>／<a href="https://salestracker.tg/usernames/pppppppppp">Sales Tracker</a></td></tr>
+<tr><td>@qqqqqqqqqq</td><td>221</td><td>$683</td><td>2025-05-30</td><td>1</td><td><a href="https://namesniper.pro/telegram/usernames/qqqqqqqqqq">NameSniper</a>／<a href="https://salestracker.tg/usernames/qqqqqqqqqq">Sales Tracker</a></td></tr>
+<tr><td>@rrrrrrrrrr</td><td>200</td><td>$428</td><td>2023-10-25</td><td>2</td><td><a href="https://namesniper.pro/telegram/usernames/rrrrrrrrrr">NameSniper</a>／<a href="https://salestracker.tg/usernames/rrrrrrrrrr">Sales Tracker</a></td></tr>
+<tr><td>@ssssssssss</td><td colspan="4" class="none">売却記録を確認できず</td><td><a href="https://namesniper.pro/telegram/usernames/ssssssssss">NameSniper</a></td></tr>
+<tr><td>@tttttttttt</td><td>104</td><td>$218</td><td>2023-03-24</td><td>1</td><td><a href="https://salestracker.tg/usernames/tttttttttt">Sales Tracker</a></td></tr>
+<tr><td>@uuuuuuuuuu</td><td>185</td><td>$373</td><td>2023-10-02</td><td>2</td><td><a href="https://namesniper.pro/telegram/usernames/uuuuuuuuuu">NameSniper</a>／<a href="https://salestracker.tg/usernames/uuuuuuuuuu">Sales Tracker</a></td></tr>
+<tr><td>@vvvvvvvvvv</td><td>350</td><td>$751</td><td>2023-09-25</td><td>4</td><td><a href="https://namesniper.pro/telegram/usernames/vvvvvvvvvv">NameSniper</a>／<a href="https://salestracker.tg/usernames/vvvvvvvvvv">Sales Tracker</a></td></tr>
+<tr><td>@wwwwwwwwww</td><td>62</td><td>$330</td><td>2024-10-14</td><td>2</td><td><a href="https://namesniper.pro/telegram/usernames/wwwwwwwwww">NameSniper</a>／<a href="https://salestracker.tg/usernames/wwwwwwwwww">Sales Tracker</a></td></tr>
+<tr><td>@xxxxxxxxxx</td><td colspan="4" class="none">売却記録を確認できず</td><td><a href="https://namesniper.pro/telegram/usernames/xxxxxxxxxx">NameSniper</a></td></tr>
+<tr><td>@yyyyyyyyyy</td><td>116</td><td>$242</td><td>2023-03-27</td><td>1</td><td><a href="https://namesniper.pro/telegram/usernames/yyyyyyyyyy">NameSniper</a>／<a href="https://salestracker.tg/usernames/yyyyyyyyyy">Sales Tracker</a></td></tr>
+<tr><td>@zzzzzzzzzz</td><td>210</td><td>$495</td><td>2023-09-21</td><td>2</td><td><a href="https://namesniper.pro/telegram/usernames/zzzzzzzzzz">NameSniper</a>／<a href="https://salestracker.tg/usernames/zzzzzzzzzz">Sales Tracker</a></td></tr>
+</table></div></details>
+<h3>全売却履歴（複数回売却を含む）</h3>
+<p class="small">会場がMarket Appの2件はFragment外の参考記録で、上の最新売却・中央値・確認率には含めていない。</p>
+<details><summary>4文字 全26件</summary>
+<div class="tablewrap"><table class="data"><tr><th>名前</th><th>成立日</th><th>価格 TON</th><th>当時$</th><th>会場／種別</th><th>出典</th></tr>
+<tr><td>@aaaa</td><td>2022-11-23</td><td>7,193</td><td>$12,595</td><td>Fragment／First sale</td><td><a href="https://namesniper.pro/telegram/usernames/aaaa">NameSniper</a>／<a href="https://salestracker.tg/usernames/aaaa">Sales Tracker</a></td></tr>
+<tr><td>@bbbb</td><td>2022-11-24</td><td>6,699.96</td><td>$11,643</td><td>Fragment／First sale</td><td><a href="https://namesniper.pro/telegram/usernames/bbbb">NameSniper</a>／<a href="https://salestracker.tg/usernames/bbbb">Sales Tracker</a></td></tr>
+<tr><td>@cccc</td><td>2022-11-24</td><td>6,699.96</td><td>$11,643</td><td>Fragment／First sale</td><td><a href="https://namesniper.pro/telegram/usernames/cccc">NameSniper</a>／<a href="https://salestracker.tg/usernames/cccc">Sales Tracker</a></td></tr>
+<tr><td>@dddd</td><td>2022-11-24</td><td>6,699.96</td><td>$11,643</td><td>Fragment／First sale</td><td><a href="https://namesniper.pro/telegram/usernames/dddd">NameSniper</a>／<a href="https://salestracker.tg/usernames/dddd">Sales Tracker</a></td></tr>
+<tr><td>@eeee</td><td>2022-11-24</td><td>6,699.96</td><td>$11,643</td><td>Fragment／First sale</td><td><a href="https://namesniper.pro/telegram/usernames/eeee">NameSniper</a>／<a href="https://salestracker.tg/usernames/eeee">Sales Tracker</a></td></tr>
+<tr><td>@ffff</td><td>2022-11-24</td><td>26,742</td><td>$46,473</td><td>Fragment／First sale</td><td><a href="https://namesniper.pro/telegram/usernames/ffff">NameSniper</a>／<a href="https://salestracker.tg/usernames/ffff">Sales Tracker</a></td></tr>
+<tr><td>@gggg</td><td>2022-11-24</td><td>12,000</td><td>$20,854</td><td>Fragment／First sale</td><td><a href="https://namesniper.pro/telegram/usernames/gggg">NameSniper</a>／<a href="https://salestracker.tg/usernames/gggg">Sales Tracker</a></td></tr>
+<tr><td>@hhhh</td><td>2022-11-24</td><td>6,699.96</td><td>$11,643</td><td>Fragment／First sale</td><td><a href="https://namesniper.pro/telegram/usernames/hhhh">NameSniper</a>／<a href="https://salestracker.tg/usernames/hhhh">Sales Tracker</a></td></tr>
+<tr><td>@iiii</td><td>2022-11-24</td><td>9,868</td><td>$17,149</td><td>Fragment／First sale</td><td><a href="https://namesniper.pro/telegram/usernames/iiii">NameSniper</a>／<a href="https://salestracker.tg/usernames/iiii">Sales Tracker</a></td></tr>
+<tr><td>@jjjj</td><td>2022-11-17</td><td>8,949.96</td><td>$15,962</td><td>Fragment</td><td><a href="https://namesniper.pro/telegram/usernames/jjjj">NameSniper</a></td></tr>
+<tr><td>@kkkk</td><td>2022-11-17</td><td>8,949.96</td><td>$15,962</td><td>Fragment</td><td><a href="https://namesniper.pro/telegram/usernames/kkkk">NameSniper</a></td></tr>
+<tr><td>@llll</td><td>2022-11-24</td><td>7,899.96</td><td>$13,729</td><td>Fragment</td><td><a href="https://namesniper.pro/telegram/usernames/llll">NameSniper</a></td></tr>
+<tr><td>@mmmm</td><td>2022-11-17</td><td>8,949.96</td><td>$15,962</td><td>Fragment</td><td><a href="https://namesniper.pro/telegram/usernames/mmmm">NameSniper</a></td></tr>
+<tr><td>@nnnn</td><td>2022-11-17</td><td>8,949.96</td><td>$15,962</td><td>Fragment</td><td><a href="https://namesniper.pro/telegram/usernames/nnnn">NameSniper</a></td></tr>
+<tr><td>@oooo</td><td>2022-11-17</td><td>8,949.96</td><td>$15,962</td><td>Fragment</td><td><a href="https://namesniper.pro/telegram/usernames/oooo">NameSniper</a></td></tr>
+<tr><td>@pppp</td><td>2022-12-01</td><td>11,676</td><td>$21,011</td><td>Fragment</td><td><a href="https://namesniper.pro/telegram/usernames/pppp">NameSniper</a></td></tr>
+<tr><td>@qqqq</td><td>2022-11-17</td><td>8,949.96</td><td>$15,962</td><td>Fragment</td><td><a href="https://namesniper.pro/telegram/usernames/qqqq">NameSniper</a></td></tr>
+<tr><td>@rrrr</td><td>2022-11-28</td><td>9,999.96</td><td>$17,049</td><td>Fragment</td><td><a href="https://namesniper.pro/telegram/usernames/rrrr">NameSniper</a></td></tr>
+<tr><td>@ssss</td><td>2022-12-05</td><td>11,025</td><td>$20,211</td><td>Fragment</td><td><a href="https://namesniper.pro/telegram/usernames/ssss">NameSniper</a></td></tr>
+<tr><td>@tttt</td><td>2022-12-05</td><td>19,845</td><td>$36,379</td><td>Fragment</td><td><a href="https://namesniper.pro/telegram/usernames/tttt">NameSniper</a></td></tr>
+<tr><td>@uuuu</td><td>2022-11-28</td><td>9,999.96</td><td>$17,049</td><td>Fragment</td><td><a href="https://namesniper.pro/telegram/usernames/uuuu">NameSniper</a></td></tr>
+<tr><td>@vvvv</td><td>2022-11-28</td><td>9,999.96</td><td>$17,049</td><td>Fragment</td><td><a href="https://namesniper.pro/telegram/usernames/vvvv">NameSniper</a></td></tr>
+<tr><td>@wwww</td><td>2022-11-28</td><td>9,999.96</td><td>$17,049</td><td>Fragment</td><td><a href="https://namesniper.pro/telegram/usernames/wwww">NameSniper</a></td></tr>
+<tr><td>@xxxx</td><td>2022-12-05</td><td>105,000</td><td>$192,482</td><td>Fragment</td><td><a href="https://namesniper.pro/telegram/usernames/xxxx">NameSniper</a></td></tr>
+<tr><td>@yyyy</td><td>2022-11-28</td><td>9,999.96</td><td>$17,049</td><td>Fragment</td><td><a href="https://namesniper.pro/telegram/usernames/yyyy">NameSniper</a></td></tr>
+<tr><td>@zzzz</td><td>2022-11-28</td><td>9,999.96</td><td>$17,049</td><td>Fragment</td><td><a href="https://namesniper.pro/telegram/usernames/zzzz">NameSniper</a></td></tr>
+</table></div></details>
+<details><summary>5文字 全27件</summary>
+<div class="tablewrap"><table class="data"><tr><th>名前</th><th>成立日</th><th>価格 TON</th><th>当時$</th><th>会場／種別</th><th>出典</th></tr>
+<tr><td>@aaaaa</td><td>2022-12-16</td><td>15,999.96</td><td>$37,760</td><td>Fragment／First sale</td><td><a href="https://namesniper.pro/telegram/usernames/aaaaa">NameSniper</a>／<a href="https://salestracker.tg/usernames/aaaaa">Sales Tracker</a></td></tr>
+<tr><td>@bbbbb</td><td>2023-02-17</td><td>12,000</td><td>$27,713</td><td>Fragment</td><td><a href="https://namesniper.pro/telegram/usernames/bbbbb">NameSniper</a></td></tr>
+<tr><td>@ccccc</td><td>2026-05-29</td><td>77,777.77</td><td>$135,847</td><td>Fragment</td><td><a href="https://namesniper.pro/telegram/usernames/ccccc">NameSniper</a></td></tr>
+<tr><td>@ddddd</td><td>2022-11-07</td><td>5,900</td><td>$10,496</td><td>Fragment</td><td><a href="https://namesniper.pro/telegram/usernames/ddddd">NameSniper</a></td></tr>
+<tr><td>@eeeee</td><td>2023-01-13</td><td>5,040</td><td>$11,165</td><td>Fragment</td><td><a href="https://namesniper.pro/telegram/usernames/eeeee">NameSniper</a></td></tr>
+<tr><td>@fffff</td><td>2025-09-28</td><td>16,775</td><td>$45,705</td><td>Fragment</td><td><a href="https://namesniper.pro/telegram/usernames/fffff">NameSniper</a></td></tr>
+<tr><td>@hhhhh</td><td>2023-01-21</td><td>3,999.96</td><td>$9,087</td><td>Fragment／First sale</td><td><a href="https://namesniper.pro/telegram/usernames/hhhhh">NameSniper</a>／<a href="https://salestracker.tg/usernames/hhhhh">Sales Tracker</a></td></tr>
+<tr><td>@hhhhh</td><td>2023-03-12</td><td>5,000</td><td>$11,889</td><td>Fragment／Resale</td><td><a href="https://namesniper.pro/telegram/usernames/hhhhh">NameSniper</a>／<a href="https://salestracker.tg/usernames/hhhhh">Sales Tracker</a></td></tr>
+<tr><td>@jjjjj</td><td>2022-11-21</td><td>1,737</td><td>$2,984</td><td>Fragment／First sale</td><td><a href="https://namesniper.pro/telegram/usernames/jjjjj">NameSniper</a>／<a href="https://salestracker.tg/usernames/jjjjj">Sales Tracker</a></td></tr>
+<tr><td>@kkkkk</td><td>2022-11-22</td><td>2,322</td><td>$4,034</td><td>Fragment／First sale</td><td><a href="https://salestracker.tg/usernames/kkkkk">Sales Tracker</a></td></tr>
+<tr><td>@kkkkk</td><td>2022-11-30</td><td>6,161</td><td>$10,803</td><td>Fragment／Resale</td><td><a href="https://namesniper.pro/telegram/usernames/kkkkk">NameSniper</a>／<a href="https://salestracker.tg/usernames/kkkkk">Sales Tracker</a></td></tr>
+<tr><td>@kkkkk</td><td>2024-11-04</td><td>5,481</td><td>$25,768</td><td>Fragment／Resale</td><td><a href="https://namesniper.pro/telegram/usernames/kkkkk">NameSniper</a>／<a href="https://salestracker.tg/usernames/kkkkk">Sales Tracker</a></td></tr>
+<tr><td>@mmmmm</td><td>2023-07-20</td><td>7,277</td><td>$10,173</td><td>Fragment／First sale</td><td><a href="https://namesniper.pro/telegram/usernames/mmmmm">NameSniper</a>／<a href="https://salestracker.tg/usernames/mmmmm">Sales Tracker</a></td></tr>
+<tr><td>@nnnnn</td><td>2024-11-11</td><td>4,999.99</td><td>$27,521</td><td>Fragment／First sale</td><td><a href="https://namesniper.pro/telegram/usernames/nnnnn">NameSniper</a>／<a href="https://salestracker.tg/usernames/nnnnn">Sales Tracker</a></td></tr>
+<tr><td>@ooooo</td><td>2023-03-30</td><td>5,449.96</td><td>$11,382</td><td>Fragment／First sale</td><td><a href="https://namesniper.pro/telegram/usernames/ooooo">NameSniper</a>／<a href="https://salestracker.tg/usernames/ooooo">Sales Tracker</a></td></tr>
+<tr><td>@ppppp</td><td>2024-06-18</td><td>4,199.99</td><td>$29,892</td><td>Fragment／First sale</td><td><a href="https://namesniper.pro/telegram/usernames/ppppp">NameSniper</a>／<a href="https://salestracker.tg/usernames/ppppp">Sales Tracker</a></td></tr>
+<tr><td>@qqqqq</td><td>2023-02-16</td><td>7,703</td><td>$17,710</td><td>Fragment／First sale</td><td><a href="https://namesniper.pro/telegram/usernames/qqqqq">NameSniper</a>／<a href="https://salestracker.tg/usernames/qqqqq">Sales Tracker</a></td></tr>
+<tr><td>@rrrrr</td><td>2022-12-24</td><td>6,720</td><td>$16,436</td><td>Fragment／First sale</td><td><a href="https://namesniper.pro/telegram/usernames/rrrrr">NameSniper</a>／<a href="https://salestracker.tg/usernames/rrrrr">Sales Tracker</a></td></tr>
+<tr><td>@sssss</td><td>2024-04-23</td><td>3,474</td><td>$19,824</td><td>Fragment／First sale</td><td><a href="https://namesniper.pro/telegram/usernames/sssss">NameSniper</a>／<a href="https://salestracker.tg/usernames/sssss">Sales Tracker</a></td></tr>
+<tr><td>@sssss</td><td>2025-05-18</td><td>3,500</td><td>$10,987</td><td>Fragment／Resale</td><td><a href="https://salestracker.tg/usernames/sssss">Sales Tracker</a></td></tr>
+<tr><td>@uuuuu</td><td>2023-12-16</td><td>4,299.96</td><td>$9,389</td><td>Fragment／First sale</td><td><a href="https://namesniper.pro/telegram/usernames/uuuuu">NameSniper</a>／<a href="https://salestracker.tg/usernames/uuuuu">Sales Tracker</a></td></tr>
+<tr><td>@wwwww</td><td>2023-02-23</td><td>3,999.96</td><td>$9,813</td><td>Fragment／First sale</td><td><a href="https://namesniper.pro/telegram/usernames/wwwww">NameSniper</a>／<a href="https://salestracker.tg/usernames/wwwww">Sales Tracker</a></td></tr>
+<tr><td>@wwwww</td><td>2024-01-01</td><td>2,083</td><td>$4,892</td><td>Fragment／Resale</td><td><a href="https://namesniper.pro/telegram/usernames/wwwww">NameSniper</a>／<a href="https://salestracker.tg/usernames/wwwww">Sales Tracker</a></td></tr>
+<tr><td>@xxxxx</td><td>2022-12-05</td><td>7,974</td><td>$14,618</td><td>Fragment／First sale</td><td><a href="https://namesniper.pro/telegram/usernames/xxxxx">NameSniper</a>／<a href="https://salestracker.tg/usernames/xxxxx">Sales Tracker</a></td></tr>
+<tr><td>@yyyyy</td><td>2026-01-16</td><td>49,999.99</td><td>$86,007</td><td>Fragment／First sale</td><td><a href="https://namesniper.pro/telegram/usernames/yyyyy">NameSniper</a>／<a href="https://salestracker.tg/usernames/yyyyy">Sales Tracker</a></td></tr>
+<tr><td>@zzzzz</td><td>2026-05-06</td><td>86,999.99</td><td>$213,365</td><td>Fragment／First sale</td><td><a href="https://namesniper.pro/telegram/usernames/zzzzz">NameSniper</a>／<a href="https://salestracker.tg/usernames/zzzzz">Sales Tracker</a></td></tr>
+<tr><td>@zzzzz</td><td>2026-05-26</td><td>31,274</td><td>$60,622</td><td>Market App／Resale</td><td><a href="https://salestracker.tg/usernames/zzzzz">Sales Tracker</a></td></tr>
+</table></div></details>
+<details><summary>6文字 全35件</summary>
+<div class="tablewrap"><table class="data"><tr><th>名前</th><th>成立日</th><th>価格 TON</th><th>当時$</th><th>会場／種別</th><th>出典</th></tr>
+<tr><td>@aaaaaa</td><td>2022-12-24</td><td>10,000</td><td>$24,458</td><td>Fragment／First sale</td><td><a href="https://salestracker.tg/usernames/aaaaaa">Sales Tracker</a></td></tr>
+<tr><td>@bbbbbb</td><td>2023-05-23</td><td>2,000</td><td>$4,053</td><td>Fragment／First sale</td><td><a href="https://salestracker.tg/usernames/bbbbbb">Sales Tracker</a></td></tr>
+<tr><td>@dddddd</td><td>2022-11-14</td><td>772</td><td>$1,285</td><td>Fragment／First sale</td><td><a href="https://namesniper.pro/telegram/usernames/dddddd">NameSniper</a>／<a href="https://salestracker.tg/usernames/dddddd">Sales Tracker</a></td></tr>
+<tr><td>@eeeeee</td><td>2024-07-08</td><td>852</td><td>$6,064</td><td>Fragment／First sale</td><td><a href="https://namesniper.pro/telegram/usernames/eeeeee">NameSniper</a>／<a href="https://salestracker.tg/usernames/eeeeee">Sales Tracker</a></td></tr>
+<tr><td>@eeeeee</td><td>2024-11-18</td><td>1,500</td><td>$8,368</td><td>Fragment／Resale</td><td><a href="https://namesniper.pro/telegram/usernames/eeeeee">NameSniper</a>／<a href="https://salestracker.tg/usernames/eeeeee">Sales Tracker</a></td></tr>
+<tr><td>@ffffff</td><td>2025-09-21</td><td>6,218</td><td>$19,069</td><td>Fragment／First sale</td><td><a href="https://namesniper.pro/telegram/usernames/ffffff">NameSniper</a>／<a href="https://salestracker.tg/usernames/ffffff">Sales Tracker</a></td></tr>
+<tr><td>@gggggg</td><td>2022-12-27</td><td>1,103</td><td>$2,380</td><td>Fragment／First sale</td><td><a href="https://namesniper.pro/telegram/usernames/gggggg">NameSniper</a>／<a href="https://salestracker.tg/usernames/gggggg">Sales Tracker</a></td></tr>
+<tr><td>@hhhhhh</td><td>2023-03-30</td><td>2,098.96</td><td>$4,384</td><td>Fragment／First sale</td><td><a href="https://namesniper.pro/telegram/usernames/hhhhhh">NameSniper</a>／<a href="https://salestracker.tg/usernames/hhhhhh">Sales Tracker</a></td></tr>
+<tr><td>@hhhhhh</td><td>2023-12-09</td><td>1,980</td><td>$4,565</td><td>Fragment／Resale</td><td><a href="https://namesniper.pro/telegram/usernames/hhhhhh">NameSniper</a>／<a href="https://salestracker.tg/usernames/hhhhhh">Sales Tracker</a></td></tr>
+<tr><td>@hhhhhh</td><td>2024-04-18</td><td>1,100</td><td>$7,168</td><td>Fragment／Resale</td><td><a href="https://namesniper.pro/telegram/usernames/hhhhhh">NameSniper</a>／<a href="https://salestracker.tg/usernames/hhhhhh">Sales Tracker</a></td></tr>
+<tr><td>@hhhhhh</td><td>2025-05-18</td><td>900</td><td>$2,825</td><td>Fragment／Resale</td><td><a href="https://salestracker.tg/usernames/hhhhhh">Sales Tracker</a></td></tr>
+<tr><td>@iiiiii</td><td>2022-11-28</td><td>479</td><td>$817</td><td>Fragment／First sale</td><td><a href="https://salestracker.tg/usernames/iiiiii">Sales Tracker</a></td></tr>
+<tr><td>@iiiiii</td><td>2022-12-06</td><td>2,673</td><td>$4,819</td><td>Fragment／Resale</td><td><a href="https://salestracker.tg/usernames/iiiiii">Sales Tracker</a></td></tr>
+<tr><td>@iiiiii</td><td>2022-12-16</td><td>2,700</td><td>$6,372</td><td>Fragment／Resale</td><td><a href="https://namesniper.pro/telegram/usernames/iiiiii">NameSniper</a>／<a href="https://salestracker.tg/usernames/iiiiii">Sales Tracker</a></td></tr>
+<tr><td>@iiiiii</td><td>2023-03-23</td><td>2,200</td><td>$4,801</td><td>Fragment／Resale</td><td><a href="https://namesniper.pro/telegram/usernames/iiiiii">NameSniper</a>／<a href="https://salestracker.tg/usernames/iiiiii">Sales Tracker</a></td></tr>
+<tr><td>@iiiiii</td><td>2023-08-09</td><td>2,600</td><td>$3,273</td><td>Fragment／Resale</td><td><a href="https://namesniper.pro/telegram/usernames/iiiiii">NameSniper</a>／<a href="https://salestracker.tg/usernames/iiiiii">Sales Tracker</a></td></tr>
+<tr><td>@iiiiii</td><td>2026-04-09</td><td>10,500</td><td>$13,099</td><td>Fragment／Resale</td><td><a href="https://namesniper.pro/telegram/usernames/iiiiii">NameSniper</a>／<a href="https://salestracker.tg/usernames/iiiiii">Sales Tracker</a></td></tr>
+<tr><td>@jjjjjj</td><td>2022-11-21</td><td>580</td><td>$996</td><td>Fragment</td><td><a href="https://namesniper.pro/telegram/usernames/jjjjjj">NameSniper</a></td></tr>
+<tr><td>@kkkkkk</td><td>2024-11-07</td><td>2,475</td><td>$12,155</td><td>Fragment</td><td><a href="https://namesniper.pro/telegram/usernames/kkkkkk">NameSniper</a></td></tr>
+<tr><td>@nnnnnn</td><td>2024-11-14</td><td>2,403</td><td>$12,581</td><td>Fragment</td><td><a href="https://namesniper.pro/telegram/usernames/nnnnnn">NameSniper</a></td></tr>
+<tr><td>@nnnnnn</td><td>2024-12-29</td><td>1,900</td><td>$10,686</td><td>Fragment</td><td><a href="https://namesniper.pro/telegram/usernames/nnnnnn">NameSniper</a></td></tr>
+<tr><td>@oooooo</td><td>2023-07-26</td><td>2,800</td><td>$3,800</td><td>Fragment</td><td><a href="https://namesniper.pro/telegram/usernames/oooooo">NameSniper</a></td></tr>
+<tr><td>@pppppp</td><td>2025-09-21</td><td>5,639</td><td>$17,294</td><td>Fragment</td><td><a href="https://namesniper.pro/telegram/usernames/pppppp">NameSniper</a></td></tr>
+<tr><td>@rrrrrr</td><td>2024-10-30</td><td>1,600</td><td>$7,987</td><td>Fragment</td><td><a href="https://namesniper.pro/telegram/usernames/rrrrrr">NameSniper</a></td></tr>
+<tr><td>@ssssss</td><td>2023-02-10</td><td>2,222</td><td>$4,823</td><td>Fragment</td><td><a href="https://namesniper.pro/telegram/usernames/ssssss">NameSniper</a></td></tr>
+<tr><td>@ssssss</td><td>2023-03-18</td><td>2,630</td><td>$6,339</td><td>Fragment</td><td><a href="https://namesniper.pro/telegram/usernames/ssssss">NameSniper</a></td></tr>
+<tr><td>@ssssss</td><td>2026-12-11</td><td>57,300</td><td>$44,775</td><td>Fragment</td><td><a href="https://namesniper.pro/telegram/usernames/ssssss">NameSniper</a></td></tr>
+<tr><td>@tttttt</td><td>2022-12-16</td><td>1,342</td><td>$3,167</td><td>Fragment</td><td><a href="https://namesniper.pro/telegram/usernames/tttttt">NameSniper</a></td></tr>
+<tr><td>@uuuuuu</td><td>2023-03-07</td><td>1,099.96</td><td>$2,537</td><td>Fragment</td><td><a href="https://namesniper.pro/telegram/usernames/uuuuuu">NameSniper</a></td></tr>
+<tr><td>@uuuuuu</td><td>2023-06-13</td><td>2,588</td><td>$3,908</td><td>Fragment</td><td><a href="https://namesniper.pro/telegram/usernames/uuuuuu">NameSniper</a></td></tr>
+<tr><td>@vvvvvv</td><td>2022-12-31</td><td>1,111</td><td>$2,423</td><td>Fragment</td><td><a href="https://namesniper.pro/telegram/usernames/vvvvvv">NameSniper</a></td></tr>
+<tr><td>@vvvvvv</td><td>2024-10-30</td><td>2,000</td><td>$9,984</td><td>Fragment</td><td><a href="https://namesniper.pro/telegram/usernames/vvvvvv">NameSniper</a></td></tr>
+<tr><td>@wwwwww</td><td>2023-04-12</td><td>1,200</td><td>$2,630</td><td>Fragment</td><td><a href="https://namesniper.pro/telegram/usernames/wwwwww">NameSniper</a></td></tr>
+<tr><td>@yyyyyy</td><td>2022-12-31</td><td>1,111</td><td>$2,423</td><td>Fragment</td><td><a href="https://namesniper.pro/telegram/usernames/yyyyyy">NameSniper</a></td></tr>
+<tr><td>@zzzzzz</td><td>2023-03-29</td><td>1,103</td><td>$2,343</td><td>Fragment</td><td><a href="https://namesniper.pro/telegram/usernames/zzzzzz">NameSniper</a></td></tr>
+</table></div></details>
+<details><summary>7文字 全33件</summary>
+<div class="tablewrap"><table class="data"><tr><th>名前</th><th>成立日</th><th>価格 TON</th><th>当時$</th><th>会場／種別</th><th>出典</th></tr>
+<tr><td>@aaaaaaa</td><td>2023-03-29</td><td>1,049</td><td>$2,229</td><td>Fragment／First sale</td><td><a href="https://namesniper.pro/telegram/usernames/aaaaaaa">NameSniper</a>／<a href="https://salestracker.tg/usernames/aaaaaaa">Sales Tracker</a></td></tr>
+<tr><td>@aaaaaaa</td><td>2023-06-11</td><td>1,400</td><td>$2,108</td><td>Fragment／Resale</td><td><a href="https://namesniper.pro/telegram/usernames/aaaaaaa">NameSniper</a>／<a href="https://salestracker.tg/usernames/aaaaaaa">Sales Tracker</a></td></tr>
+<tr><td>@aaaaaaa</td><td>2026-10-12</td><td>20,000</td><td>$27,186</td><td>Fragment／Resale</td><td><a href="https://namesniper.pro/telegram/usernames/aaaaaaa">NameSniper</a>／<a href="https://salestracker.tg/usernames/aaaaaaa">Sales Tracker</a></td></tr>
+<tr><td>@ccccccc</td><td>2023-01-20</td><td>900</td><td>$2,077</td><td>Fragment／First sale</td><td><a href="https://salestracker.tg/usernames/ccccccc">Sales Tracker</a></td></tr>
+<tr><td>@ddddddd</td><td>2022-12-04</td><td>315</td><td>$569</td><td>Fragment／First sale</td><td><a href="https://salestracker.tg/usernames/ddddddd">Sales Tracker</a></td></tr>
+<tr><td>@ddddddd</td><td>2022-12-17</td><td>1,688</td><td>$4,256</td><td>Fragment／Resale</td><td><a href="https://namesniper.pro/telegram/usernames/ddddddd">NameSniper</a>／<a href="https://salestracker.tg/usernames/ddddddd">Sales Tracker</a></td></tr>
+<tr><td>@eeeeeee</td><td>2024-09-18</td><td>499.99</td><td>$2,822</td><td>Fragment／First sale</td><td><a href="https://namesniper.pro/telegram/usernames/eeeeeee">NameSniper</a>／<a href="https://salestracker.tg/usernames/eeeeeee">Sales Tracker</a></td></tr>
+<tr><td>@eeeeeee</td><td>2025-08-23</td><td>2,200</td><td>$7,435</td><td>Fragment／Resale</td><td><a href="https://namesniper.pro/telegram/usernames/eeeeeee">NameSniper</a>／<a href="https://salestracker.tg/usernames/eeeeeee">Sales Tracker</a></td></tr>
+<tr><td>@fffffff</td><td>2022-12-10</td><td>399</td><td>$730</td><td>Fragment／First sale</td><td><a href="https://namesniper.pro/telegram/usernames/fffffff">NameSniper</a>／<a href="https://salestracker.tg/usernames/fffffff">Sales Tracker</a></td></tr>
+<tr><td>@ggggggg</td><td>2023-03-01</td><td>500</td><td>$1,263</td><td>Fragment</td><td><a href="https://namesniper.pro/telegram/usernames/ggggggg">NameSniper</a></td></tr>
+<tr><td>@hhhhhhh</td><td>2023-02-23</td><td>400</td><td>$981</td><td>Fragment</td><td><a href="https://namesniper.pro/telegram/usernames/hhhhhhh">NameSniper</a></td></tr>
+<tr><td>@hhhhhhh</td><td>2023-10-16</td><td>1,320</td><td>$2,586</td><td>Fragment</td><td><a href="https://namesniper.pro/telegram/usernames/hhhhhhh">NameSniper</a></td></tr>
+<tr><td>@hhhhhhh</td><td>2025-03-26</td><td>2,200</td><td>$8,092</td><td>Fragment</td><td><a href="https://namesniper.pro/telegram/usernames/hhhhhhh">NameSniper</a></td></tr>
+<tr><td>@iiiiiii</td><td>2023-01-17</td><td>331</td><td>$776</td><td>Fragment／First sale</td><td><a href="https://namesniper.pro/telegram/usernames/iiiiiii">NameSniper</a>／<a href="https://salestracker.tg/usernames/iiiiiii">Sales Tracker</a></td></tr>
+<tr><td>@iiiiiii</td><td>2025-06-17</td><td>1,800</td><td>$5,328</td><td>Fragment／Resale</td><td><a href="https://namesniper.pro/telegram/usernames/iiiiiii">NameSniper</a>／<a href="https://salestracker.tg/usernames/iiiiiii">Sales Tracker</a></td></tr>
+<tr><td>@kkkkkkk</td><td>2023-03-23</td><td>525</td><td>$1,146</td><td>Fragment／First sale</td><td><a href="https://namesniper.pro/telegram/usernames/kkkkkkk">NameSniper</a>／<a href="https://salestracker.tg/usernames/kkkkkkkk">Sales Tracker</a></td></tr>
+<tr><td>@kkkkkkk</td><td>2023-11-25</td><td>1,038</td><td>$2,456</td><td>Fragment／Resale</td><td><a href="https://namesniper.pro/telegram/usernames/kkkkkkk">NameSniper</a>／<a href="https://salestracker.tg/usernames/kkkkkkkk">Sales Tracker</a></td></tr>
+<tr><td>@mmmmmmm</td><td>2022-12-20</td><td>288</td><td>$690</td><td>Fragment／First sale</td><td><a href="https://namesniper.pro/telegram/usernames/mmmmmmm">NameSniper</a>／<a href="https://salestracker.tg/usernames/mmmmmmm">Sales Tracker</a></td></tr>
+<tr><td>@mmmmmmm</td><td>2025-08-10</td><td>2,390</td><td>$8,003</td><td>Fragment／Resale</td><td><a href="https://namesniper.pro/telegram/usernames/mmmmmmm">NameSniper</a>／<a href="https://salestracker.tg/usernames/mmmmmmm">Sales Tracker</a></td></tr>
+<tr><td>@nnnnnnn</td><td>2022-12-20</td><td>315</td><td>$755</td><td>Fragment／First sale</td><td><a href="https://namesniper.pro/telegram/usernames/nnnnnnn">NameSniper</a>／<a href="https://salestracker.tg/usernames/nnnnnnn">Sales Tracker</a></td></tr>
+<tr><td>@nnnnnnn</td><td>2025-03-14</td><td>1,333</td><td>$3,900</td><td>Fragment／Resale</td><td><a href="https://namesniper.pro/telegram/usernames/nnnnnnn">NameSniper</a>／<a href="https://salestracker.tg/usernames/nnnnnnn">Sales Tracker</a></td></tr>
+<tr><td>@ooooooo</td><td>2023-08-14</td><td>1,593</td><td>$2,286</td><td>Fragment／First sale</td><td><a href="https://namesniper.pro/telegram/usernames/ooooooo">NameSniper</a>／<a href="https://salestracker.tg/usernames/ooooooo">Sales Tracker</a></td></tr>
+<tr><td>@ooooooo</td><td>2024-11-08</td><td>1,000</td><td>$4,927</td><td>Fragment／Resale</td><td><a href="https://namesniper.pro/telegram/usernames/ooooooo">NameSniper</a>／<a href="https://salestracker.tg/usernames/ooooooo">Sales Tracker</a></td></tr>
+<tr><td>@ppppppp</td><td>2022-12-20</td><td>366</td><td>$877</td><td>Fragment／First sale</td><td><a href="https://namesniper.pro/telegram/usernames/ppppppp">NameSniper</a>／<a href="https://salestracker.tg/usernames/ppppppp">Sales Tracker</a></td></tr>
+<tr><td>@qqqqqqq</td><td>2022-12-29</td><td>1,100</td><td>$2,320</td><td>Fragment／First sale</td><td><a href="https://namesniper.pro/telegram/usernames/qqqqqqq">NameSniper</a>／<a href="https://salestracker.tg/usernames/qqqqqqq">Sales Tracker</a></td></tr>
+<tr><td>@rrrrrrr</td><td>2023-01-05</td><td>508</td><td>$1,108</td><td>Fragment／First sale</td><td><a href="https://namesniper.pro/telegram/usernames/rrrrrrr">NameSniper</a>／<a href="https://salestracker.tg/usernames/rrrrrrr">Sales Tracker</a></td></tr>
+<tr><td>@ttttttt</td><td>2023-01-03</td><td>800</td><td>$1,771</td><td>Fragment／First sale</td><td><a href="https://namesniper.pro/telegram/usernames/ttttttt">NameSniper</a>／<a href="https://salestracker.tg/usernames/ttttttt">Sales Tracker</a></td></tr>
+<tr><td>@uuuuuuu</td><td>2022-12-30</td><td>369</td><td>$775</td><td>Fragment／First sale</td><td><a href="https://namesniper.pro/telegram/usernames/uuuuuuu">NameSniper</a>／<a href="https://salestracker.tg/usernames/uuuuuuu">Sales Tracker</a></td></tr>
+<tr><td>@uuuuuuu</td><td>2023-03-17</td><td>650</td><td>$1,603</td><td>Fragment／Resale</td><td><a href="https://namesniper.pro/telegram/usernames/uuuuuuu">NameSniper</a>／<a href="https://salestracker.tg/usernames/uuuuuuu">Sales Tracker</a></td></tr>
+<tr><td>@wwwwwww</td><td>2023-01-04</td><td>263</td><td>$588</td><td>Fragment／First sale</td><td><a href="https://namesniper.pro/telegram/usernames/wwwwwww">NameSniper</a>／<a href="https://salestracker.tg/usernames/wwwwwww">Sales Tracker</a></td></tr>
+<tr><td>@wwwwwww</td><td>2024-06-28</td><td>280</td><td>$2,097</td><td>Fragment／Resale</td><td><a href="https://namesniper.pro/telegram/usernames/wwwwwww">NameSniper</a>／<a href="https://salestracker.tg/usernames/wwwwwww">Sales Tracker</a></td></tr>
+<tr><td>@wwwwwww</td><td>2025-06-15</td><td>1,500</td><td>$4,463</td><td>Fragment／Resale</td><td><a href="https://namesniper.pro/telegram/usernames/wwwwwww">NameSniper</a>／<a href="https://salestracker.tg/usernames/wwwwwww">Sales Tracker</a></td></tr>
+<tr><td>@zzzzzzz</td><td>2023-05-11</td><td>800</td><td>$1,557</td><td>Fragment／First sale</td><td><a href="https://salestracker.tg/usernames/zzzzzzz">Sales Tracker</a></td></tr>
+</table></div></details>
+<details><summary>8文字 全46件</summary>
+<div class="tablewrap"><table class="data"><tr><th>名前</th><th>成立日</th><th>価格 TON</th><th>当時$</th><th>会場／種別</th><th>出典</th></tr>
+<tr><td>@aaaaaaaa</td><td>2023-03-10</td><td>515</td><td>$1,151</td><td>Fragment／First sale</td><td><a href="https://salestracker.tg/usernames/aaaaaaaa">Sales Tracker</a></td></tr>
+<tr><td>@bbbbbbbb</td><td>2022-12-10</td><td>122</td><td>$223</td><td>Fragment／First sale</td><td><a href="https://salestracker.tg/usernames/bbbbbbbb">Sales Tracker</a></td></tr>
+<tr><td>@bbbbbbbb</td><td>2023-01-03</td><td>280</td><td>$620</td><td>Fragment／Resale</td><td><a href="https://namesniper.pro/telegram/usernames/bbbbbbbb">NameSniper</a>／<a href="https://salestracker.tg/usernames/bbbbbbbb">Sales Tracker</a></td></tr>
+<tr><td>@bbbbbbbb</td><td>2023-03-03</td><td>600</td><td>$1,434</td><td>Fragment／Resale</td><td><a href="https://namesniper.pro/telegram/usernames/bbbbbbbb">NameSniper</a>／<a href="https://salestracker.tg/usernames/bbbbbbbb">Sales Tracker</a></td></tr>
+<tr><td>@bbbbbbbb</td><td>2026-09-14</td><td>3,000</td><td>$4,058</td><td>Fragment／Resale</td><td><a href="https://namesniper.pro/telegram/usernames/bbbbbbbb">NameSniper</a>／<a href="https://salestracker.tg/usernames/bbbbbbbb">Sales Tracker</a></td></tr>
+<tr><td>@cccccccc</td><td>2022-12-04</td><td>245</td><td>$442</td><td>Fragment／First sale</td><td><a href="https://namesniper.pro/telegram/usernames/cccccccc">NameSniper</a>／<a href="https://salestracker.tg/usernames/cccccccc">Sales Tracker</a></td></tr>
+<tr><td>@dddddddd</td><td>2022-12-11</td><td>110</td><td>$223</td><td>Fragment／First sale</td><td><a href="https://namesniper.pro/telegram/usernames/dddddddd">NameSniper</a>／<a href="https://salestracker.tg/usernames/dddddddd">Sales Tracker</a></td></tr>
+<tr><td>@eeeeeeee</td><td>2023-03-10</td><td>549.96</td><td>$1,229</td><td>Fragment／First sale</td><td><a href="https://namesniper.pro/telegram/usernames/eeeeeeee">NameSniper</a>／<a href="https://salestracker.tg/usernames/eeeeeeee">Sales Tracker</a></td></tr>
+<tr><td>@eeeeeeee</td><td>2023-10-05</td><td>480</td><td>$986</td><td>Fragment／Resale</td><td><a href="https://salestracker.tg/usernames/eeeeeeee">Sales Tracker</a></td></tr>
+<tr><td>@eeeeeeee</td><td>2023-10-07</td><td>850</td><td>$1,748</td><td>Fragment／Resale</td><td><a href="https://namesniper.pro/telegram/usernames/eeeeeeee">NameSniper</a>／<a href="https://salestracker.tg/usernames/eeeeeeee">Sales Tracker</a></td></tr>
+<tr><td>@ffffffff</td><td>2022-12-11</td><td>110</td><td>$223</td><td>Fragment／First sale</td><td><a href="https://namesniper.pro/telegram/usernames/ffffffff">NameSniper</a>／<a href="https://salestracker.tg/usernames/ffffffff">Sales Tracker</a></td></tr>
+<tr><td>@gggggggg</td><td>2022-12-09</td><td>298</td><td>$553</td><td>Fragment／First sale</td><td><a href="https://namesniper.pro/telegram/usernames/gggggggg">NameSniper</a>／<a href="https://salestracker.tg/usernames/gggggggg">Sales Tracker</a></td></tr>
+<tr><td>@hhhhhhhh</td><td>2023-04-05</td><td>318</td><td>$738</td><td>Fragment／First sale</td><td><a href="https://namesniper.pro/telegram/usernames/hhhhhhhh">NameSniper</a>／<a href="https://salestracker.tg/usernames/hhhhhhhh">Sales Tracker</a></td></tr>
+<tr><td>@hhhhhhhh</td><td>2023-06-11</td><td>450</td><td>$677</td><td>Fragment／Resale</td><td><a href="https://namesniper.pro/telegram/usernames/hhhhhhhh">NameSniper</a>／<a href="https://salestracker.tg/usernames/hhhhhhhh">Sales Tracker</a></td></tr>
+<tr><td>@iiiiiiii</td><td>2023-03-27</td><td>348</td><td>$727</td><td>Fragment／First sale</td><td><a href="https://salestracker.tg/usernames/iiiiiiii">Sales Tracker</a></td></tr>
+<tr><td>@iiiiiiii</td><td>2024-10-07</td><td>210</td><td>$1,092</td><td>Fragment／Resale</td><td><a href="https://salestracker.tg/usernames/iiiiiiii">Sales Tracker</a></td></tr>
+<tr><td>@iiiiiiii</td><td>2026-08-06</td><td>3,000</td><td>$4,104</td><td>Market App／Resale</td><td><a href="https://salestracker.tg/usernames/iiiiiiii">Sales Tracker</a></td></tr>
+<tr><td>@iiiiiiii</td><td>2026-09-06</td><td>945</td><td>$1,355</td><td>Fragment／Resale</td><td><a href="https://namesniper.pro/telegram/usernames/iiiiiiii">NameSniper</a>／<a href="https://salestracker.tg/usernames/iiiiiiii">Sales Tracker</a></td></tr>
+<tr><td>@jjjjjjjj</td><td>2022-12-20</td><td>103.96</td><td>$249</td><td>Fragment</td><td><a href="https://namesniper.pro/telegram/usernames/jjjjjjjj">NameSniper</a></td></tr>
+<tr><td>@jjjjjjjj</td><td>2023-04-26</td><td>400</td><td>$893</td><td>Fragment</td><td><a href="https://namesniper.pro/telegram/usernames/jjjjjjjj">NameSniper</a></td></tr>
+<tr><td>@kkkkkkkk</td><td>2022-12-14</td><td>195</td><td>$480</td><td>Fragment</td><td><a href="https://namesniper.pro/telegram/usernames/kkkkkkkk">NameSniper</a></td></tr>
+<tr><td>@llllllll</td><td>2023-10-03</td><td>950</td><td>$1,935</td><td>Fragment</td><td><a href="https://namesniper.pro/telegram/usernames/llllllll">NameSniper</a></td></tr>
+<tr><td>@nnnnnnnn</td><td>2022-12-20</td><td>116</td><td>$278</td><td>Fragment／First sale</td><td><a href="https://namesniper.pro/telegram/usernames/nnnnnnnn">NameSniper</a>／<a href="https://salestracker.tg/usernames/nnnnnnnn">Sales Tracker</a></td></tr>
+<tr><td>@nnnnnnnn</td><td>2025-04-06</td><td>1,218</td><td>$3,553</td><td>Fragment／Resale</td><td><a href="https://namesniper.pro/telegram/usernames/nnnnnnnn">NameSniper</a>／<a href="https://salestracker.tg/usernames/nnnnnnnn">Sales Tracker</a></td></tr>
+<tr><td>@oooooooo</td><td>2022-11-28</td><td>368</td><td>$627</td><td>Fragment</td><td><a href="https://fragment.com/username/oooooooo">Fragment</a></td></tr>
+<tr><td>@pppppppp</td><td>2022-12-17</td><td>110</td><td>$277</td><td>Fragment</td><td><a href="https://namesniper.pro/telegram/usernames/pppppppp">NameSniper</a></td></tr>
+<tr><td>@qqqqqqqq</td><td>2022-12-10</td><td>103.96</td><td>$190</td><td>Fragment</td><td><a href="https://namesniper.pro/telegram/usernames/qqqqqqqq">NameSniper</a></td></tr>
+<tr><td>@qqqqqqqq</td><td>2023-01-21</td><td>200</td><td>$454</td><td>Fragment</td><td><a href="https://namesniper.pro/telegram/usernames/qqqqqqqq">NameSniper</a></td></tr>
+<tr><td>@rrrrrrrr</td><td>2023-10-24</td><td>550</td><td>$1,169</td><td>Fragment</td><td><a href="https://namesniper.pro/telegram/usernames/rrrrrrrr">NameSniper</a></td></tr>
+<tr><td>@ssssssss</td><td>2023-09-24</td><td>649.96</td><td>$1,420</td><td>Fragment</td><td><a href="https://namesniper.pro/telegram/usernames/ssssssss">NameSniper</a></td></tr>
+<tr><td>@ssssssss</td><td>2024-09-03</td><td>275</td><td>$1,347</td><td>Fragment</td><td><a href="https://namesniper.pro/telegram/usernames/ssssssss">NameSniper</a></td></tr>
+<tr><td>@ssssssss</td><td>2025-03-26</td><td>2,000</td><td>$7,356</td><td>Fragment</td><td><a href="https://namesniper.pro/telegram/usernames/ssssssss">NameSniper</a></td></tr>
+<tr><td>@tttttttt</td><td>2023-02-10</td><td>104</td><td>$226</td><td>Fragment</td><td><a href="https://salestracker.tg/usernames/tttttttt">Sales Tracker</a>／<a href="https://fragment.com/username/tttttttt">Fragment</a></td></tr>
+<tr><td>@uuuuuuuu</td><td>2023-04-20</td><td>353</td><td>$801</td><td>Fragment／First sale</td><td><a href="https://namesniper.pro/telegram/usernames/uuuuuuuu">NameSniper</a>／<a href="https://salestracker.tg/usernames/uuuuuuuu">Sales Tracker</a></td></tr>
+<tr><td>@uuuuuuuu</td><td>2023-06-04</td><td>522</td><td>$915</td><td>Fragment／Resale</td><td><a href="https://namesniper.pro/telegram/usernames/uuuuuuuu">NameSniper</a>／<a href="https://salestracker.tg/usernames/uuuuuuuu">Sales Tracker</a></td></tr>
+<tr><td>@vvvvvvvv</td><td>2023-04-04</td><td>315</td><td>$714</td><td>Fragment／First sale</td><td><a href="https://namesniper.pro/telegram/usernames/vvvvvvvv">NameSniper</a>／<a href="https://salestracker.tg/usernames/vvvvvvvv">Sales Tracker</a></td></tr>
+<tr><td>@vvvvvvvv</td><td>2023-10-16</td><td>975</td><td>$1,910</td><td>Fragment／Resale</td><td><a href="https://namesniper.pro/telegram/usernames/vvvvvvvv">NameSniper</a>／<a href="https://salestracker.tg/usernames/vvvvvvvv">Sales Tracker</a></td></tr>
+<tr><td>@wwwwwwww</td><td>2023-10-11</td><td>400</td><td>$796</td><td>Fragment／First sale</td><td><a href="https://salestracker.tg/usernames/wwwwwwww">Sales Tracker</a></td></tr>
+<tr><td>@wwwwwwww</td><td>2023-11-05</td><td>269</td><td>$611</td><td>Fragment／Resale</td><td><a href="https://salestracker.tg/usernames/wwwwwwww">Sales Tracker</a></td></tr>
+<tr><td>@wwwwwwww</td><td>2023-11-20</td><td>298</td><td>$694</td><td>Fragment／Resale</td><td><a href="https://namesniper.pro/telegram/usernames/wwwwwwww">NameSniper</a>／<a href="https://salestracker.tg/usernames/wwwwwwww">Sales Tracker</a></td></tr>
+<tr><td>@wwwwwwww</td><td>2024-11-14</td><td>250</td><td>$1,309</td><td>Fragment／Resale</td><td><a href="https://namesniper.pro/telegram/usernames/wwwwwwww">NameSniper</a>／<a href="https://salestracker.tg/usernames/wwwwwwww">Sales Tracker</a></td></tr>
+<tr><td>@yyyyyyyy</td><td>2023-01-17</td><td>103.96</td><td>$244</td><td>Fragment／First sale</td><td><a href="https://namesniper.pro/telegram/usernames/yyyyyyyy">NameSniper</a>／<a href="https://salestracker.tg/usernames/yyyyyyyy">Sales Tracker</a></td></tr>
+<tr><td>@yyyyyyyy</td><td>2023-02-27</td><td>110</td><td>$270</td><td>Fragment／Resale</td><td><a href="https://namesniper.pro/telegram/usernames/yyyyyyyy">NameSniper</a>／<a href="https://salestracker.tg/usernames/yyyyyyyy">Sales Tracker</a></td></tr>
+<tr><td>@zzzzzzzz</td><td>2023-08-03</td><td>718</td><td>$844</td><td>Fragment／First sale</td><td><a href="https://namesniper.pro/telegram/usernames/zzzzzzzz">NameSniper</a>／<a href="https://salestracker.tg/usernames/zzzzzzzz">Sales Tracker</a></td></tr>
+<tr><td>@zzzzzzzz</td><td>2024-11-21</td><td>218</td><td>$1,201</td><td>Fragment／Resale</td><td><a href="https://salestracker.tg/usernames/zzzzzzzz">Sales Tracker</a></td></tr>
+<tr><td>@zzzzzzzz</td><td>2024-11-29</td><td>195</td><td>$1,258</td><td>Fragment／Resale</td><td><a href="https://namesniper.pro/telegram/usernames/zzzzzzzz">NameSniper</a>／<a href="https://salestracker.tg/usernames/zzzzzzzz">Sales Tracker</a></td></tr>
+</table></div></details>
+<details><summary>9文字 全48件</summary>
+<div class="tablewrap"><table class="data"><tr><th>名前</th><th>成立日</th><th>価格 TON</th><th>当時$</th><th>会場／種別</th><th>出典</th></tr>
+<tr><td>@aaaaaaaaa</td><td>2023-06-02</td><td>191</td><td>$333</td><td>Fragment／First sale</td><td><a href="https://salestracker.tg/usernames/aaaaaaaaa">Sales Tracker</a></td></tr>
+<tr><td>@aaaaaaaaa</td><td>2023-06-09</td><td>233</td><td>$398</td><td>Fragment／Resale</td><td><a href="https://salestracker.tg/usernames/aaaaaaaaa">Sales Tracker</a></td></tr>
+<tr><td>@aaaaaaaaa</td><td>2023-06-10</td><td>240</td><td>$357</td><td>Fragment／Resale</td><td><a href="https://namesniper.pro/telegram/usernames/aaaaaaaaa">NameSniper</a>／<a href="https://salestracker.tg/usernames/aaaaaaaaa">Sales Tracker</a></td></tr>
+<tr><td>@aaaaaaaaa</td><td>2023-09-26</td><td>300</td><td>$633</td><td>Fragment／Resale</td><td><a href="https://namesniper.pro/telegram/usernames/aaaaaaaaa">NameSniper</a>／<a href="https://salestracker.tg/usernames/aaaaaaaaa">Sales Tracker</a></td></tr>
+<tr><td>@aaaaaaaaa</td><td>2024-05-26</td><td>150</td><td>$947</td><td>Fragment／Resale</td><td><a href="https://namesniper.pro/telegram/usernames/aaaaaaaaa">NameSniper</a>／<a href="https://salestracker.tg/usernames/aaaaaaaaa">Sales Tracker</a></td></tr>
+<tr><td>@aaaaaaaaa</td><td>2025-04-11</td><td>650</td><td>$1,901</td><td>Fragment／Resale</td><td><a href="https://namesniper.pro/telegram/usernames/aaaaaaaaa">NameSniper</a>／<a href="https://salestracker.tg/usernames/aaaaaaaaa">Sales Tracker</a></td></tr>
+<tr><td>@aaaaaaaaa</td><td>2026-03-03</td><td>2,450</td><td>$3,067</td><td>Fragment／Resale</td><td><a href="https://namesniper.pro/telegram/usernames/aaaaaaaaa">NameSniper</a>／<a href="https://salestracker.tg/usernames/aaaaaaaaa">Sales Tracker</a></td></tr>
+<tr><td>@bbbbbbbbb</td><td>2022-12-30</td><td>104</td><td>$218</td><td>Fragment／First sale</td><td><a href="https://salestracker.tg/usernames/bbbbbbbbb">Sales Tracker</a></td></tr>
+<tr><td>@ddddddddd</td><td>2022-12-20</td><td>104</td><td>$249</td><td>Fragment／First sale</td><td><a href="https://salestracker.tg/usernames/ddddddddd">Sales Tracker</a></td></tr>
+<tr><td>@eeeeeeeee</td><td>2022-12-11</td><td>104</td><td>$211</td><td>Fragment／First sale</td><td><a href="https://salestracker.tg/usernames/eeeeeeeee">Sales Tracker</a></td></tr>
+<tr><td>@fffffffff</td><td>2023-03-24</td><td>110</td><td>$230</td><td>Fragment／First sale</td><td><a href="https://salestracker.tg/usernames/fffffffff">Sales Tracker</a></td></tr>
+<tr><td>@fffffffff</td><td>2023-04-26</td><td>53</td><td>$118</td><td>Fragment／Resale</td><td><a href="https://namesniper.pro/telegram/usernames/fffffffff">NameSniper</a>／<a href="https://salestracker.tg/usernames/fffffffff">Sales Tracker</a></td></tr>
+<tr><td>@fffffffff</td><td>2023-11-14</td><td>288</td><td>$648</td><td>Fragment／Resale</td><td><a href="https://namesniper.pro/telegram/usernames/fffffffff">NameSniper</a>／<a href="https://salestracker.tg/usernames/fffffffff">Sales Tracker</a></td></tr>
+<tr><td>@fffffffff</td><td>2025-12-14</td><td>990</td><td>$1,531</td><td>Fragment／Resale</td><td><a href="https://namesniper.pro/telegram/usernames/fffffffff">NameSniper</a>／<a href="https://salestracker.tg/usernames/fffffffff">Sales Tracker</a></td></tr>
+<tr><td>@ggggggggg</td><td>2022-12-09</td><td>116</td><td>$215</td><td>Fragment／First sale</td><td><a href="https://namesniper.pro/telegram/usernames/ggggggggg">NameSniper</a>／<a href="https://salestracker.tg/usernames/ggggggggg">Sales Tracker</a></td></tr>
+<tr><td>@hhhhhhhhh</td><td>2024-06-16</td><td>70</td><td>$556</td><td>Fragment／First sale</td><td><a href="https://namesniper.pro/telegram/usernames/hhhhhhhhh">NameSniper</a>／<a href="https://salestracker.tg/usernames/hhhhhhhhh">Sales Tracker</a></td></tr>
+<tr><td>@iiiiiiiii</td><td>2023-11-15</td><td>200</td><td>$480</td><td>Fragment／Resale</td><td><a href="https://namesniper.pro/telegram/usernames/iiiiiiiii">NameSniper</a>／<a href="https://salestracker.tg/usernames/iiiiiiiii">Sales Tracker</a></td></tr>
+<tr><td>@iiiiiiiii</td><td>2023-11-15</td><td>250</td><td>$600</td><td>Fragment／First sale</td><td><a href="https://salestracker.tg/usernames/iiiiiiiii">Sales Tracker</a></td></tr>
+<tr><td>@iiiiiiiii</td><td>2024-12-02</td><td>350</td><td>$2,300</td><td>Fragment／Resale</td><td><a href="https://namesniper.pro/telegram/usernames/iiiiiiiii">NameSniper</a>／<a href="https://salestracker.tg/usernames/iiiiiiiii">Sales Tracker</a></td></tr>
+<tr><td>@kkkkkkkkk</td><td>2023-02-26</td><td>103.96</td><td>$251</td><td>Fragment／First sale</td><td><a href="https://namesniper.pro/telegram/usernames/kkkkkkkkk">NameSniper</a>／<a href="https://salestracker.tg/usernames/kkkkkkkkk">Sales Tracker</a></td></tr>
+<tr><td>@kkkkkkkkk</td><td>2024-07-17</td><td>200</td><td>$1,420</td><td>Fragment／Resale</td><td><a href="https://namesniper.pro/telegram/usernames/kkkkkkkkk">NameSniper</a>／<a href="https://salestracker.tg/usernames/kkkkkkkkk">Sales Tracker</a></td></tr>
+<tr><td>@kkkkkkkkk</td><td>2025-02-07</td><td>217</td><td>$807</td><td>Fragment／Resale</td><td><a href="https://salestracker.tg/usernames/kkkkkkkkk">Sales Tracker</a></td></tr>
+<tr><td>@kkkkkkkkk</td><td>2025-02-14</td><td>71</td><td>$273</td><td>Fragment／Resale</td><td><a href="https://namesniper.pro/telegram/usernames/kkkkkkkkk">NameSniper</a>／<a href="https://salestracker.tg/usernames/kkkkkkkkk">Sales Tracker</a></td></tr>
+<tr><td>@lllllllll</td><td>2022-12-10</td><td>224</td><td>$410</td><td>Fragment／First sale</td><td><a href="https://salestracker.tg/usernames/lllllllll">Sales Tracker</a></td></tr>
+<tr><td>@mmmmmmmmm</td><td>2023-03-23</td><td>103.96</td><td>$227</td><td>Fragment／First sale</td><td><a href="https://namesniper.pro/telegram/usernames/mmmmmmmmm">NameSniper</a>／<a href="https://salestracker.tg/usernames/mmmmmmmmm">Sales Tracker</a></td></tr>
+<tr><td>@mmmmmmmmm</td><td>2023-08-03</td><td>160</td><td>$188</td><td>Fragment／Resale</td><td><a href="https://namesniper.pro/telegram/usernames/mmmmmmmmm">NameSniper</a>／<a href="https://salestracker.tg/usernames/mmmmmmmmm">Sales Tracker</a></td></tr>
+<tr><td>@mmmmmmmmm</td><td>2025-01-04</td><td>100</td><td>$573</td><td>Fragment／Resale</td><td><a href="https://salestracker.tg/usernames/mmmmmmmmm">Sales Tracker</a></td></tr>
+<tr><td>@mmmmmmmmm</td><td>2025-01-18</td><td>62</td><td>$328</td><td>Fragment／Resale</td><td><a href="https://namesniper.pro/telegram/usernames/mmmmmmmmm">NameSniper</a>／<a href="https://salestracker.tg/usernames/mmmmmmmmm">Sales Tracker</a></td></tr>
+<tr><td>@mmmmmmmmm</td><td>2025-02-23</td><td>150</td><td>$565</td><td>Fragment／Resale</td><td><a href="https://namesniper.pro/telegram/usernames/mmmmmmmmm">NameSniper</a>／<a href="https://salestracker.tg/usernames/mmmmmmmmm">Sales Tracker</a></td></tr>
+<tr><td>@nnnnnnnnn</td><td>2023-08-14</td><td>210</td><td>$301</td><td>Fragment／First sale</td><td><a href="https://namesniper.pro/telegram/usernames/nnnnnnnnn">NameSniper</a>／<a href="https://salestracker.tg/usernames/nnnnnnnnn">Sales Tracker</a></td></tr>
+<tr><td>@nnnnnnnnn</td><td>2023-12-11</td><td>200</td><td>$429</td><td>Fragment／Resale</td><td><a href="https://namesniper.pro/telegram/usernames/nnnnnnnnn">NameSniper</a>／<a href="https://salestracker.tg/usernames/nnnnnnnnn">Sales Tracker</a></td></tr>
+<tr><td>@nnnnnnnnn</td><td>2024-04-22</td><td>225</td><td>$1,335</td><td>Fragment／Resale</td><td><a href="https://namesniper.pro/telegram/usernames/nnnnnnnnn">NameSniper</a>／<a href="https://salestracker.tg/usernames/nnnnnnnnn">Sales Tracker</a></td></tr>
+<tr><td>@ppppppppp</td><td>2022-11-17</td><td>53</td><td>$95</td><td>Fragment</td><td><a href="https://namesniper.pro/telegram/usernames/ppppppppp">NameSniper</a></td></tr>
+<tr><td>@ppppppppp</td><td>2022-12-17</td><td>75</td><td>$189</td><td>Fragment</td><td><a href="https://namesniper.pro/telegram/usernames/ppppppppp">NameSniper</a></td></tr>
+<tr><td>@rrrrrrrrr</td><td>2023-03-23</td><td>104</td><td>$227</td><td>Fragment</td><td><a href="https://fragment.com/username/rrrrrrrrr">Fragment</a></td></tr>
+<tr><td>@sssssssss</td><td>2022-12-30</td><td>235</td><td>$493</td><td>Fragment</td><td><a href="https://namesniper.pro/telegram/usernames/sssssssss">NameSniper</a></td></tr>
+<tr><td>@ttttttttt</td><td>2023-03-24</td><td>150</td><td>$314</td><td>Fragment</td><td><a href="https://namesniper.pro/telegram/usernames/ttttttttt">NameSniper</a></td></tr>
+<tr><td>@uuuuuuuuu</td><td>2023-02-27</td><td>104</td><td>$255</td><td>Fragment</td><td><a href="https://fragment.com/username/uuuuuuuuu">Fragment</a></td></tr>
+<tr><td>@vvvvvvvvv</td><td>2022-12-23</td><td>211.96</td><td>$503</td><td>Fragment</td><td><a href="https://namesniper.pro/telegram/usernames/vvvvvvvvv">NameSniper</a></td></tr>
+<tr><td>@vvvvvvvvv</td><td>2025-04-26</td><td>600</td><td>$2,007</td><td>Fragment</td><td><a href="https://namesniper.pro/telegram/usernames/vvvvvvvvv">NameSniper</a></td></tr>
+<tr><td>@vvvvvvvvv</td><td>2025-10-30</td><td>1,000</td><td>$2,155</td><td>Fragment</td><td><a href="https://namesniper.pro/telegram/usernames/vvvvvvvvv">NameSniper</a></td></tr>
+<tr><td>@vvvvvvvvv</td><td>2025-12-08</td><td>1,200</td><td>$1,943</td><td>Fragment</td><td><a href="https://namesniper.pro/telegram/usernames/vvvvvvvvv">NameSniper</a></td></tr>
+<tr><td>@wwwwwwwww</td><td>2024-07-19</td><td>85</td><td>$621</td><td>Fragment</td><td><a href="https://namesniper.pro/telegram/usernames/wwwwwwwww">NameSniper</a></td></tr>
+<tr><td>@wwwwwwwww</td><td>2024-09-24</td><td>120</td><td>$674</td><td>Fragment</td><td><a href="https://namesniper.pro/telegram/usernames/wwwwwwwww">NameSniper</a></td></tr>
+<tr><td>@yyyyyyyyy</td><td>2022-12-30</td><td>212</td><td>$445</td><td>Fragment</td><td><a href="https://fragment.com/username/yyyyyyyyy">Fragment</a></td></tr>
+<tr><td>@zzzzzzzzz</td><td>2023-04-26</td><td>211</td><td>$471</td><td>Fragment</td><td><a href="https://namesniper.pro/telegram/usernames/zzzzzzzzz">NameSniper</a></td></tr>
+<tr><td>@zzzzzzzzz</td><td>2023-06-12</td><td>350</td><td>$532</td><td>Fragment</td><td><a href="https://namesniper.pro/telegram/usernames/zzzzzzzzz">NameSniper</a></td></tr>
+<tr><td>@zzzzzzzzz</td><td>2023-09-21</td><td>180</td><td>$424</td><td>Fragment</td><td><a href="https://namesniper.pro/telegram/usernames/zzzzzzzzz">NameSniper</a></td></tr>
+</table></div></details>
+<details><summary>10文字 全37件</summary>
+<div class="tablewrap"><table class="data"><tr><th>名前</th><th>成立日</th><th>価格 TON</th><th>当時$</th><th>会場／種別</th><th>出典</th></tr>
+<tr><td>@aaaaaaaaaa</td><td>2023-04-03</td><td>140</td><td>$315</td><td>Fragment／First sale</td><td><a href="https://namesniper.pro/telegram/usernames/aaaaaaaaaa">NameSniper</a>／<a href="https://salestracker.tg/usernames/aaaaaaaaaa">Sales Tracker</a></td></tr>
+<tr><td>@aaaaaaaaaa</td><td>2023-06-24</td><td>268</td><td>$378</td><td>Fragment／Resale</td><td><a href="https://namesniper.pro/telegram/usernames/aaaaaaaaaa">NameSniper</a>／<a href="https://salestracker.tg/usernames/aaaaaaaaaa">Sales Tracker</a></td></tr>
+<tr><td>@aaaaaaaaaa</td><td>2023-09-10</td><td>325</td><td>$558</td><td>Fragment／Resale</td><td><a href="https://namesniper.pro/telegram/usernames/aaaaaaaaaa">NameSniper</a>／<a href="https://salestracker.tg/usernames/aaaaaaaaaa">Sales Tracker</a></td></tr>
+<tr><td>@bbbbbbbbbb</td><td>2023-03-24</td><td>104</td><td>$218</td><td>Fragment</td><td><a href="https://fragment.com/username/bbbbbbbbbb">Fragment</a></td></tr>
+<tr><td>@cccccccccc</td><td>2023-02-27</td><td>104</td><td>$255</td><td>Fragment</td><td><a href="https://salestracker.tg/usernames/cccccccccc">Sales Tracker</a>／<a href="https://fragment.com/username/cccccccccc">Fragment</a></td></tr>
+<tr><td>@ffffffffff</td><td>2024-06-01</td><td>94</td><td>$591</td><td>Fragment</td><td><a href="https://namesniper.pro/telegram/usernames/ffffffffff">NameSniper</a></td></tr>
+<tr><td>@hhhhhhhhhh</td><td>2023-05-08</td><td>116</td><td>$238</td><td>Fragment／First sale</td><td><a href="https://namesniper.pro/telegram/usernames/hhhhhhhhhh">NameSniper</a>／<a href="https://salestracker.tg/usernames/hhhhhhhhhh">Sales Tracker</a></td></tr>
+<tr><td>@iiiiiiiiii</td><td>2023-04-03</td><td>140</td><td>$315</td><td>Fragment</td><td><a href="https://namesniper.pro/telegram/usernames/iiiiiiiiii">NameSniper</a></td></tr>
+<tr><td>@iiiiiiiiii</td><td>2023-09-10</td><td>200</td><td>$343</td><td>Fragment</td><td><a href="https://namesniper.pro/telegram/usernames/iiiiiiiiii">NameSniper</a></td></tr>
+<tr><td>@iiiiiiiiii</td><td>2023-10-16</td><td>200</td><td>$392</td><td>Fragment</td><td><a href="https://namesniper.pro/telegram/usernames/iiiiiiiiii">NameSniper</a></td></tr>
+<tr><td>@iiiiiiiiii</td><td>2023-11-19</td><td>160</td><td>$380</td><td>Fragment</td><td><a href="https://namesniper.pro/telegram/usernames/iiiiiiiiii">NameSniper</a></td></tr>
+<tr><td>@iiiiiiiiii</td><td>2025-03-29</td><td>250</td><td>$925</td><td>Fragment</td><td><a href="https://namesniper.pro/telegram/usernames/iiiiiiiiii">NameSniper</a></td></tr>
+<tr><td>@jjjjjjjjjj</td><td>2023-04-23</td><td>117</td><td>$273</td><td>Fragment／First sale</td><td><a href="https://namesniper.pro/telegram/usernames/jjjjjjjjjj">NameSniper</a>／<a href="https://salestracker.tg/usernames/jjjjjjjjjj">Sales Tracker</a></td></tr>
+<tr><td>@jjjjjjjjjj</td><td>2023-10-18</td><td>210</td><td>$429</td><td>Fragment／Resale</td><td><a href="https://namesniper.pro/telegram/usernames/jjjjjjjjjj">NameSniper</a>／<a href="https://salestracker.tg/usernames/jjjjjjjjjj">Sales Tracker</a></td></tr>
+<tr><td>@jjjjjjjjjj</td><td>2024-02-01</td><td>120</td><td>$249</td><td>Fragment／Resale</td><td><a href="https://namesniper.pro/telegram/usernames/jjjjjjjjjj">NameSniper</a>／<a href="https://salestracker.tg/usernames/jjjjjjjjjj">Sales Tracker</a></td></tr>
+<tr><td>@jjjjjjjjjj</td><td>2025-05-26</td><td>400</td><td>$1,188</td><td>Fragment／Resale</td><td><a href="https://namesniper.pro/telegram/usernames/jjjjjjjjjj">NameSniper</a>／<a href="https://salestracker.tg/usernames/jjjjjjjjjj">Sales Tracker</a></td></tr>
+<tr><td>@mmmmmmmmmm</td><td>2023-04-29</td><td>103.96</td><td>$225</td><td>Fragment／First sale</td><td><a href="https://namesniper.pro/telegram/usernames/mmmmmmmmmm">NameSniper</a>／<a href="https://salestracker.tg/usernames/mmmmmmmmmm">Sales Tracker</a></td></tr>
+<tr><td>@mmmmmmmmmm</td><td>2023-07-02</td><td>110</td><td>$158</td><td>Fragment／Resale</td><td><a href="https://namesniper.pro/telegram/usernames/mmmmmmmmmm">NameSniper</a>／<a href="https://salestracker.tg/usernames/mmmmmmmmmm">Sales Tracker</a></td></tr>
+<tr><td>@mmmmmmmmmm</td><td>2023-09-25</td><td>150</td><td>$322</td><td>Fragment／Resale</td><td><a href="https://namesniper.pro/telegram/usernames/mmmmmmmmmm">NameSniper</a>／<a href="https://salestracker.tg/usernames/mmmmmmmmmm">Sales Tracker</a></td></tr>
+<tr><td>@pppppppppp</td><td>2023-07-10</td><td>116</td><td>$159</td><td>Fragment／First sale</td><td><a href="https://salestracker.tg/usernames/pppppppppp">Sales Tracker</a></td></tr>
+<tr><td>@pppppppppp</td><td>2023-07-17</td><td>200</td><td>$271</td><td>Fragment／Resale</td><td><a href="https://namesniper.pro/telegram/usernames/pppppppppp">NameSniper</a>／<a href="https://salestracker.tg/usernames/pppppppppp">Sales Tracker</a></td></tr>
+<tr><td>@pppppppppp</td><td>2023-08-31</td><td>220</td><td>$384</td><td>Fragment／Resale</td><td><a href="https://namesniper.pro/telegram/usernames/pppppppppp">NameSniper</a>／<a href="https://salestracker.tg/usernames/pppppppppp">Sales Tracker</a></td></tr>
+<tr><td>@qqqqqqqqqq</td><td>2025-05-30</td><td>221</td><td>$683</td><td>Fragment／First sale</td><td><a href="https://namesniper.pro/telegram/usernames/qqqqqqqqqq">NameSniper</a>／<a href="https://salestracker.tg/usernames/qqqqqqqqqq">Sales Tracker</a></td></tr>
+<tr><td>@rrrrrrrrrr</td><td>2023-04-27</td><td>116</td><td>$257</td><td>Fragment／First sale</td><td><a href="https://namesniper.pro/telegram/usernames/rrrrrrrrrr">NameSniper</a>／<a href="https://salestracker.tg/usernames/rrrrrrrrrr">Sales Tracker</a></td></tr>
+<tr><td>@rrrrrrrrrr</td><td>2023-10-25</td><td>200</td><td>$428</td><td>Fragment／Resale</td><td><a href="https://namesniper.pro/telegram/usernames/rrrrrrrrrr">NameSniper</a>／<a href="https://salestracker.tg/usernames/rrrrrrrrrr">Sales Tracker</a></td></tr>
+<tr><td>@tttttttttt</td><td>2023-03-24</td><td>104</td><td>$218</td><td>Fragment／First sale</td><td><a href="https://salestracker.tg/usernames/tttttttttt">Sales Tracker</a></td></tr>
+<tr><td>@uuuuuuuuuu</td><td>2023-05-27</td><td>116</td><td>$224</td><td>Fragment／First sale</td><td><a href="https://namesniper.pro/telegram/usernames/uuuuuuuuuu">NameSniper</a>／<a href="https://salestracker.tg/usernames/uuuuuuuuuu">Sales Tracker</a></td></tr>
+<tr><td>@uuuuuuuuuu</td><td>2023-10-02</td><td>185</td><td>$373</td><td>Fragment／Resale</td><td><a href="https://namesniper.pro/telegram/usernames/uuuuuuuuuu">NameSniper</a>／<a href="https://salestracker.tg/usernames/uuuuuuuuuu">Sales Tracker</a></td></tr>
+<tr><td>@vvvvvvvvvv</td><td>2023-07-13</td><td>188</td><td>$256</td><td>Fragment／First sale</td><td><a href="https://salestracker.tg/usernames/vvvvvvvvvv">Sales Tracker</a></td></tr>
+<tr><td>@vvvvvvvvvv</td><td>2023-07-25</td><td>98</td><td>$140</td><td>Fragment／Resale</td><td><a href="https://salestracker.tg/usernames/vvvvvvvvvv">Sales Tracker</a></td></tr>
+<tr><td>@vvvvvvvvvv</td><td>2023-08-01</td><td>194</td><td>$234</td><td>Fragment／Resale</td><td><a href="https://namesniper.pro/telegram/usernames/vvvvvvvvvv">NameSniper</a>／<a href="https://salestracker.tg/usernames/vvvvvvvvvv">Sales Tracker</a></td></tr>
+<tr><td>@vvvvvvvvvv</td><td>2023-09-25</td><td>350</td><td>$751</td><td>Fragment／Resale</td><td><a href="https://namesniper.pro/telegram/usernames/vvvvvvvvvv">NameSniper</a>／<a href="https://salestracker.tg/usernames/vvvvvvvvvv">Sales Tracker</a></td></tr>
+<tr><td>@wwwwwwwwww</td><td>2023-04-03</td><td>103.96</td><td>$234</td><td>Fragment／First sale</td><td><a href="https://namesniper.pro/telegram/usernames/wwwwwwwwww">NameSniper</a>／<a href="https://salestracker.tg/usernames/wwwwwwwwww">Sales Tracker</a></td></tr>
+<tr><td>@wwwwwwwwww</td><td>2024-10-14</td><td>62</td><td>$330</td><td>Fragment／Resale</td><td><a href="https://namesniper.pro/telegram/usernames/wwwwwwwwww">NameSniper</a>／<a href="https://salestracker.tg/usernames/wwwwwwwwww">Sales Tracker</a></td></tr>
+<tr><td>@yyyyyyyyyy</td><td>2023-03-27</td><td>116</td><td>$242</td><td>Fragment／First sale</td><td><a href="https://namesniper.pro/telegram/usernames/yyyyyyyyyy">NameSniper</a>／<a href="https://salestracker.tg/usernames/yyyyyyyyyy">Sales Tracker</a></td></tr>
+<tr><td>@zzzzzzzzzz</td><td>2023-05-04</td><td>103.96</td><td>$218</td><td>Fragment／First sale</td><td><a href="https://namesniper.pro/telegram/usernames/zzzzzzzzzz">NameSniper</a>／<a href="https://salestracker.tg/usernames/zzzzzzzzzz">Sales Tracker</a></td></tr>
+<tr><td>@zzzzzzzzzz</td><td>2023-09-21</td><td>210</td><td>$495</td><td>Fragment／Resale</td><td><a href="https://namesniper.pro/telegram/usernames/zzzzzzzzzz">NameSniper</a>／<a href="https://salestracker.tg/usernames/zzzzzzzzzz">Sales Tracker</a></td></tr>
+</table></div></details>
+<p class="small">日付の注意：NameSniperの記録日は落札入札日を含む場合があり、Sales Trackerの成立日と最大で約1週間ずれることがある。照合できた売却はSales Trackerの成立日を採用した。生データ：<a href="repdigit-sales.csv">repdigit-sales.csv</a>／<a href="repdigit-latest.csv">repdigit-latest.csv</a>／<a href="repdigit-sales.json">repdigit-sales.json</a></p>
+<p>数字ゾロ目（88888等）はTelegramユーザー名が英字始まり必須のためFragmentでは成立せず、売却事例なし。数字系の高額取引は+888匿名番号という別カテゴリ。</p>
 
 <h2>2. 準ゾロ目・回文</h2>
 <table><tr><th>カテゴリ</th><th>文字数</th><th>サンプル</th><th>中央値</th><th>範囲</th><th>中央値（成立時USD）</th><th>代表事例</th></tr>
@@ -67,31 +544,176 @@ a{color:#8ab4ff}strong{color:#ffd97a}
 <tr><td>回文</td><td>8</td><td>0件</td><td>データなし</td><td>データなし</td><td>データなし</td><td>売却記録なし</td></tr></table>
 <p>読み取り：4文字は文字数そのものの希少性が支配的。5〜6文字準ゾロ目は84〜236 TON。5文字回文は辞書語だと数百〜数千TON、意味が弱いと100 TON前後。7文字回文の辞書語は56〜141 TON。</p>
 
-<h2>3. その他レアワード（辞書単語・意味のある名前）</h2>
-<p>下表は高額寄りの代表事例サンプルであり、市場全体の中央値ではない。市場全体（100 TON以上の売却、直近30日）の中央値は、4文字6,192 TON、5〜8文字以上は132〜133 TON。100 TON未満を含めると5文字以上の中央値は10〜15 TON程度まで下がる。</p>
-<table><tr><th>文字数</th><th>サンプル</th><th>サンプル中央値</th><th>範囲</th><th>代表事例（当時ドル）</th></tr>
-<tr><td>3</td><td>0</td><td>データなし</td><td>データなし</td><td>売買市場なし</td></tr>
-<tr><td>4</td><td>11</td><td>675,000 TON</td><td>5,050〜1,060,000</td><td>news 約$1,769,000／auto 約$1,404,000／bank 約$1,326,000／king 約$1,202,000</td></tr>
-<tr><td>5</td><td>10</td><td>186,000 TON</td><td>33,000〜700,000</td><td>satan 約$798,000／devil 約$1,244,000／pizza 約$616,000</td></tr>
-<tr><td>6</td><td>10</td><td>130,000 TON</td><td>49,000〜1,583,948</td><td>danbao 約$2,249,000／hacker 約$1,037,000／casino 約$624,000</td></tr>
-<tr><td>7</td><td>11</td><td>115,617 TON</td><td>1,353〜207,000</td><td>payment 約$373,000／mystery 約$140,000／appease 約$1,300</td></tr>
-<tr><td>8</td><td>11</td><td>137,000 TON</td><td>350〜265,000</td><td>checkout 約$453,000／football 約$210,000／refrains 約$260</td></tr></table>
-
-<h3>最高額事例</h3>
-<table><tr><th>名前</th><th>文字数</th><th>成立日</th><th>価格</th><th>当時ドル</th></tr>
-<tr><td>@danbao</td><td>6</td><td>2026-02-07</td><td>1,583,948 TON</td><td>約$2,249,000</td></tr>
-<tr><td>@hacker</td><td>6</td><td>2026-12-01</td><td>1,069,420 TON</td><td>約$1,037,000</td></tr>
-<tr><td>@liar</td><td>4</td><td>2026-11-24</td><td>1,060,000 TON</td><td>約$995,000</td></tr>
-<tr><td>@news</td><td>4</td><td>2022-11-18</td><td>994,000 TON</td><td>約$1,769,000</td></tr>
-<tr><td>@auto</td><td>4</td><td>2022-11-02</td><td>900,000 TON</td><td>約$1,404,000</td></tr>
-<tr><td>@bank</td><td>4</td><td>2022-11-02</td><td>850,000 TON</td><td>約$1,326,000</td></tr>
-<tr><td>@satan</td><td>5</td><td>2026-11-10</td><td>700,000 TON</td><td>約$798,000</td></tr></table>
+<h2>3. 注目すべきワード リスト（辞書単語・商業語・象徴語）</h2>
+<p>商業需要・象徴性・短さの観点で選んだ候補ワードをNameSniperのオンチェーン記録で全件照合した。高額事例だけでなく「意味はあるが安かった」事例と、売却記録を確認できなかった注目ワードも含める。ドル換算は成立日当日のTON終値。候補の選び方自体に偏りがあるため、市場全体の中央値ではない。</p>
+<h3>4文字（候補27語中、売却確認27語）</h3>
+<div class="tablewrap"><table class="data"><tr><th>ワード</th><th>最新成立日</th><th>最新価格 TON</th><th>当時$</th><th>最高価格 TON</th><th>売却回数</th><th>注目理由</th><th>出典</th></tr>
+<tr><td>@liar</td><td>2026-11-24</td><td>1,060,000</td><td>$988,980</td><td>1,060,000</td><td>3</td><td>意味語・短さ</td><td><a href="https://namesniper.pro/telegram/usernames/liar">NameSniper</a></td></tr>
+<tr><td>@news</td><td>2022-11-16</td><td>994,000</td><td>$1,711,271</td><td>994,000</td><td>1</td><td>商業・メディア</td><td><a href="https://namesniper.pro/telegram/usernames/news">NameSniper</a></td></tr>
+<tr><td>@auto</td><td>2022-11-02</td><td>900,000</td><td>$1,402,819</td><td>900,000</td><td>1</td><td>商業・自動車</td><td><a href="https://namesniper.pro/telegram/usernames/auto">NameSniper</a></td></tr>
+<tr><td>@bank</td><td>2022-11-02</td><td>850,000</td><td>$1,324,884</td><td>850,000</td><td>1</td><td>金融</td><td><a href="https://namesniper.pro/telegram/usernames/bank">NameSniper</a></td></tr>
+<tr><td>@king</td><td>2022-11-17</td><td>675,000</td><td>$1,203,827</td><td>675,000</td><td>1</td><td>象徴・王</td><td><a href="https://namesniper.pro/telegram/usernames/king">NameSniper</a></td></tr>
+<tr><td>@game</td><td>2022-11-03</td><td>500,000</td><td>$803,306</td><td>500,000</td><td>1</td><td>商業・娯楽</td><td><a href="https://namesniper.pro/telegram/usernames/game">NameSniper</a></td></tr>
+<tr><td>@meta</td><td>2022-11-17</td><td>404,000</td><td>$720,513</td><td>404,000</td><td>1</td><td>ブランド連想</td><td><a href="https://namesniper.pro/telegram/usernames/meta">NameSniper</a></td></tr>
+<tr><td>@play</td><td>2022-11-24</td><td>302,000</td><td>$524,828</td><td>302,000</td><td>1</td><td>娯楽</td><td><a href="https://namesniper.pro/telegram/usernames/play">NameSniper</a></td></tr>
+<tr><td>@cash</td><td>2022-11-05</td><td>284,000</td><td>$479,849</td><td>284,000</td><td>1</td><td>金融</td><td><a href="https://namesniper.pro/telegram/usernames/cash">NameSniper</a></td></tr>
+<tr><td>@rich</td><td>2022-12-06</td><td>266,000</td><td>$479,554</td><td>266,000</td><td>1</td><td>富・象徴</td><td><a href="https://namesniper.pro/telegram/usernames/rich">NameSniper</a></td></tr>
+<tr><td>@love</td><td>2022-11-17</td><td>200,000</td><td>$356,689</td><td>200,000</td><td>1</td><td>象徴・感情</td><td><a href="https://namesniper.pro/telegram/usernames/love">NameSniper</a></td></tr>
+<tr><td>@gold</td><td>2022-11-07</td><td>151,000</td><td>$268,630</td><td>151,000</td><td>1</td><td>資産・象徴</td><td><a href="https://namesniper.pro/telegram/usernames/gold">NameSniper</a></td></tr>
+<tr><td>@data</td><td>2022-11-15</td><td>126,000</td><td>$212,305</td><td>126,000</td><td>1</td><td>商業・技術</td><td><a href="https://namesniper.pro/telegram/usernames/data">NameSniper</a></td></tr>
+<tr><td>@club</td><td>2022-11-17</td><td>100,000</td><td>$178,345</td><td>100,000</td><td>1</td><td>商業・コミュニティ</td><td><a href="https://namesniper.pro/telegram/usernames/club">NameSniper</a></td></tr>
+<tr><td>@moon</td><td>2022-11-16</td><td>65,000</td><td>$111,904</td><td>65,000</td><td>1</td><td>象徴</td><td><a href="https://namesniper.pro/telegram/usernames/moon">NameSniper</a></td></tr>
+<tr><td>@tech</td><td>2024-02-12</td><td>60,000</td><td>$132,542</td><td>60,000</td><td>2</td><td>技術</td><td><a href="https://namesniper.pro/telegram/usernames/tech">NameSniper</a></td></tr>
+<tr><td>@girl</td><td>2022-11-09</td><td>55,000</td><td>$74,325</td><td>55,000</td><td>1</td><td>意味語</td><td><a href="https://namesniper.pro/telegram/usernames/girl">NameSniper</a></td></tr>
+<tr><td>@fire</td><td>2022-11-16</td><td>49,000</td><td>$84,358</td><td>49,000</td><td>1</td><td>象徴</td><td><a href="https://namesniper.pro/telegram/usernames/fire">NameSniper</a></td></tr>
+<tr><td>@boss</td><td>2022-11-03</td><td>40,000</td><td>$64,264</td><td>40,000</td><td>1</td><td>商業・象徴</td><td><a href="https://namesniper.pro/telegram/usernames/boss">NameSniper</a></td></tr>
+<tr><td>@free</td><td>2022-12-12</td><td>28,000</td><td>$58,441</td><td>28,000</td><td>1</td><td>意味語・自由</td><td><a href="https://namesniper.pro/telegram/usernames/free">NameSniper</a></td></tr>
+<tr><td>@shop</td><td>2023-02-08</td><td>9,118</td><td>$20,903</td><td>9,118</td><td>1</td><td>商業</td><td><a href="https://namesniper.pro/telegram/usernames/shop">NameSniper</a></td></tr>
+<tr><td>@boys</td><td>2026-05-14</td><td>9,000</td><td>$19,156</td><td>9,000</td><td>2</td><td>意味語</td><td><a href="https://namesniper.pro/telegram/usernames/boys">NameSniper</a></td></tr>
+<tr><td>@star</td><td>2023-06-20</td><td>9,000</td><td>$12,493</td><td>9,000</td><td>2</td><td>象徴</td><td><a href="https://namesniper.pro/telegram/usernames/star">NameSniper</a></td></tr>
+<tr><td>@baby</td><td>2022-11-11</td><td>8,798</td><td>$13,476</td><td>8,798</td><td>1</td><td>意味語</td><td><a href="https://namesniper.pro/telegram/usernames/baby">NameSniper</a></td></tr>
+<tr><td>@cool</td><td>2023-06-11</td><td>6,141</td><td>$9,245</td><td>6,141</td><td>1</td><td>意味語</td><td><a href="https://namesniper.pro/telegram/usernames/cool">NameSniper</a></td></tr>
+<tr><td>@rate</td><td>2024-02-20</td><td>5,049.96</td><td>$11,172</td><td>5,049.96</td><td>1</td><td>商業・金融</td><td><a href="https://namesniper.pro/telegram/usernames/rate">NameSniper</a></td></tr>
+<tr><td>@sexy</td><td>2023-01-16</td><td>5,049.96</td><td>$11,660</td><td>5,049.96</td><td>1</td><td>意味語</td><td><a href="https://namesniper.pro/telegram/usernames/sexy">NameSniper</a></td></tr>
+</table></div>
+<h3>5文字（候補28語中、売却確認20語）</h3>
+<div class="tablewrap"><table class="data"><tr><th>ワード</th><th>最新成立日</th><th>最新価格 TON</th><th>当時$</th><th>最高価格 TON</th><th>売却回数</th><th>注目理由</th><th>出典</th></tr>
+<tr><td>@satan</td><td>2026-11-10</td><td>700,000</td><td>$797,817</td><td>700,000</td><td>1</td><td>象徴・宗教</td><td><a href="https://namesniper.pro/telegram/usernames/satan">NameSniper</a></td></tr>
+<tr><td>@devil</td><td>2025-10-27</td><td>555,555</td><td>$1,242,098</td><td>555,555</td><td>1</td><td>象徴・宗教</td><td><a href="https://namesniper.pro/telegram/usernames/devil">NameSniper</a></td></tr>
+<tr><td>@pizza</td><td>2022-11-17</td><td>346,000</td><td>$617,073</td><td>346,000</td><td>1</td><td>食品・商業</td><td><a href="https://namesniper.pro/telegram/usernames/pizza">NameSniper</a></td></tr>
+<tr><td>@tiger</td><td>2022-12-13</td><td>185,000</td><td>$432,693</td><td>185,000</td><td>1</td><td>動物・象徴</td><td><a href="https://namesniper.pro/telegram/usernames/tiger">NameSniper</a></td></tr>
+<tr><td>@queen</td><td>2022-11-28</td><td>128,000</td><td>$218,229</td><td>128,000</td><td>1</td><td>象徴・女王</td><td><a href="https://namesniper.pro/telegram/usernames/queen">NameSniper</a></td></tr>
+<tr><td>@token</td><td>2024-02-24</td><td>105,000</td><td>$221,550</td><td>105,000</td><td>1</td><td>暗号資産</td><td><a href="https://namesniper.pro/telegram/usernames/token">NameSniper</a></td></tr>
+<tr><td>@anime</td><td>2024-03-13</td><td>100,000</td><td>$431,716</td><td>100,000</td><td>3</td><td>文化・商業</td><td><a href="https://namesniper.pro/telegram/usernames/anime">NameSniper</a></td></tr>
+<tr><td>@money</td><td>2023-09-23</td><td>92,400</td><td>$212,275</td><td>92,400</td><td>1</td><td>金融</td><td><a href="https://namesniper.pro/telegram/usernames/money">NameSniper</a></td></tr>
+<tr><td>@world</td><td>2022-12-05</td><td>49,000</td><td>$89,825</td><td>49,000</td><td>1</td><td>象徴・地理</td><td><a href="https://namesniper.pro/telegram/usernames/world">NameSniper</a></td></tr>
+<tr><td>@apple</td><td>2022-11-16</td><td>33,000</td><td>$56,813</td><td>33,000</td><td>1</td><td>ブランド・食品</td><td><a href="https://namesniper.pro/telegram/usernames/apple">NameSniper</a></td></tr>
+<tr><td>@dream</td><td>2024-04-23</td><td>25,999.99</td><td>$148,366</td><td>25,999.99</td><td>1</td><td>象徴</td><td><a href="https://namesniper.pro/telegram/usernames/dream">NameSniper</a></td></tr>
+<tr><td>@ghost</td><td>2024-06-16</td><td>16,888</td><td>$134,145</td><td>16,888</td><td>1</td><td>象徴</td><td><a href="https://namesniper.pro/telegram/usernames/ghost">NameSniper</a></td></tr>
+<tr><td>@movie</td><td>2022-12-06</td><td>12,000</td><td>$21,634</td><td>12,000</td><td>1</td><td>文化</td><td><a href="https://namesniper.pro/telegram/usernames/movie">NameSniper</a></td></tr>
+<tr><td>@japan</td><td>2023-09-18</td><td>10,500</td><td>$25,126</td><td>10,500</td><td>1</td><td>国名</td><td><a href="https://namesniper.pro/telegram/usernames/japan">NameSniper</a></td></tr>
+<tr><td>@ocean</td><td>2026-05-20</td><td>8,500</td><td>$17,382</td><td>8,500</td><td>2</td><td>地理</td><td><a href="https://namesniper.pro/telegram/usernames/ocean">NameSniper</a></td></tr>
+<tr><td>@eagle</td><td>2024-03-07</td><td>8,000</td><td>$22,043</td><td>8,000</td><td>2</td><td>動物・象徴</td><td><a href="https://namesniper.pro/telegram/usernames/eagle">NameSniper</a></td></tr>
+<tr><td>@river</td><td>2026-01-16</td><td>5,833</td><td>$10,034</td><td>5,833</td><td>1</td><td>地理</td><td><a href="https://namesniper.pro/telegram/usernames/river">NameSniper</a></td></tr>
+<tr><td>@happy</td><td>2024-07-12</td><td>3,190</td><td>$23,418</td><td>3,800</td><td>2</td><td>感情</td><td><a href="https://namesniper.pro/telegram/usernames/happy">NameSniper</a></td></tr>
+<tr><td>@guide</td><td>2024-09-03</td><td>2,334</td><td>$11,428</td><td>2,334</td><td>1</td><td>商業・案内</td><td><a href="https://namesniper.pro/telegram/usernames/guide">NameSniper</a></td></tr>
+<tr><td>@towel</td><td>2026-02-21</td><td>597.46</td><td>$802</td><td>597.46</td><td>1</td><td>日常語</td><td><a href="https://namesniper.pro/telegram/usernames/towel">NameSniper</a></td></tr>
+<tr><td>@angel</td><td colspan="5" class="none">売却記録を確認できず</td><td>宗教・象徴</td><td><a href="https://namesniper.pro/telegram/usernames/angel">NameSniper</a></td></tr>
+<tr><td>@earth</td><td colspan="5" class="none">売却記録を確認できず</td><td>象徴・地理</td><td><a href="https://namesniper.pro/telegram/usernames/earth">NameSniper</a></td></tr>
+<tr><td>@hotel</td><td colspan="5" class="none">売却記録を確認できず</td><td>商業</td><td><a href="https://namesniper.pro/telegram/usernames/hotel">NameSniper</a></td></tr>
+<tr><td>@magic</td><td colspan="5" class="none">売却記録を確認できず</td><td>象徴</td><td><a href="https://namesniper.pro/telegram/usernames/magic">NameSniper</a></td></tr>
+<tr><td>@music</td><td colspan="5" class="none">売却記録を確認できず</td><td>文化</td><td><a href="https://namesniper.pro/telegram/usernames/music">NameSniper</a></td></tr>
+<tr><td>@power</td><td colspan="5" class="none">売却記録を確認できず</td><td>象徴</td><td><a href="https://namesniper.pro/telegram/usernames/power">NameSniper</a></td></tr>
+<tr><td>@sport</td><td colspan="5" class="none">売却記録を確認できず</td><td>文化</td><td><a href="https://namesniper.pro/telegram/usernames/sport">NameSniper</a></td></tr>
+<tr><td>@tesla</td><td colspan="5" class="none">売却記録を確認できず</td><td>ブランド</td><td><a href="https://namesniper.pro/telegram/usernames/tesla">NameSniper</a></td></tr>
+</table></div>
+<h3>6文字（候補20語中、売却確認13語）</h3>
+<div class="tablewrap"><table class="data"><tr><th>ワード</th><th>最新成立日</th><th>最新価格 TON</th><th>当時$</th><th>最高価格 TON</th><th>売却回数</th><th>注目理由</th><th>出典</th></tr>
+<tr><td>@danbao</td><td>2026-02-07</td><td>1,583,948</td><td>$2,254,121</td><td>1,583,948</td><td>2</td><td>固有名・高額事例</td><td><a href="https://namesniper.pro/telegram/usernames/danbao">NameSniper</a></td></tr>
+<tr><td>@hacker</td><td>2026-12-01</td><td>1,069,420</td><td>$1,038,075</td><td>1,069,420</td><td>1</td><td>技術・象徴</td><td><a href="https://namesniper.pro/telegram/usernames/hacker">NameSniper</a></td></tr>
+<tr><td>@casino</td><td>2022-11-02</td><td>400,000</td><td>$623,475</td><td>400,000</td><td>1</td><td>商業・賭博</td><td><a href="https://namesniper.pro/telegram/usernames/casino">NameSniper</a></td></tr>
+<tr><td>@amazon</td><td>2022-11-02</td><td>262,500</td><td>$409,156</td><td>262,500</td><td>1</td><td>ブランド・地理</td><td><a href="https://namesniper.pro/telegram/usernames/amazon">NameSniper</a></td></tr>
+<tr><td>@secret</td><td>2022-12-06</td><td>200,000</td><td>$360,567</td><td>200,000</td><td>1</td><td>意味語</td><td><a href="https://namesniper.pro/telegram/usernames/secret">NameSniper</a></td></tr>
+<tr><td>@openai</td><td>2024-02-27</td><td>93,331</td><td>$201,484</td><td>93,331</td><td>1</td><td>ブランド連想</td><td><a href="https://namesniper.pro/telegram/usernames/openai">NameSniper</a></td></tr>
+<tr><td>@google</td><td>2022-11-18</td><td>7,832</td><td>$13,963</td><td>7,832</td><td>1</td><td>ブランド</td><td><a href="https://namesniper.pro/telegram/usernames/google">NameSniper</a></td></tr>
+<tr><td>@legend</td><td>2024-08-04</td><td>7,700</td><td>$46,276</td><td>11,260</td><td>2</td><td>象徴</td><td><a href="https://namesniper.pro/telegram/usernames/legend">NameSniper</a></td></tr>
+<tr><td>@silver</td><td>2026-10-31</td><td>6,703</td><td>$8,098</td><td>6,703</td><td>1</td><td>資産・色</td><td><a href="https://namesniper.pro/telegram/usernames/silver">NameSniper</a></td></tr>
+<tr><td>@rocket</td><td>2022-11-30</td><td>6,000</td><td>$10,520</td><td>6,000</td><td>1</td><td>宇宙・象徴</td><td><a href="https://namesniper.pro/telegram/usernames/rocket">NameSniper</a></td></tr>
+<tr><td>@travel</td><td>2024-11-12</td><td>5,666</td><td>$31,008</td><td>5,666</td><td>1</td><td>商業</td><td><a href="https://namesniper.pro/telegram/usernames/travel">NameSniper</a></td></tr>
+<tr><td>@galaxy</td><td>2022-11-25</td><td>3,426</td><td>$5,860</td><td>3,426</td><td>1</td><td>宇宙</td><td><a href="https://namesniper.pro/telegram/usernames/galaxy">NameSniper</a></td></tr>
+<tr><td>@purple</td><td>2023-07-09</td><td>2,582</td><td>$3,530</td><td>2,582</td><td>1</td><td>色</td><td><a href="https://namesniper.pro/telegram/usernames/purple">NameSniper</a></td></tr>
+<tr><td>@crypto</td><td colspan="5" class="none">売却記録を確認できず</td><td>暗号資産</td><td><a href="https://namesniper.pro/telegram/usernames/crypto">NameSniper</a></td></tr>
+<tr><td>@market</td><td colspan="5" class="none">売却記録を確認できず</td><td>商業・金融</td><td><a href="https://namesniper.pro/telegram/usernames/market">NameSniper</a></td></tr>
+<tr><td>@orange</td><td colspan="5" class="none">売却記録を確認できず</td><td>色・食品</td><td><a href="https://namesniper.pro/telegram/usernames/orange">NameSniper</a></td></tr>
+<tr><td>@planet</td><td colspan="5" class="none">売却記録を確認できず</td><td>宇宙・地理</td><td><a href="https://namesniper.pro/telegram/usernames/planet">NameSniper</a></td></tr>
+<tr><td>@solana</td><td colspan="5" class="none">売却記録を確認できず</td><td>暗号資産</td><td><a href="https://namesniper.pro/telegram/usernames/solana">NameSniper</a></td></tr>
+<tr><td>@spacex</td><td colspan="5" class="none">売却記録を確認できず</td><td>ブランド・宇宙</td><td><a href="https://namesniper.pro/telegram/usernames/spacex">NameSniper</a></td></tr>
+<tr><td>@wallet</td><td colspan="5" class="none">売却記録を確認できず</td><td>金融・暗号資産</td><td><a href="https://namesniper.pro/telegram/usernames/wallet">NameSniper</a></td></tr>
+</table></div>
+<h3>7文字（候補18語中、売却確認9語）</h3>
+<div class="tablewrap"><table class="data"><tr><th>ワード</th><th>最新成立日</th><th>最新価格 TON</th><th>当時$</th><th>最高価格 TON</th><th>売却回数</th><th>注目理由</th><th>出典</th></tr>
+<tr><td>@payment</td><td>2022-12-05</td><td>207,000</td><td>$379,465</td><td>207,000</td><td>1</td><td>金融・決済</td><td><a href="https://namesniper.pro/telegram/usernames/payment">NameSniper</a></td></tr>
+<tr><td>@connect</td><td>2022-11-24</td><td>199,000</td><td>$345,831</td><td>199,000</td><td>1</td><td>商業・技術</td><td><a href="https://namesniper.pro/telegram/usernames/connect">NameSniper</a></td></tr>
+<tr><td>@mystery</td><td>2026-11-01</td><td>115,617</td><td>$140,536</td><td>115,617</td><td>1</td><td>象徴</td><td><a href="https://namesniper.pro/telegram/usernames/mystery">NameSniper</a></td></tr>
+<tr><td>@trading</td><td>2026-06-01</td><td>51,660</td><td>$108,111</td><td>52,500</td><td>2</td><td>金融</td><td><a href="https://namesniper.pro/telegram/usernames/trading">NameSniper</a></td></tr>
+<tr><td>@fashion</td><td>2022-12-07</td><td>16,450</td><td>$29,907</td><td>16,450</td><td>1</td><td>商業</td><td><a href="https://namesniper.pro/telegram/usernames/fashion">NameSniper</a></td></tr>
+<tr><td>@freedom</td><td>2023-09-10</td><td>13,782</td><td>$23,661</td><td>13,782</td><td>1</td><td>自由・象徴</td><td><a href="https://namesniper.pro/telegram/usernames/freedom">NameSniper</a></td></tr>
+<tr><td>@appease</td><td>2026-11-27</td><td>1,353</td><td>$1,323</td><td>1,353</td><td>1</td><td>意味はあるが商業需要弱い</td><td><a href="https://namesniper.pro/telegram/usernames/appease">NameSniper</a></td></tr>
+<tr><td>@justice</td><td>2024-07-07</td><td>840</td><td>$5,922</td><td>840</td><td>1</td><td>正義・象徴</td><td><a href="https://namesniper.pro/telegram/usernames/justice">NameSniper</a></td></tr>
+<tr><td>@forever</td><td>2022-12-11</td><td>598</td><td>$1,215</td><td>598</td><td>1</td><td>象徴</td><td><a href="https://namesniper.pro/telegram/usernames/forever">NameSniper</a></td></tr>
+<tr><td>@asakusa</td><td colspan="5" class="none">売却記録を確認できず</td><td>地名</td><td><a href="https://namesniper.pro/telegram/usernames/asakusa">NameSniper</a></td></tr>
+<tr><td>@billion</td><td colspan="5" class="none">売却記録を確認できず</td><td>富・数</td><td><a href="https://namesniper.pro/telegram/usernames/billion">NameSniper</a></td></tr>
+<tr><td>@bitcoin</td><td colspan="5" class="none">売却記録を確認できず</td><td>暗号資産</td><td><a href="https://namesniper.pro/telegram/usernames/bitcoin">NameSniper</a></td></tr>
+<tr><td>@company</td><td colspan="5" class="none">売却記録を確認できず</td><td>商業</td><td><a href="https://namesniper.pro/telegram/usernames/company">NameSniper</a></td></tr>
+<tr><td>@diamond</td><td colspan="5" class="none">売却記録を確認できず</td><td>資産・象徴</td><td><a href="https://namesniper.pro/telegram/usernames/diamond">NameSniper</a></td></tr>
+<tr><td>@finance</td><td colspan="5" class="none">売却記録を確認できず</td><td>金融</td><td><a href="https://namesniper.pro/telegram/usernames/finance">NameSniper</a></td></tr>
+<tr><td>@million</td><td colspan="5" class="none">売却記録を確認できず</td><td>富・数</td><td><a href="https://namesniper.pro/telegram/usernames/million">NameSniper</a></td></tr>
+<tr><td>@success</td><td colspan="5" class="none">売却記録を確認できず</td><td>象徴・成功</td><td><a href="https://namesniper.pro/telegram/usernames/success">NameSniper</a></td></tr>
+<tr><td>@themoon</td><td colspan="5" class="none">売却記録を確認できず</td><td>暗号資産スラング</td><td><a href="https://namesniper.pro/telegram/usernames/themoon">NameSniper</a></td></tr>
+</table></div>
+<h3>8文字（候補16語中、売却確認8語）</h3>
+<div class="tablewrap"><table class="data"><tr><th>ワード</th><th>最新成立日</th><th>最新価格 TON</th><th>当時$</th><th>最高価格 TON</th><th>売却回数</th><th>注目理由</th><th>出典</th></tr>
+<tr><td>@checkout</td><td>2022-11-25</td><td>265,000</td><td>$453,288</td><td>265,000</td><td>1</td><td>商業・決済</td><td><a href="https://namesniper.pro/telegram/usernames/checkout">NameSniper</a></td></tr>
+<tr><td>@football</td><td>2022-11-11</td><td>137,000</td><td>$209,842</td><td>137,000</td><td>1</td><td>スポーツ</td><td><a href="https://namesniper.pro/telegram/usernames/football">NameSniper</a></td></tr>
+<tr><td>@exchange</td><td>2022-12-15</td><td>33,075</td><td>$73,772</td><td>33,075</td><td>1</td><td>金融・取引所</td><td><a href="https://namesniper.pro/telegram/usernames/exchange">NameSniper</a></td></tr>
+<tr><td>@delivery</td><td>2022-11-02</td><td>26,250</td><td>$40,916</td><td>26,250</td><td>1</td><td>商業・物流</td><td><a href="https://namesniper.pro/telegram/usernames/delivery">NameSniper</a></td></tr>
+<tr><td>@internet</td><td>2024-02-10</td><td>25,000</td><td>$51,989</td><td>25,000</td><td>2</td><td>技術</td><td><a href="https://namesniper.pro/telegram/usernames/internet">NameSniper</a></td></tr>
+<tr><td>@business</td><td>2022-11-22</td><td>3,110</td><td>$5,403</td><td>3,110</td><td>1</td><td>商業</td><td><a href="https://namesniper.pro/telegram/usernames/business">NameSniper</a></td></tr>
+<tr><td>@shopping</td><td>2023-01-03</td><td>730</td><td>$1,616</td><td>730</td><td>1</td><td>商業</td><td><a href="https://namesniper.pro/telegram/usernames/shopping">NameSniper</a></td></tr>
+<tr><td>@refrains</td><td>2026-12-10</td><td>350</td><td>$260</td><td>350</td><td>1</td><td>意味はあるが商業需要弱い</td><td><a href="https://namesniper.pro/telegram/usernames/refrains">NameSniper</a></td></tr>
+<tr><td>@computer</td><td colspan="5" class="none">売却記録を確認できず</td><td>技術</td><td><a href="https://namesniper.pro/telegram/usernames/computer">NameSniper</a></td></tr>
+<tr><td>@ethereum</td><td colspan="5" class="none">売却記録を確認できず</td><td>暗号資産</td><td><a href="https://namesniper.pro/telegram/usernames/ethereum">NameSniper</a></td></tr>
+<tr><td>@fragment</td><td colspan="5" class="none">売却記録を確認できず</td><td>プラットフォーム</td><td><a href="https://namesniper.pro/telegram/usernames/fragment">NameSniper</a></td></tr>
+<tr><td>@password</td><td colspan="5" class="none">売却記録を確認できず</td><td>技術</td><td><a href="https://namesniper.pro/telegram/usernames/password">NameSniper</a></td></tr>
+<tr><td>@security</td><td colspan="5" class="none">売却記録を確認できず</td><td>技術・商業</td><td><a href="https://namesniper.pro/telegram/usernames/security">NameSniper</a></td></tr>
+<tr><td>@telegram</td><td colspan="5" class="none">売却記録を確認できず</td><td>プラットフォーム</td><td><a href="https://namesniper.pro/telegram/usernames/telegram">NameSniper</a></td></tr>
+<tr><td>@universe</td><td colspan="5" class="none">売却記録を確認できず</td><td>宇宙</td><td><a href="https://namesniper.pro/telegram/usernames/universe">NameSniper</a></td></tr>
+<tr><td>@username</td><td colspan="5" class="none">売却記録を確認できず</td><td>プラットフォーム</td><td><a href="https://namesniper.pro/telegram/usernames/username">NameSniper</a></td></tr>
+</table></div>
+<h3>9文字（候補11語中、売却確認5語）</h3>
+<div class="tablewrap"><table class="data"><tr><th>ワード</th><th>最新成立日</th><th>最新価格 TON</th><th>当時$</th><th>最高価格 TON</th><th>売却回数</th><th>注目理由</th><th>出典</th></tr>
+<tr><td>@insurance</td><td>2022-11-16</td><td>158,000</td><td>$272,013</td><td>158,000</td><td>1</td><td>金融・保険</td><td><a href="https://namesniper.pro/telegram/usernames/insurance">NameSniper</a></td></tr>
+<tr><td>@wonderful</td><td>2026-02-12</td><td>4,328</td><td>$6,016</td><td>4,328</td><td>2</td><td>意味語</td><td><a href="https://namesniper.pro/telegram/usernames/wonderful">NameSniper</a></td></tr>
+<tr><td>@adventure</td><td>2022-11-22</td><td>3,150</td><td>$5,472</td><td>3,150</td><td>1</td><td>象徴</td><td><a href="https://namesniper.pro/telegram/usernames/adventure">NameSniper</a></td></tr>
+<tr><td>@important</td><td>2023-08-01</td><td>569</td><td>$687</td><td>569</td><td>1</td><td>意味語</td><td><a href="https://namesniper.pro/telegram/usernames/important">NameSniper</a></td></tr>
+<tr><td>@happiness</td><td>2025-02-05</td><td>550</td><td>$2,080</td><td>550</td><td>5</td><td>感情</td><td><a href="https://namesniper.pro/telegram/usernames/happiness">NameSniper</a></td></tr>
+<tr><td>@available</td><td colspan="5" class="none">売却記録を確認できず</td><td>意味語</td><td><a href="https://namesniper.pro/telegram/usernames/available">NameSniper</a></td></tr>
+<tr><td>@beautiful</td><td colspan="5" class="none">売却記録を確認できず</td><td>意味語</td><td><a href="https://namesniper.pro/telegram/usernames/beautiful">NameSniper</a></td></tr>
+<tr><td>@community</td><td colspan="5" class="none">売却記録を確認できず</td><td>コミュニティ</td><td><a href="https://namesniper.pro/telegram/usernames/community">NameSniper</a></td></tr>
+<tr><td>@developer</td><td colspan="5" class="none">売却記録を確認できず</td><td>技術・職業</td><td><a href="https://namesniper.pro/telegram/usernames/developer">NameSniper</a></td></tr>
+<tr><td>@education</td><td colspan="5" class="none">売却記録を確認できず</td><td>教育</td><td><a href="https://namesniper.pro/telegram/usernames/education">NameSniper</a></td></tr>
+<tr><td>@marketing</td><td colspan="5" class="none">売却記録を確認できず</td><td>商業</td><td><a href="https://namesniper.pro/telegram/usernames/marketing">NameSniper</a></td></tr>
+</table></div>
+<h3>10文字（候補7語中、売却確認1語）</h3>
+<div class="tablewrap"><table class="data"><tr><th>ワード</th><th>最新成立日</th><th>最新価格 TON</th><th>当時$</th><th>最高価格 TON</th><th>売却回数</th><th>注目理由</th><th>出典</th></tr>
+<tr><td>@realestate</td><td>2022-12-05</td><td>84,000</td><td>$153,986</td><td>84,000</td><td>1</td><td>不動産</td><td><a href="https://namesniper.pro/telegram/usernames/realestate">NameSniper</a></td></tr>
+<tr><td>@blockchain</td><td colspan="5" class="none">売却記録を確認できず</td><td>技術・暗号資産</td><td><a href="https://namesniper.pro/telegram/usernames/blockchain">NameSniper</a></td></tr>
+<tr><td>@investment</td><td colspan="5" class="none">売却記録を確認できず</td><td>金融・投資</td><td><a href="https://namesniper.pro/telegram/usernames/investment">NameSniper</a></td></tr>
+<tr><td>@programmer</td><td colspan="5" class="none">売却記録を確認できず</td><td>技術・職業</td><td><a href="https://namesniper.pro/telegram/usernames/programmer">NameSniper</a></td></tr>
+<tr><td>@restaurant</td><td colspan="5" class="none">売却記録を確認できず</td><td>商業・飲食</td><td><a href="https://namesniper.pro/telegram/usernames/restaurant">NameSniper</a></td></tr>
+<tr><td>@technology</td><td colspan="5" class="none">売却記録を確認できず</td><td>技術</td><td><a href="https://namesniper.pro/telegram/usernames/technology">NameSniper</a></td></tr>
+<tr><td>@university</td><td colspan="5" class="none">売却記録を確認できず</td><td>教育</td><td><a href="https://namesniper.pro/telegram/usernames/university">NameSniper</a></td></tr>
+</table></div>
+<h3>11文字（候補2語中、売却確認1語）</h3>
+<div class="tablewrap"><table class="data"><tr><th>ワード</th><th>最新成立日</th><th>最新価格 TON</th><th>当時$</th><th>最高価格 TON</th><th>売却回数</th><th>注目理由</th><th>出典</th></tr>
+<tr><td>@advertising</td><td>2022-11-14</td><td>6,615</td><td>$11,009</td><td>6,615</td><td>1</td><td>商業</td><td><a href="https://namesniper.pro/telegram/usernames/advertising">NameSniper</a></td></tr>
+<tr><td>@photography</td><td colspan="5" class="none">売却記録を確認できず</td><td>文化・技術</td><td><a href="https://namesniper.pro/telegram/usernames/photography">NameSniper</a></td></tr>
+</table></div>
+<h3>13文字（候補1語中、売却確認0語）</h3>
+<div class="tablewrap"><table class="data"><tr><th>ワード</th><th>最新成立日</th><th>最新価格 TON</th><th>当時$</th><th>最高価格 TON</th><th>売却回数</th><th>注目理由</th><th>出典</th></tr>
+<tr><td>@entertainment</td><td colspan="5" class="none">売却記録を確認できず</td><td>娯楽</td><td><a href="https://namesniper.pro/telegram/usernames/entertainment">NameSniper</a></td></tr>
+</table></div>
+<h3>14文字（候補1語中、売却確認0語）</h3>
+<div class="tablewrap"><table class="data"><tr><th>ワード</th><th>最新成立日</th><th>最新価格 TON</th><th>当時$</th><th>最高価格 TON</th><th>売却回数</th><th>注目理由</th><th>出典</th></tr>
+<tr><td>@cryptocurrency</td><td colspan="5" class="none">売却記録を確認できず</td><td>暗号資産</td><td><a href="https://namesniper.pro/telegram/usernames/cryptocurrency">NameSniper</a></td></tr>
+</table></div>
+<p class="small">生データ：<a href="notable-words.csv">notable-words.csv</a>／<a href="notable-words.json">notable-words.json</a>。売却記録なしのワードは、未出品・予約・場外取引の可能性を含み、価値がないという意味ではない。</p>
 
 <h2>4. 背景と限界</h2>
 <ul>
 <li>Fragment開始は2022年10月27日。開始約1か月で$50M超の売却。高額上位の多くは2022年11月の第一波に集中。</li>
 <li>年別（NameSniper集計の二次分析）：2022年は2か月強で約4,779万TON、2023年約1,237万TON、2024年約1,007万TON、2025年約2,193万TON、2026年（〜9/22）約3,090万TON。件数は増えたが1件あたりは大幅低下。</li>
-<li>本調査は候補名を手作業で当たり、売却記録が確認できた事例の集計。全取引の網羅ではない。「データなし」は市場全体に存在しない証明ではない。</li>
+<li>英字完全ゾロ目は4〜10文字×a〜zの全182名前をNameSniper APIで照合し、Sales TrackerとFragment公式ページで確認できた分を統合した。ただしSales Trackerは取得途中で429（レート制限）、Fragment公式ページは多くが403で、両情報源とも完全な照合ではない。「確認できず」は未売却の証明ではない。注目ワードは候補選定に偏りがある。</li>
 <li>場外転売（Getgems等）はFragment公式履歴に残らない。成立日は入札日と表示日で1〜2日ずれる場合がある。</li>
 <li>TONは2026年6月にGRAMへ1:1改名。単位は同一。</li>
 </ul>
